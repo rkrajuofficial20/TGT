@@ -1,0 +1,2371 @@
+<!DOCTYPE html>
+<html lang="bn" translate="no" class="notranslate"><head>
+<meta name="google" content="notranslate">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#c62828">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rute Chart PWA">
+<title>Rute Chart Wise All Outlet Name</title>
+
+<link rel="manifest" id="appManifest" href="blob:https://rkrajuofficial20.github.io/909ddf88-627b-433a-98dc-48d39730f7da">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<script id="pwaHead">
+window.deferredInstallPrompt=null;
+window.addEventListener('beforeinstallprompt',e=>{ e.preventDefault(); window.deferredInstallPrompt=e; });
+if(location.protocol.startsWith('http')){
+  const url=location.href.split(/[?#]/)[0], i1=document.querySelector('link[rel=icon]').href;
+  const i5="data:image/png;base64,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";
+  const m={name:'Rute Chart PWA',short_name:'Sales Report',id:url,start_url:url,scope:new URL('./',url).href,display:'standalone',background_color:'#ffffff',theme_color:'#c62828',
+    icons:[{src:i1,sizes:'192x192',type:'image/png'},{src:i5,sizes:'512x512',type:'image/png'}]};
+  document.getElementById('appManifest').href=URL.createObjectURL(new Blob([JSON.stringify(m)],{type:'application/manifest+json'}));
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<style>
+  :root{
+    --primary:#c62828;--accent:#1565c0;--green-dark:#14532d;--bg:#f1f5f9;
+    --card:#ffffff;--text:#0f172a;--border:#cbd5e1;
+  }
+  *{box-sizing:border-box;font-family:'Segoe UI',Roboto,'Noto Sans Bengali',Arial,sans-serif;}
+  body{margin:0;background:var(--bg);color:var(--text);padding-bottom:84px;}
+
+  .auth-gate{
+    position:fixed;inset:0;z-index:999;
+    background:linear-gradient(135deg,#7f1d1d,#c62828 55%,#1e3a8a);
+    display:flex;align-items:center;justify-content:center;padding:16px;
+  }
+  .auth-card{
+    width:100%;max-width:390px;background:#fff;border-radius:14px;
+    padding:20px;box-shadow:0 18px 45px rgba(0,0,0,.35);
+  }
+  .auth-brand{text-align:center;margin-bottom:14px;}
+  .auth-brand h2{margin:0;font-size:18px;font-weight:900;color:var(--primary);}
+  .auth-brand small{color:#475569;font-weight:700;font-size:11.5px;}
+  .auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:14px;}
+  .auth-tab{
+    padding:9px;border:1px solid var(--border);border-radius:8px;
+    background:#f8fafc;font-weight:900;font-size:12px;cursor:pointer;color:#334155;
+  }
+  .auth-tab.active{background:var(--primary);color:#fff;border-color:var(--primary);}
+  .auth-field{margin-bottom:10px;}
+  .auth-field label{display:block;font-size:11.5px;font-weight:800;margin-bottom:4px;color:#1e293b;}
+  .auth-field input{width:100%;padding:9px 10px;border:1px solid #94a3b8;border-radius:8px;font-size:13px;}
+  .auth-check{display:flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:#334155;margin-bottom:12px;}
+  .auth-submit{width:100%;padding:10px;border:none;border-radius:8px;background:var(--primary);color:#fff;font-size:13px;font-weight:900;cursor:pointer;}
+  .auth-msg{margin-top:8px;font-size:11.5px;font-weight:800;text-align:center;min-height:16px;}
+  .auth-msg.err{color:#b91c1c;}
+  .auth-msg.ok{color:#15803d;}
+
+  .topbar{
+    background:linear-gradient(135deg,var(--primary),#991b1b);color:#fff;padding:10px 12px;
+    position:sticky;top:0;z-index:120;box-shadow:0 2px 8px rgba(0,0,0,.2);
+    display:flex;align-items:center;justify-content:space-between;gap:8px;
+  }
+  .topbar h1{margin:0;font-size:14px;font-weight:900;line-height:1.2;}
+  .topbar small{font-size:10px;opacity:.95;display:block;}
+  .btn-icon{background:rgba(255,255,255,.22);border:none;color:#fff;padding:6px 8px;border-radius:6px;font-size:11px;font-weight:800;cursor:pointer;}
+  .btn-install{background:#fff;color:var(--primary);border:none;padding:6px 9px;border-radius:6px;font-size:11px;font-weight:900;cursor:pointer;}
+
+  .pwa-banner{
+    background:#ecfdf5;border-bottom:1px solid #86efac;color:#14532d;
+    padding:5px 12px;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:space-between;gap:8px;
+  }
+
+  .bottom-nav{
+    position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:2px solid var(--border);
+    display:grid;grid-auto-flow:column;grid-auto-columns:minmax(46px,1fr);overflow-x:auto;z-index:200;box-shadow:0 -2px 10px rgba(0,0,0,.1);
+  }
+  .nav-btn{border:none;background:none;padding:6px 1px;font-size:9px;font-weight:800;color:#475569;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;}
+  .nav-btn span.ico{font-size:14px;}
+  .nav-btn.active{color:var(--primary);background:#fef2f2;border-top:3px solid var(--primary);}
+
+  .page{display:none;padding:10px;}
+  .page.active{display:block;}
+  .card{background:var(--card);border-radius:10px;padding:10px;margin-bottom:10px;border:1px solid var(--border);box-shadow:0 1px 3px rgba(0,0,0,.05);}
+  .card-title{font-size:13.5px;font-weight:900;color:var(--primary);margin:0 0 8px 0;border-bottom:2px solid #e2e8f0;padding-bottom:5px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;}
+
+  .vc-symbol,.sb-symbol{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;vertical-align:middle;flex-shrink:0;}
+  .vc-symbol svg,.sb-symbol svg{width:100%;height:100%;display:block;}
+
+  .route-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;}
+  .route-tab{flex:0 0 auto;border:1px solid var(--border);background:#fff;padding:7px 10px;border-radius:8px;font-size:11.5px;font-weight:800;cursor:pointer;color:#1e293b;}
+  .route-tab.active{background:var(--accent);color:#fff;border-color:var(--accent);}
+
+  .outlet-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:7px;max-height:280px;overflow-y:auto;}
+  .outlet-item{border:1px solid var(--border);border-radius:8px;padding:8px;background:#fff;cursor:pointer;}
+  .outlet-item.selected{border:2px solid var(--accent);background:#eff6ff;}
+  .outlet-name{font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:space-between;gap:4px;}
+  .outlet-pending{color:#dc2626;}
+  .outlet-done{color:#15803d;}
+  .outlet-meta{font-size:10.5px;color:#475569;margin-top:3px;}
+  .badge{display:inline-flex;align-items:center;gap:3px;font-size:9.5px;padding:2px 5px;border-radius:4px;font-weight:800;margin-right:3px;margin-top:3px;}
+  .badge-vc{background:#e0f7fa;color:#006064;border:1px solid #80deea;}
+  .badge-sb{background:#fff8e1;color:#e65100;border:1px solid #ffe082;}
+  .badge-ws{background:#ede9fe;color:#4c1d95;border:1px solid #c4b5fd;font-weight:900;}
+  .badge-ok{background:#dcfce7;color:#166534;}
+  .badge-no{background:#fee2e2;color:#991b1b;}
+
+  .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  table{width:100%;border-collapse:collapse;font-size:11px;}
+  th,td{border:1px solid #cbd5e1;padding:4px 5px;text-align:center;white-space:nowrap;}
+  th{background:#f1f5f9;font-weight:900;color:#0f172a;}
+  td.left,th.left{text-align:left;}
+  .merged-hdr{background:#1e3a8a !important;color:#fff !important;font-weight:900;}
+  .merged-hdr-green{background:#14532d !important;color:#fff !important;}
+  .merged-hdr-orange{background:#c2410c !important;color:#fff !important;}
+  .ach-100{background:#14532d !important;color:#fff !important;font-weight:900;}
+  .ach-80{background:#bbf7d0 !important;color:#14532d !important;font-weight:900;}
+  .ach-low{background:#fee2e2 !important;color:#991b1b;font-weight:700;}
+
+  input[type="text"],input[type="number"],select{padding:6px 8px;border:1px solid #94a3b8;border-radius:6px;font-size:12px;background:#fff;}
+  .btn{padding:6px 10px;border:none;border-radius:7px;font-size:11.5px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:4px;}
+  .btn-primary{background:var(--primary);color:#fff;}
+  .btn-blue{background:var(--accent);color:#fff;}
+  .btn-green{background:#15803d;color:#fff;}
+  .btn-orange{background:#ea580c;color:#fff;}
+  .btn-dark{background:#334155;color:#fff;}
+  .btn-sm{padding:2px 6px;font-size:10px;border-radius:4px;}
+  .btn-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;}
+
+  .memo-box{width:100%;max-width:348px;margin:10px auto;background:#fff;border:1.5px dashed #111;padding:10px;font-family:'Courier New',monospace,'Noto Sans Bengali';color:#000;font-size:11px;}
+  .memo-center{text-align:center;}
+  .memo-bold{font-weight:900;}
+  .memo-header-grid{display:grid;grid-template-columns:64px minmax(0,1fr) 64px;align-items:center;gap:4px;}
+  .slot-bottle{width:64px;height:110px;object-fit:contain;display:block;margin:0 auto;cursor:pointer;}
+  .slot-banner{width:100%;height:42px;object-fit:contain;display:block;margin:0 auto 2px auto;cursor:pointer;}
+  .slot-qr{width:96px;height:96px;object-fit:contain;display:block;margin:6px auto;cursor:pointer;}
+  .photo-picker-bar{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-bottom:8px;}
+
+  .memo-split{
+    display:grid;grid-template-columns:minmax(0,1fr) 4px minmax(0,1fr);
+    align-items:stretch;border-top:1px dashed #000;border-bottom:1px dashed #000;
+    padding:6px 0;margin:6px 0;font-size:9.8px;line-height:1.38;
+  }
+  .memo-col-left{padding-right:7px;text-align:left;font-weight:700;}
+  .memo-divider{background:#000;width:4px;border-radius:2px;}
+  .memo-col-right{padding-left:7px;text-align:left;font-weight:700;}
+  .memo-line{margin-bottom:2px;overflow-wrap:anywhere;}
+
+  .memo-table{width:100%;border-collapse:collapse;font-size:10px;margin:5px 0;}
+  .memo-table th,.memo-table td{border:1px solid #222;padding:2px 3px;white-space:normal;}
+  .sig-row{display:flex;justify-content:space-between;margin-top:26px;font-size:10.5px;font-weight:900;}
+
+  .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:6px;}
+  .cal-cell{border:1px solid #cbd5e1;border-radius:6px;padding:6px 2px;text-align:center;font-size:10.5px;font-weight:800;cursor:pointer;background:#fff;}
+  .cal-cell.fri-open{background:#15803d;color:#fff;}
+  .cal-cell.fri-closed{background:#dc2626;color:#fff;}
+  .cal-cell.active-day{outline:2px solid var(--accent);}
+
+  .prod-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:6px;max-height:230px;overflow-y:auto;}
+  .prod-btn{border:1px solid #cbd5e1;border-radius:7px;padding:7px;background:#f8fafc;text-align:left;cursor:pointer;}
+  .prod-btn strong{font-size:11.5px;color:#0f172a;display:block;}
+  .prod-btn small{font-size:10px;color:#475569;}
+  .chart-box{position:relative;height:230px;width:100%;margin-top:10px;}
+  .editable{cursor:pointer;text-decoration:underline dotted #1565c0;font-weight:800;}
+  .kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:6px;margin-bottom:8px;}
+  .kpi{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:8px;text-align:center;}
+  .kpi .val{font-size:14px;font-weight:900;color:var(--primary);}
+  .kpi .lbl{font-size:10px;color:#475569;font-weight:800;}
+
+  .settings-tabs{display:flex;gap:6px;margin-bottom:10px;}
+  .settings-tab{flex:1;padding:8px;border:1px solid var(--border);border-radius:8px;background:#f8fafc;font-weight:900;font-size:12px;cursor:pointer;}
+  .settings-tab.active{background:var(--primary);color:#fff;border-color:var(--primary);}
+  .form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;}
+  .form-field label{display:block;font-size:11px;font-weight:800;margin-bottom:3px;color:#334155;}
+  .form-field input{width:100%;}
+
+  #printImg{display:none;}
+  @page{margin:0;}
+  @media print{
+    body{background:#fff !important;margin:0;padding:0;}
+    body > *:not(#printImg){display:none !important;}
+    #printImg{display:block !important;width:100%;max-width:72mm;margin:0;}
+  }
+  .date-bar{display:flex;gap:6px;align-items:center;justify-content:center;background:#fff;border-bottom:2px solid var(--border);padding:6px 8px;flex-wrap:wrap;}
+  .date-bar input{padding:5px 8px;border:1px solid #94a3b8;border-radius:6px;font-size:13px;font-weight:900;}
+  .date-bar b{font-size:12px;color:var(--primary);}
+  .month-bar{display:flex;gap:5px;overflow-x:auto;background:#fff;padding:6px 8px 0;}
+  .month-bar button{flex:0 0 auto;border:1px solid var(--border);background:#f8fafc;border-radius:7px;padding:6px 11px;font-size:12px;font-weight:800;cursor:pointer;color:#1e293b;}
+  .month-bar button.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+  .month-bar button.year{background:var(--green-dark);border-color:var(--green-dark);color:#fff;}
+  .prod-cell{display:flex;flex-direction:column;gap:3px;}
+  .pcs-btn{border:1px solid #86efac;background:#ecfdf5;color:#14532d;border-radius:6px;font-size:10.5px;font-weight:800;padding:5px;cursor:pointer;}
+  summary.card-title{cursor:pointer;display:list-item;}
+  .fs-pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;}
+  .fs-pick button{border:1px solid var(--border);background:#fff;border-radius:7px;padding:12px 6px;min-height:52px;font-size:14.5px;line-height:1.3;font-weight:800;cursor:pointer;color:#0f172a;}
+  .fs-pick button.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+  .fs-line{display:flex;justify-content:space-between;gap:8px;padding:7px 4px;border-bottom:1px solid var(--border);font-size:12.5px;font-weight:800;}
+  .fs-line.final{background:var(--green-dark);color:#fff;font-size:14px;border-radius:7px;border:none;padding:10px 8px;margin-top:6px;}
+  .table-wrap{max-height:70vh;overflow:auto;}
+  .table-wrap th{position:sticky;top:0;z-index:2;}
+  .table-wrap .fz{position:sticky;left:0;z-index:1;background:#fff;min-width:96px;max-width:150px;white-space:normal;box-shadow:2px 0 0 #94a3b8;}
+  .table-wrap th.fz{z-index:3;background:#f1f5f9;}
+  .table-wrap tr.wk1 td:not([class*="ach-"]),.cal-cell.wk1{background:#dbeafe;color:#1e3a8a;}
+  .table-wrap tr.wk1.past td:not([class*="ach-"]),.cal-cell.wk1.past{background:#1e3a8a;color:#fde047;}
+  .wkhead.wk1{background:#dbeafe;color:#1e3a8a;} .wkhead.wk1.past{background:#1e3a8a;color:#fde047;}
+  .table-wrap tr.wk2 td:not([class*="ach-"]),.cal-cell.wk2{background:#dcfce7;color:#14532d;}
+  .table-wrap tr.wk2.past td:not([class*="ach-"]),.cal-cell.wk2.past{background:#14532d;color:#fde047;}
+  .wkhead.wk2{background:#dcfce7;color:#14532d;} .wkhead.wk2.past{background:#14532d;color:#fde047;}
+  .table-wrap tr.wk3 td:not([class*="ach-"]),.cal-cell.wk3{background:#f3e8ff;color:#581c87;}
+  .table-wrap tr.wk3.past td:not([class*="ach-"]),.cal-cell.wk3.past{background:#581c87;color:#fde047;}
+  .wkhead.wk3{background:#f3e8ff;color:#581c87;} .wkhead.wk3.past{background:#581c87;color:#fde047;}
+  .table-wrap tr.wk4 td:not([class*="ach-"]),.cal-cell.wk4{background:#ffe4e6;color:#7f1d1d;}
+  .table-wrap tr.wk4.past td:not([class*="ach-"]),.cal-cell.wk4.past{background:#7f1d1d;color:#fde047;}
+  .wkhead.wk4{background:#ffe4e6;color:#7f1d1d;} .wkhead.wk4.past{background:#7f1d1d;color:#fde047;}
+  .wkhead{display:block;padding:6px 8px;border-radius:6px;margin-bottom:3px;}
+  .table-wrap tr.past td .editable,.table-wrap tr.past td.editable{color:#fde047;}
+  .cal-cell.past.fri-open,.cal-cell.past.fri-closed{color:#fde047;}
+  .up{color:#15803d;font-weight:900;} .down{color:#b91c1c;font-weight:900;}
+  tr.past .up,tr.past .down{color:inherit;}
+  .nochart{font-size:11px;color:#64748b;text-align:center;margin:8px 0;}
+  #tgtTabs{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-bottom:6px;}
+  #tgtTabs button{border:1px solid #c62828;background:#fff;color:#c62828;border-radius:7px;padding:8px 4px;font-size:11.5px;font-weight:900;}
+  #tgtTabs button.on{background:#c62828;color:#fff;}
+  #tgtMode{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin-bottom:8px;}
+  #tgtPeriod{width:100%;text-align:center;font-size:12px;font-weight:900;}
+  .tsub{display:none;} .tsub.on{display:block;}
+</style>
+</head>
+<body id="artifacts-component-root-html">
+
+
+
+<div id="authGate" class="auth-gate">
+  <div class="auth-card">
+    <div class="auth-brand">
+      <h2>Rute Chart PWA</h2>
+      <small>PRAN Beverage Ltd. • Account Access</small>
+    </div>
+    <div class="auth-tabs">
+      <button type="button" class="auth-tab active" id="tabLoginBtn" onclick="switchAuthTab('login')">Login</button>
+      <button type="button" class="auth-tab" id="tabSignupBtn" onclick="switchAuthTab('signup')">New Account</button>
+    </div>
+    <form id="authForm" onsubmit="handleAuthSubmit(event)">
+      <div class="auth-field">
+        <label for="authGmail">Gmail Address</label>
+        <input type="email" id="authGmail" required="" placeholder="example@gmail.com" autocomplete="email">
+      </div>
+      <div class="auth-field">
+        <label for="authPassword">Password</label>
+        <input type="password" id="authPassword" required="" minlength="4" placeholder="••••••••" autocomplete="current-password">
+      </div>
+      <label class="auth-check">
+        <input type="checkbox" id="authAutoLogin" checked="">
+        পরবর্তীবার অটো লগইন চালু রাখুন
+      </label>
+      <button type="submit" class="auth-submit" id="authSubmitBtn">Login</button>
+      <div class="auth-msg" id="authMsg"></div>
+    </form>
+  </div>
+</div>
+
+<div id="appShell" style="display:none;">
+  <div class="topbar">
+    <div>
+      <h1>Rute Chart Wise All Outlet Name</h1>
+      <small id="topSubtitle">PRAN Beverage Ltd. (PBL) • SR: Md. Raju • S.A Enterprise</small>
+    </div>
+    <div style="display:flex;gap:4px;align-items:center;">
+      <button class="btn-install" id="installPwaBtn" onclick="triggerInstallPWA()">📲 Install</button>
+      <button class="btn-icon" onclick="downloadHtmlAppFile()" title="Save index.html">⬇️ HTML</button>
+      <button class="btn-icon" onclick="exportBackup()">💾</button>
+      <button class="btn-icon" onclick="document.getElementById('importFile').click()">📂</button>
+      <button class="btn-icon" onclick="logoutUser()" title="Logout">🚪</button>
+      <button class="btn-icon" onclick="resetAllData()">♻️</button>
+      <input type="file" id="importFile" accept=".json" style="display:none" onchange="importBackup(event)">
+    </div>
+  </div>
+
+  <div class="pwa-banner">
+    <span id="userSessionLabel"></span>
+    <span id="pwaStatusText">অফলাইন চালু হয়নি</span>
+  </div>
+
+  <div class="month-bar" id="monthBar"></div>
+  <div id="pageShare" style="display:none;position:fixed;left:8px;right:8px;bottom:70px;z-index:300;background:#fff;border:2px solid var(--primary);border-radius:12px;padding:12px;text-align:center;box-shadow:0 6px 24px #0004;">
+    <b>খোলা পেজটি কোন ফাইলে পাঠাবেন?</b>
+    <div class="btn-row" style="justify-content:center;"><button class="btn btn-primary" onclick="sharePage('pdf')">PDF</button><button class="btn btn-green" onclick="sharePage('xlsx')">Excel</button><button class="btn btn-blue" onclick="sharePage('csv')">CSV</button><button class="btn btn-dark" onclick="pageShare.style.display='none'">✖</button></div>
+    <div id="pageResult"></div>
+  </div>
+
+  <div class="date-bar">
+    <button class="btn btn-dark" onclick="shiftDate(-1)" aria-label="আগের দিন">◀</button>
+    <input type="date" id="workDate" onchange="setDate(this.value)">
+    <button class="btn btn-dark" onclick="shiftDate(1)" aria-label="পরের দিন">▶</button>
+    <button class="btn btn-blue" onclick="setDate(todayKey())">আজ</button>
+    <b id="workDayName"></b>
+    <button class="btn btn-green" onclick="pageShare.style.display='block'; pageResult.innerHTML=''">📤 এই পেজ শেয়ার</button>
+  </div>
+
+  <!-- PAGE 1 -->
+  <div id="page1" class="page active">
+    <div class="card">
+      <div class="card-title">
+        <span>📍 Rute Chart Wise All Outlet Name</span>
+        <button class="btn btn-green" onclick="addOutletPrompt()">+ নতুন দোকান</button>
+      </div>
+      <div class="route-tabs" id="routeTabs"></div>
+      <div style="display:flex;gap:6px;margin:6px 0;">
+        <input type="text" id="outletSearch" placeholder="দোকানের নাম বা মোবাইল..." oninput="renderOutlets()" style="flex:1;">
+        <select id="outletFilter" style="width:115px;" onchange="renderOutlets()">
+          <option value="all">সব দোকান</option>
+          <option value="pending">🔴 বাকি</option>
+          <option value="done">🟢 সম্পন্ন</option>
+          <option value="vc">ফ্রিজ (VC)</option>
+          <option value="ws">Wh/s</option>
+        </select>
+      </div>
+      <div class="outlet-grid" id="outletGrid"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>🛒 Order Entry</span>
+        <div style="display:flex;gap:5px;align-items:center;">
+          <span id="activeOutletBadge" style="font-size:11px;color:#1565c0;font-weight:900;"></span>
+          <button class="btn btn-dark btn-sm" onclick="goSettingsTab('products')">Products Edit</button>
+        </div>
+      </div>
+      <input type="text" id="prodSearch" placeholder="পণ্য খুঁজুন..." oninput="renderProductGrid()" style="margin-bottom:6px;width:100%;">
+      <div class="prod-list" id="prodGrid"></div>
+      <div class="table-wrap" style="margin-top:8px;">
+        <table>
+          <thead>
+            <tr><th>SL</th><th class="left">পণ্য</th><th>পিস/Ctn</th><th>Ctn</th><th>Pcs</th><th>পিস রেট</th><th>TK</th><th></th></tr>
+          </thead>
+          <tbody id="orderEntryBody"></tbody>
+        </table>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-green" onclick="saveOrderToOutlet()">✅ অর্ডার সেভ</button>
+        <button class="btn btn-orange" onclick="clearCurrentOrder()">🔄 ক্লিয়ার</button>
+        <label style="font-size:11px;display:flex;align-items:center;gap:4px;font-weight:800;">
+          ডিসকাউন্ট-: <input type="number" id="memoDiscount" value="0" style="width:70px;" oninput="renderMemo(); commitOrder(); saveState()">
+        </label>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>🧾 Thermal Bluetooth Memo</span>
+        <button class="btn btn-dark btn-sm" onclick="resetMemoPhotos()">ছবি রিসেট</button>
+      </div>
+
+      <div class="photo-picker-bar">
+        <button type="button" class="btn btn-blue btn-sm" onclick="pickSlotPhoto('leftBottle')">🖼️ ছবি ১: বাম বোতল</button>
+        <button type="button" class="btn btn-blue btn-sm" onclick="pickSlotPhoto('banner')">🖼️ ছবি ২: ব্যানার</button>
+        <button type="button" class="btn btn-blue btn-sm" onclick="pickSlotPhoto('rightBottle')">🖼️ ছবি ৩: ডান বোতল</button>
+        <button type="button" class="btn btn-blue btn-sm" onclick="pickSlotPhoto('qr')">🖼️ ছবি ৪: QR কোড</button>
+      </div>
+      <input type="file" id="photoFileInput" accept="image/*" style="display:none">
+
+      <div id="printableMemo" class="memo-box">
+        <div class="memo-header-grid">
+          <img id="imgLeftBottle" class="slot-bottle" alt="Left Bottle" onclick="pickSlotPhoto('leftBottle')">
+          <div class="memo-center">
+            <img id="imgBanner" class="slot-banner" alt="Banner" onclick="pickSlotPhoto('banner')">
+            <div class="memo-bold" style="font-size:15px;">INVOICE</div>
+            <div class="memo-bold" style="font-size:11.5px;" id="mCompName">PRAN Beverage Ltd. (PBL)</div>
+            <div class="memo-bold" style="font-size:9px;" id="mCompAddr">105 Pragati Sarani, Middle Badda, Dhaka-1212</div>
+            <div class="memo-bold" style="font-size:9.5px;">SR: <span id="mSrName">Md. Raju</span> | Call: <span id="mSrCall">01703-793414</span></div>
+          </div>
+          <img id="imgRightBottle" class="slot-bottle" alt="Right Bottle" onclick="pickSlotPhoto('rightBottle')">
+        </div>
+
+        <div class="memo-split">
+          <div class="memo-col-left">
+            <div class="memo-line"><b>Outlet Name:</b> <span id="mOutletName"></span></div>
+            <div class="memo-line"><b>Address:</b> <span id="mOutletAddr"></span></div>
+            <div class="memo-line"><b>Outlet ID No:</b> <span id="mOutletId"></span></div>
+            <div class="memo-line"><b>Customer Mobile:</b> <span id="mOutletMob"></span></div>
+            <div class="memo-line"><b>Order Date:</b> <span id="mOrderDate"></span></div>
+          </div>
+          <div class="memo-divider" aria-hidden="true"></div>
+          <div class="memo-col-right">
+            <div class="memo-line"><b>Distributor Name:</b> <span id="mDistName">S.A Enterprise</span></div>
+            <div class="memo-line"><b>Address:</b> <span id="mDistAddr">Sardi Road. Joydebpur. Gazipur Sadar.</span></div>
+            <div class="memo-line"><b>SR Staff ID:</b> <span id="mSrId">506307</span></div>
+            <div class="memo-line"><b>Delivery Date:</b> <span id="mDelivDate"></span></div>
+          </div>
+        </div>
+
+        <table class="memo-table">
+          <thead><tr><th>SL</th><th style="text-align:left;">Product</th><th>Qty</th><th>Rate</th><th>TK</th></tr></thead>
+          <tbody id="memoItemsBody"></tbody>
+        </table>
+        <div style="text-align:right;font-size:11px;margin-top:4px;">
+          <div><b>মোট বিল:</b> <span id="mTotalBill">0</span> TK</div>
+          <div><b>ডিসকাউন্ট-:</b> <span id="mDiscount">0</span> TK</div>
+          <div style="border-top:1px solid #000;font-size:12.5px;"><b>মোট পরিশোধ বিল:</b> <span id="mNetBill">0</span> TK</div>
+        </div>
+
+        <img id="imgQrCode" class="slot-qr" alt="QR Code" onclick="pickSlotPhoto('qr')">
+
+        <div class="sig-row"><div>Signature</div><div>Customers Signature</div></div>
+        <div class="memo-center" style="margin-top:8px;font-size:9.3px;border-top:1px dashed #000;padding-top:4px;">
+          <div><b>"ইঁদুরে কাটা পণ্য ফেরত নেওয়া হয় না"</b></div>
+          <div><b>"আপনার অর্ডারকৃত পণ্য বুঝে পাওয়ার পর উক্ত পণ্যের মূল্য পরিশোধ করুন"</b></div>
+          <div><b>(DSR Name: Md, Parvez_Call: 01839-939791)</b></div>
+        </div>
+      </div>
+
+      <div class="btn-row" style="justify-content:center;">
+        <button class="btn btn-primary" onclick="printMemoSystem()">🖨️ প্রিন্ট / Save PDF</button>
+        <button class="btn btn-blue" onclick="printMemoDirect()">📶 ছবিসহ Bluetooth Print</button>
+        <button class="btn btn-green" onclick="downloadMemoPDF()">📄 PDF Download</button>
+        <button class="btn btn-dark" onclick="copyMemoText()">📋 Copy</button>
+        <button class="btn btn-orange" onclick="downloadMemoTxt()">⬇️ .TXT</button>
+      </div>
+      <div id="btPanel" style="display:none;text-align:center;margin-top:8px;">
+        <div class="btn-row" style="justify-content:center;">
+          <select id="btWidth" onchange="saveBtWidth(); openMemoPrint()"><option value="576">80mm কাগজ</option><option value="512">70mm কাগজ</option><option value="384">58mm কাগজ</option></select>
+          <button class="btn btn-primary" onclick="printMemoDirect()">🖨️ সরাসরি প্রিন্ট</button>
+            <button class="btn btn-blue" onclick="printMemoBLE()">BLE প্রিন্টার</button>
+            <button class="btn btn-dark" onclick="changePrinter()">প্রিন্টার বদলান</button>
+          <button class="btn btn-green" onclick="printMemoRawBT()">RawBT দিয়ে প্রিন্ট</button>
+          <button class="btn btn-dark" onclick="shareMemoImage()">📤 ছবি শেয়ার</button>
+        </div>
+        <div style="font-size:10px;color:#64748b;">অ্যাপ ভার্সন 13</div>
+        <div id="btStatus" style="font-size:12px;font-weight:800;margin:6px 0;"></div>
+        <img id="btPreview" alt="প্রিন্টে যেমন আসবে" style="max-width:100%;width:290px;border:1px solid var(--border);">
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div id="page2" class="page">
+<div id="tgtTabs"><button data-t="1" onclick="tgtTab(1)">1. Catagory Wise Daily TGT Setup</button><button data-t="2" onclick="tgtTab(2)">2. Daily Order Report</button><button data-t="3" onclick="tgtTab(3)">3. Daily Sales Report</button><button data-t="4" onclick="tgtTab(4)">4. Achievement%</button></div>
+<div id="tgtMode"><button class="btn" data-m="day" onclick="tgtSetMode('day')">দৈনিক</button><button class="btn" data-m="week" onclick="tgtSetMode('week')">সাপ্তাহিক</button><button class="btn" data-m="month" onclick="tgtSetMode('month')">মাসিক</button><button class="btn" data-m="year" onclick="tgtSetMode('year')">বাৎসরিক</button><div id="tgtPeriod"></div></div>
+<div class="tsub" id="tsub1">
+<div class="card"><div class="card-title"><span>Catagory Wise Daily TGT Setup</span></div><div class="kpi-grid" id="tk1"></div><div class="table-wrap"><table id="tt1"></table></div><div class="btn-row"><button class="btn btn-green" onclick="tgtSubmit()">✅ সাবমিট</button></div><div class="chart-box"><canvas id="tc1"></canvas></div></div>
+<div class="card"><div class="card-title"><span>Catagory Wise Daily TGT Setup — সময়ভিত্তিক</span></div><div class="table-wrap"><table id="tg1"></table></div><div class="chart-box"><canvas id="tcg1"></canvas></div></div>
+<details class="card"><summary class="card-title" id="monthTgtTitle"></summary>
+      <div class="table-wrap"><table><thead><tr><th class="left fz">পণ্য</th><th>পিস/Ctn</th><th>মাসের টার্গেট (Ctn)</th></tr></thead><tbody id="monthTgtBody"></tbody></table></div>
+      <div class="btn-row"><button class="btn btn-green" onclick="submitMonthTarget()">✅ মাসের টার্গেট সাবমিট</button></div>
+    </details>
+<div class="card">
+      <div class="card-title"><span>📅 ক্যালেন্ডার (১-৩১)</span><span class="editable" onclick="workDate.showPicker?workDate.showPicker():workDate.focus()" id="p2MonthLbl"></span></div>
+      <div class="cal-grid" id="calGridP2"></div>
+      <small style="display:block;margin-top:5px;color:#475569;">শুক্রবারে ক্লিক করে খোলা (সবুজ) / বন্ধ (লাল) করুন।</small>
+    </div>
+</div>
+<div class="tsub" id="tsub2">
+<div class="card"><div class="card-title"><span>Daily Order Report</span></div><div class="kpi-grid" id="tk2"></div><div class="table-wrap"><table id="tt2"></table></div><div class="btn-row"><button class="btn btn-green" onclick="tgtSubmit()">✅ সাবমিট</button></div><div class="chart-box"><canvas id="tc2"></canvas></div></div>
+<div class="card"><div class="card-title"><span>Daily Order Report — সময়ভিত্তিক</span></div><div class="table-wrap"><table id="tg2"></table></div><div class="chart-box"><canvas id="tcg2"></canvas></div></div>
+</div>
+<div class="tsub" id="tsub3">
+<div class="card"><div class="card-title"><span>Daily Sales Report</span></div><div class="kpi-grid" id="tk3"></div><div class="table-wrap"><table id="tt3"></table></div><div class="btn-row"><button class="btn btn-green" onclick="tgtSubmit()">✅ সাবমিট</button></div><div class="chart-box"><canvas id="tc3"></canvas></div></div>
+<div class="card"><div class="card-title"><span>Daily Sales Report — সময়ভিত্তিক</span></div><div class="table-wrap"><table id="tg3"></table></div><div class="chart-box"><canvas id="tcg3"></canvas></div></div>
+</div>
+<div class="tsub" id="tsub4">
+<div class="card"><div class="card-title"><span>Daily Target vs Daily Order achievement%</span></div><div class="table-wrap"><table id="a1"></table></div><div class="chart-box"><canvas id="a1v"></canvas></div><div class="chart-box"><canvas id="a1p"></canvas></div></div>
+<div class="card"><div class="card-title"><span>Daily Target vs Daily Order achievement% — সময়ভিত্তিক</span></div><div class="table-wrap"><table id="a1g"></table></div><div class="chart-box"><canvas id="a1gv"></canvas></div><div class="chart-box"><canvas id="a1gp"></canvas></div></div>
+<div class="card"><div class="card-title"><span>Daily Order vs Daily Sales achievement%</span></div><div class="table-wrap"><table id="a2"></table></div><div class="chart-box"><canvas id="a2v"></canvas></div><div class="chart-box"><canvas id="a2p"></canvas></div></div>
+<div class="card"><div class="card-title"><span>Daily Order vs Daily Sales achievement% — সময়ভিত্তিক</span></div><div class="table-wrap"><table id="a2g"></table></div><div class="chart-box"><canvas id="a2gv"></canvas></div><div class="chart-box"><canvas id="a2gp"></canvas></div></div>
+<div class="card">
+      <div class="card-title"><span>📋 Half ও Full Summary</span></div>
+      <div style="font-size:11.5px;font-weight:900;background:#eef2ff;padding:8px;border-radius:6px;margin-bottom:8px;">
+        Catagory Wise Daily Target Setup Report of SR. <span class="editable" onclick="editTextField('srName')" id="p2SrName">Md. Raju</span><br>
+        Date: <span id="p2DateDisplay"></span> - Route Name: <span id="p2RouteDisplay"></span> -
+        Total Outlet Qty: <span class="editable" onclick="editNumberField('totalOutletQty')" id="p2OutQty"></span> -
+        Total WholSale Qty: <span class="editable" onclick="editNumberField('totalWholesaleQty')" id="p2WsQty"></span> -
+        Total VC Cooler Qty: <span class="editable" onclick="editNumberField('totalVcQty')" id="p2VcQty"></span> -
+        Total Super Shop Qty: <span class="editable" onclick="editNumberField('totalSuperShopQty')" id="p2SsQty"></span>
+      </div>
+      <div class="table-wrap"><table><thead><tr><th>SL</th><th class="left fz">Catagory Name</th><th>Till Now Order Ctn</th><th>Target Short</th><th>Achiv%</th><th>Total Shortfall</th><th>Total RDT</th></tr></thead><tbody id="catTgtBody"></tbody></table></div>
+      <div class="chart-box"><canvas id="catChart"></canvas></div>
+    </div>
+</div>
+</div>
+
+  <!-- PAGE 3 -->
+  <div id="page3" class="page">
+    <div class="card">
+      <div class="card-title"><span id="monthProdTitle"></span></div>
+      <div class="table-wrap" style="max-height:260px;overflow:auto;"><table>
+        <thead><tr><th class="left fz">পণ্য</th><th>মাসের TGT</th><th>Order Ctn</th><th>Return Ctn</th><th>Sales Ctn</th><th>Achiv%</th><th>Sales TK</th></tr></thead>
+        <tbody id="monthProdBody"></tbody>
+      </table></div>
+    </div>
+    <div class="card">
+      <div class="card-title"><span>🧾 তারিখের অর্ডার রিপোর্ট</span><span id="orderReportDate" style="font-size:11px;"></span></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>SL</th><th class="left">দোকান</th><th class="left">পণ্য (Ctn)</th><th>মোট TK</th></tr></thead>
+        <tbody id="orderReportBody"></tbody>
+      </table></div>
+    </div>
+    <div class="card">
+      <div class="card-title">
+        <span>📊 My Daily TGT vs Sales Report</span>
+        <span style="font-size:11px;">SR: <b class="editable" onclick="editTextField('srName')" id="p3SrName">Md. Raju</b> | Target: <b class="editable" onclick="editNumberField('monthlyTarget')" id="p3MTarget"></b> | <b class="editable" onclick="workDate.showPicker?workDate.showPicker():workDate.focus()" id="p3Month"></b></span>
+      </div>
+      <div class="kpi-grid">
+        <div class="kpi"><div class="val" id="kpiMonthlyTgt"></div><div class="lbl">Monthly Target</div></div>
+        <div class="kpi"><div class="val" id="kpiWorkingDay"></div><div class="lbl">Working Day Left</div></div>
+        <div class="kpi"><div class="val" id="kpiTotalOrder"></div><div class="lbl">Total Order</div></div>
+        <div class="kpi"><div class="val" id="kpiTotalSales"></div><div class="lbl">Total Sales</div></div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="fz">Date</th><th>Daily Tgt</th><th>Daily Order</th><th>Daily Return</th><th>Daily Sales</th><th>Daily WholSale</th><th>Daily Comisn</th><th>Daily Only Sales</th><th>Daily Achieve %</th><th>Daily Target Shortfal</th><th>Daily Total RDT</th><th>Working Day</th>
+            </tr>
+          </thead>
+          <tbody id="dailyReportBody"></tbody>
+        </table>
+      </div>
+      <div class="chart-box"><canvas id="dailyChart"></canvas></div>
+    </div>
+    <div class="card">
+      <div class="card-title"><span>🎯 Route Wise Week Target Report</span></div>
+      <div id="weeklyTablesContainer"></div>
+      <div class="chart-box"><canvas id="weeklyChart"></canvas></div>
+    </div>
+  </div>
+
+  <!-- PAGE 4 -->
+  <div id="page4" class="page">
+    <div class="card">
+      <div class="card-title"><span>🗓️ সপ্তাহ ও রুট অনুযায়ী ND / VC Cooler - <b class="mLbl"></b></span></div>
+      <div style="display:flex;gap:6px;margin-bottom:8px;"><select id="wkSel" style="flex:1" onchange="renderWeekND()"></select><select id="wkRoute" style="flex:1" onchange="renderWeekND()"></select></div>
+      <div class="kpi-grid" id="wkKpi"></div>
+      <div class="table-wrap"><table id="wkTable"></table></div>
+    </div>
+    <div class="card"><div class="card-title"><span>📋 নির্বাচিত রুটের দোকানভিত্তিক লিস্ট</span></div><div class="table-wrap" style="max-height:320px;overflow:auto;"><table id="wkList"></table></div></div>
+    <div class="card"><div class="card-title"><span>❄️ রুট অনুযায়ী VC Cooler দোকান</span></div><div class="table-wrap"><table id="vcRoute"></table></div></div>
+    <div class="card">
+      <div class="card-title">
+        <span style="display:inline-flex;align-items:center;gap:6px;">
+          <span id="p4FridgeHdr"></span>
+          ND &amp; VC Cooler Dashboard
+        </span>
+      </div>
+      <div class="kpi-grid" id="ndKpiGrid"></div>
+      <div class="chart-box"><canvas id="ndChart"></canvas></div>
+    </div>
+    <div class="card">
+      <div class="card-title"><span>🏪 Outlet ND, Wh/s &amp; VC Cooler Status</span></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Route</th><th class="left fz">Outlet</th><th>ND</th><th>VC Cooler Status</th><th>Action</th></tr></thead>
+          <tbody id="ndTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 5 -->
+  <div id="page5" class="page">
+    <div class="card">
+      <div class="card-title"><span>📈 All Target V/s Achievement % Report - <b class="mLbl"></b></span></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th rowspan="2" class="fz">Product</th>
+              <th colspan="2" class="merged-hdr">Daily Total Target Report</th>
+              <th colspan="2" class="merged-hdr-orange">Daily Total Target v/s Daily Total Order Achievement%</th>
+              <th colspan="2" class="merged-hdr-green">Daily Total Sales</th>
+              <th colspan="3">Daily Return</th>
+              <th colspan="2">Shortfall</th>
+              <th colspan="2">Achievement %</th>
+            </tr>
+            <tr>
+              <th class="fz">Ctn</th><th>Value</th><th>Ord Ctn</th><th>Ord Value</th><th>Sal Ctn</th><th>Sal Value</th>
+              <th>Ret Ctn</th><th>Ret Value</th><th>%</th><th>Tgt-Ord</th><th>Ord-Sal</th><th>Ord%</th><th>Sal%</th>
+            </tr>
+          </thead>
+          <tbody id="p5Body"></tbody>
+        </table>
+      </div>
+      <div class="chart-box"><canvas id="p5PieChart"></canvas></div>
+    </div>
+  </div>
+
+  <!-- PAGE 6 -->
+  <div id="page6" class="page">
+    <div class="card">
+      <div class="card-title">
+        <span>📦 SA Enterprise Stock Report (<b class="mLbl"></b>)</span>
+        <button class="btn btn-green btn-sm" onclick="addNewProductPrompt()">+ নতুন পণ্য</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>SL</th><th class="left fz">Product</th><th>Pcs</th><th>Ctn Price</th><th>Opening Stock</th><th>Delivery</th><th>Return</th><th>Chalan</th><th>Running Stock</th><th>Update Stock</th><th>Status %</th><th>✖</th>
+            </tr>
+          </thead>
+          <tbody id="stockBody"></tbody>
+        </table>
+      </div>
+      <div class="chart-box"><canvas id="stockPieChart"></canvas></div>
+    </div>
+  </div>
+
+  <!-- PAGE 7: SETTINGS -->
+  <div id="page8" class="page">
+    <div class="card">
+      <div class="card-title"><span id="yearTitle"></span><button class="btn btn-green btn-sm" onclick="downloadYearCsv()">⬇️ Excel (CSV)</button></div>
+      <div class="kpi-grid" id="yearKpi"></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th class="left fz">মাস</th><th>Target</th><th>Order</th><th>Return</th><th>Sales</th><th>Achiv%</th><th>কাজের দিন</th></tr></thead>
+        <tbody id="yearBody"></tbody>
+      </table></div>
+    </div>
+    <div class="card"><div class="card-title"><span>মাসভিত্তিক Target, Order ও Sales</span></div><div class="chart-box"><canvas id="yearBar"></canvas></div></div>
+    <div class="card"><div class="card-title"><span>মাসভিত্তিক Achievement %</span></div><div class="chart-box"><canvas id="yearLine"></canvas></div></div>
+    <div class="card"><div class="card-title"><span>বছরের Sales-এ কোন মাসের অংশ কত</span></div><div class="chart-box"><canvas id="yearPie"></canvas></div></div>
+    <div class="card"><div class="card-title"><span>পণ্যভিত্তিক বার্ষিক Sales (Ctn)</span></div><div class="chart-box"><canvas id="yearProd"></canvas></div></div>
+  </div>
+
+  <div id="page9" class="page">
+    <div class="card">
+      <div class="card-title"><span>🧾 Wh/S বিক্রির লিস্ট</span><span id="wlPeriod" style="font-size:11px;"></span></div>
+      <div class="btn-row" style="margin:0 0 8px;" id="wlModes"><button class="btn btn-primary" onclick="wlSet('day')">ডেইলি</button><button class="btn btn-dark" onclick="wlSet('week')">সাপ্তাহিক</button><button class="btn btn-dark" onclick="wlSet('month')">মাসিক</button><button class="btn btn-dark" onclick="wlSet('year')">বাৎসরিক</button></div>
+      <select id="wlShop" style="width:100%;margin-bottom:8px;" onchange="renderWsList(); extraCharts()"></select>
+      <div class="table-wrap"><table>
+        <thead><tr><th class="left">ক্যাটাগরি / পণ্য</th><th>কার্টুন</th><th>পিস</th><th>TK</th></tr></thead>
+        <tbody id="wlBody"></tbody>
+      </table></div>
+      <div class="table-wrap" style="margin-top:8px;"><table>
+        <thead><tr><th class="left fz">দোকান</th><th>কার্টুন</th><th>পিস</th><th>TK</th></tr></thead>
+        <tbody id="wlShops"></tbody>
+      </table></div>
+      <div class="btn-row"><button class="btn btn-primary" onclick="wsExport('pdf')">PDF</button><button class="btn btn-green" onclick="wsExport('xlsx')">Excel</button><button class="btn btn-blue" onclick="wsExport('csv')">CSV</button></div>
+      <div id="wlResult"></div>
+    </div>
+    <div class="card"><div class="card-title"><span id="wsMonthTitle"></span></div>
+      <div class="table-wrap"><table><thead><tr><th class="left fz">Wh/S দোকান</th><th>অর্ডার Ctn</th><th>অর্ডার TK</th><th>বিক্রি Ctn</th><th>বিক্রি TK</th></tr></thead><tbody id="wsMonthBody"></tbody></table></div>
+    </div>
+    <div class="card"><div class="card-title"><span id="wsDayTitle"></span></div><div id="wsDayList"></div></div>
+  </div>
+
+  <div id="page10" class="page">
+    <div class="card">
+      <div class="card-title"><span>📋 Full Summary Report</span><span id="fsPeriod" style="font-size:11px;"></span></div>
+      <div class="btn-row" style="margin:0 0 8px;">
+        <button class="btn btn-primary" id="fsDayBtn" onclick="fsSetMode('day')">দিনের</button>
+        <button class="btn btn-dark" id="fsMonthBtn" onclick="fsSetMode('month')">মাসের</button>
+        
+        <button class="btn btn-orange" onclick="fsClear()">ক্লিয়ার</button>
+      </div>
+      <div class="fs-pick" id="fsPick"></div>
+    </div>
+      <div class="card"><div class="card-title"><span>🧾 দোকান ও পণ্যের অর্ডার</span><span id="soPeriod" style="font-size:11px;"></span></div><div id="soBox"></div></div>
+    <div class="card" id="fsPrint">
+      <div class="table-wrap"><table>
+        <thead><tr><th>SL</th><th class="left">পণ্য</th><th>কার্টুন</th><th>TK</th><th>পিস</th></tr></thead>
+        <tbody id="fsBody"></tbody>
+      </table></div>
+      <div id="fsTotals"></div>
+    </div>
+    <div class="card">
+      <div class="card-title"><span>📤 ফাইল শেয়ার</span></div>
+      <div class="btn-row" style="margin:0 0 8px;">
+        <select id="exScope"><option value="report">শুধু এই Summary Report</option><option value="month">এই মাসের সব তথ্য</option><option value="all">অ্যাপের সব তথ্য</option></select>
+      </div>
+      <div class="btn-row"><button class="btn btn-primary" onclick="makeFile('pdf')">PDF</button><button class="btn btn-green" onclick="makeFile('xlsx')">Excel</button><button class="btn btn-blue" onclick="makeFile('csv')">CSV</button></div>
+      <div id="exResult"></div>
+    </div>
+    <div class="card">
+      <div class="card-title"><span>🚚 Challan Summary Report</span></div>
+      <div class="btn-row"><select id="chPeriod" onchange="renderChallan(); extraCharts()"><option value="day">দিন</option><option value="week">সপ্তাহ</option><option value="month" selected="">মাস</option><option value="year">বছর</option></select><b id="chLabel"></b></div>
+      <div class="kpi-grid" id="chKpi"></div>
+      <div class="table-wrap"><table id="chTable"></table></div>
+    </div>
+    <div class="card">
+      <div class="card-title"><span>↩️ রিটার্ন ও ড্যামেজ রিপোর্ট</span></div>
+      <div class="btn-row"><select id="rdMode" onchange="renderRD(); extraCharts()"><option value="day">দৈনিক</option><option value="week">সাপ্তাহিক</option><option value="month">মাসিক</option><option value="year">বাৎসরিক</option></select></div>
+      <div class="table-wrap"><table id="rdTable"></table></div>
+    </div>
+  </div>
+
+  <div id="page7" class="page">
+    <div class="card">
+      <div class="card-title"><span>⚙️ Settings</span></div>
+      <div class="settings-tabs">
+        <button class="settings-tab active" id="tabProfileBtn" onclick="switchSettingsTab('profile')">Profile</button>
+        <button class="settings-tab" id="tabProductsBtn" onclick="switchSettingsTab('products')">Products Edit</button>
+      </div>
+
+      <div id="settingsProfilePane">
+        <div class="form-grid">
+          <div class="form-field"><label>Company Name</label><input type="text" id="cfgCompName"></div>
+          <div class="form-field"><label>Company Address</label><input type="text" id="cfgCompAddr"></div>
+          <div class="form-field"><label>Distributor Name</label><input type="text" id="cfgDistName"></div>
+          <div class="form-field"><label>Distributor Address</label><input type="text" id="cfgDistAddr"></div>
+          <div class="form-field"><label>SR Name</label><input type="text" id="cfgSrName"></div>
+          <div class="form-field"><label>SR Call</label><input type="text" id="cfgSrCall"></div>
+          <div class="form-field"><label>SR Staff ID</label><input type="text" id="cfgSrId"></div>
+          <div class="form-field"><label>Order Date</label><input type="text" id="cfgOrderDate" readonly=""></div>
+          <div class="form-field"><label>Delivery Date</label><input type="text" id="cfgDelivDate"></div>
+          <div class="form-field"><label>Month-Year</label><input type="text" id="cfgMonthName" readonly=""></div>
+          <div class="form-field"><label>Monthly Target (TK)</label><input type="number" id="cfgMonthlyTarget"></div>
+          <div class="form-field"><label>Total Working Days</label><input type="number" id="cfgWorkingDays"></div>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-green" onclick="saveProfileSettings()">💾 Profile Save</button>
+        </div>
+      </div>
+
+      <div id="settingsProductsPane" style="display:none;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+          <b>সব প্রোডাক্ট (২৭টি + কাস্টম)</b>
+          <button class="btn btn-green btn-sm" onclick="addNewProductPrompt()">+ নতুন পণ্য যোগ</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>SL</th><th class="left fz">Product Name</th><th>Pcs/Ctn</th><th>Ctn Price</th><th>Unit Rate</th><th>Action</th></tr>
+            </thead>
+            <tbody id="settingsProdBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span>📄 index.html Export &amp; .txt প্রতিরোধ</span></div>
+      <div style="font-size:11.5px;color:#334155;line-height:1.5;">
+        Android Save ডায়ালগ অনেক সময় <b>.txt</b> যুক্ত করে দেয়। নিচের <b>Download index.html</b> বোতাম চাপলে সরাসরি <code>index.html</code> ডাউনলোড হবে (অথবা GitHub-এ <b>Add file → Create new file</b> দিয়ে নাম <code>index.html</code> লিখে কোড পেস্ট করুন)।
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-green" onclick="downloadHtmlAppFile()">⬇️ Download index.html</button>
+        <button class="btn btn-dark" onclick="copyFullHtmlSource()">📋 Copy Full HTML</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="page11" class="page">
+    <div class="card"><div class="card-title"><span>📶 Growth vs Degrowth</span><b class="mLbl" style="font-size:11px;"></b></div>
+      <small>Sales আগের দিন / সপ্তাহ / মাসের সাথে তুলনা। 🟢 ▲ Growth, 🔴 ▼ Degrowth</small></div>
+    <div class="card"><div class="card-title"><span>📅 প্রতিদিনের Growth vs Degrowth</span></div>
+      <div class="table-wrap"><table id="gDay"></table></div></div>
+    <div class="card"><div class="card-title"><span>🗓️ সপ্তাহের Growth vs Degrowth</span></div>
+      <div class="table-wrap"><table id="gWeek"></table></div></div>
+    <div class="card"><div class="card-title"><span>📆 মাসের Growth vs Degrowth</span></div>
+      <div class="table-wrap"><table id="gMonth"></table></div></div>
+  </div>
+
+  <div class="bottom-nav">
+    <button class="nav-btn active" data-page="1" onclick="switchPage(1,this)"><span class="ico">🏪</span>Route</button>
+    <button class="nav-btn" data-page="2" onclick="switchPage(2,this)"><span class="ico">🎯</span>TGT</button>
+    <button class="nav-btn" data-page="3" onclick="switchPage(3,this)"><span class="ico">📊</span>Daily</button>
+    <button class="nav-btn" data-page="4" onclick="switchPage(4,this)"><span class="ico">❄️</span>ND/VC</button>
+    <button class="nav-btn" data-page="6" onclick="switchPage(6,this)"><span class="ico">📦</span>Stock</button>
+    <button class="nav-btn" data-page="11" onclick="switchPage(11,this)"><span class="ico">📶</span>Growth</button>
+    <button class="nav-btn" data-page="8" onclick="switchPage(8,this)"><span class="ico">🗓️</span>Year</button>
+    <button class="nav-btn" data-page="9" onclick="switchPage(9,this)"><span class="ico">🏬</span>Wh/S</button>
+    <button class="nav-btn" data-page="10" onclick="switchPage(10,this)"><span class="ico">📋</span>Full</button>
+    <button class="nav-btn" data-page="7" onclick="switchPage(7,this)"><span class="ico">⚙️</span>Set</button>
+  </div>
+</div>
+
+<script>
+const PRISTINE_HTML = '<!DOCTYPE html>\n' + document.documentElement.outerHTML + '\n<img id="printImg" alt="">\n</body></html>';
+const AUTH_USERS_KEY = 'rute_pwa_users_v1';
+const AUTH_SESSION_KEY = 'rute_pwa_session_v1';
+let authMode = 'login';
+
+function getUsers(){
+  try { return JSON.parse(localStorage.getItem(AUTH_USERS_KEY) || '{}'); }
+  catch { return {}; }
+}
+function saveUsers(u){ localStorage.setItem(AUTH_USERS_KEY, JSON.stringify(u)); }
+
+async function hashPassword(pw){
+  if (window.crypto && crypto.subtle && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(pw));
+    return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2,'0')).join('');
+  }
+  let h = 2166136261;
+  for (let i = 0; i < pw.length; i++) { h ^= pw.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return 'fb_' + (h >>> 0).toString(16);
+}
+
+function switchAuthTab(mode){
+  authMode = mode;
+  document.getElementById('tabLoginBtn').classList.toggle('active', mode === 'login');
+  document.getElementById('tabSignupBtn').classList.toggle('active', mode === 'signup');
+  document.getElementById('authSubmitBtn').textContent = mode === 'login' ? 'Login' : 'Create Account';
+  document.getElementById('authMsg').textContent = '';
+  document.getElementById('authMsg').className = 'auth-msg';
+}
+
+async function handleAuthSubmit(e){
+  e.preventDefault();
+  const email = document.getElementById('authGmail').value.trim().toLowerCase();
+  const pw = document.getElementById('authPassword').value;
+  const autoLogin = document.getElementById('authAutoLogin').checked;
+  const msg = document.getElementById('authMsg');
+  const users = getUsers();
+  const pwHash = await hashPassword(pw);
+
+  if(authMode === 'signup'){
+    if(users[email]){
+      msg.textContent = 'এই Gmail দিয়ে ইতিমধ্যে অ্যাকাউন্ট আছে। Login ট্যাবে যান।';
+      msg.className = 'auth-msg err';
+      return;
+    }
+    users[email] = { email, pwHash, createdAt: Date.now() };
+    saveUsers(users);
+    localStorage.setItem(AUTH_SESSION_KEY, JSON.stringify({ email, autoLogin }));
+    enterApp(email);
+  } else {
+    if(!users[email]){
+      switchAuthTab('signup');
+      document.getElementById('authGmail').value = email;
+      msg.textContent = 'নতুন ইউজার! প্রথমে New Account Create করুন।';
+      msg.className = 'auth-msg err';
+      return;
+    }
+    if(users[email].pwHash !== pwHash){
+      msg.textContent = 'Password সঠিক নয়।';
+      msg.className = 'auth-msg err';
+      return;
+    }
+    localStorage.setItem(AUTH_SESSION_KEY, JSON.stringify({ email, autoLogin }));
+    enterApp(email);
+  }
+}
+
+function enterApp(email){
+  document.getElementById('authGate').style.display = 'none';
+  document.getElementById('appShell').style.display = 'block';
+  document.getElementById('userSessionLabel').textContent = `Account: ${email}`;
+  renderAll();
+  const n=+sessionStorage.getItem('rute_page'); if(n>1&&navBtn(n)) switchPage(n,navBtn(n));
+}
+
+function logoutUser(){
+  const raw = localStorage.getItem(AUTH_SESSION_KEY);
+  if(raw){
+    try{ const s = JSON.parse(raw); s.autoLogin = false; localStorage.setItem(AUTH_SESSION_KEY, JSON.stringify(s)); }catch{}
+  }
+  document.getElementById('appShell').style.display = 'none';
+  document.getElementById('authGate').style.display = 'flex';
+  switchAuthTab('login');
+}
+
+function sanitizeHtmlFileName(name){
+  let clean = String(name || 'index.html').trim();
+  clean = clean.replace(/\.txt$/i, '');
+  if(!/\.html?$/i.test(clean)) clean += '.html';
+  return clean;
+}
+function getFullHtmlSource(){
+  return PRISTINE_HTML;
+}
+function downloadHtmlAppFile(){
+  const fileName = sanitizeHtmlFileName('index.html');
+  const html = getFullHtmlSource();
+  const blob = new Blob([html], { type: 'application/octet-stream' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = fileName;
+  a.setAttribute('type', 'text/html');
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1500);
+}
+function copyFullHtmlSource(){
+  const html = getFullHtmlSource();
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(html).then(()=>alert('সম্পূর্ণ index.html কোড কপি হয়েছে!'));
+  } else {
+    alert('ব্রাউজার কপি সাপোর্ট করছে না।');
+  }
+}
+
+function defaultPlaceholderSVG(label){
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160"><rect width="100%" height="100%" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="6 4"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#475569">${label}</text></svg>`;
+  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+}
+
+const PHOTO_SLOTS = {
+  leftBottle: { elId: 'imgLeftBottle', label: 'Bottle L' },
+  banner: { elId: 'imgBanner', label: 'Banner' },
+  rightBottle: { elId: 'imgRightBottle', label: 'Bottle R' },
+  qr: { elId: 'imgQrCode', label: 'QR Code' }
+};
+let activePhotoSlot = 'leftBottle';
+const photoFileInput = document.getElementById('photoFileInput');
+
+function pickSlotPhoto(slot){ activePhotoSlot = slot; photoFileInput.value = ''; photoFileInput.click(); }
+photoFileInput.addEventListener('change', () => {
+  const file = photoFileInput.files && photoFileInput.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = async () => {
+    const img=new Image(); img.src=reader.result;
+    try{ await img.decode(); }catch(e){ return alert('এই ছবিটি খোলা যাচ্ছে না। অন্য ছবি দিন।'); }
+    const r=Math.min(1,1600/Math.max(img.naturalWidth,img.naturalHeight)), c=document.createElement('canvas');
+    c.width=Math.round(img.naturalWidth*r); c.height=Math.round(img.naturalHeight*r);
+    const g=c.getContext('2d'); g.fillStyle='#fff'; g.fillRect(0,0,c.width,c.height); g.drawImage(img,0,0,c.width,c.height);
+    state.memoPhotos[activePhotoSlot] = c.toDataURL('image/jpeg',0.95); saveState(); renderMemoPhotos();
+  };
+  reader.readAsDataURL(file);
+});
+function renderMemoPhotos(){
+  Object.entries(PHOTO_SLOTS).forEach(([key, cfg]) => {
+    const img = document.getElementById(cfg.elId);
+    if(img) img.src = (state.memoPhotos && state.memoPhotos[key]) || defaultPlaceholderSVG(cfg.label);
+  });
+}
+function resetMemoPhotos(){
+  if(!confirm('মেমোর ৪টি ছবি রিসেট করবেন?')) return;
+  state.memoPhotos = { leftBottle:'', banner:'', rightBottle:'', qr:'' };
+  saveState(); renderMemoPhotos();
+}
+
+function fridgeSymbolSVG(){
+  return `<span class="vc-symbol"><svg viewBox="0 0 24 24" fill="none" stroke="#006064" stroke-width="2.1" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" fill="#e0f7fa"/><line x1="5" y1="8.5" x2="19" y2="8.5"/><line x1="9" y1="5" x2="9" y2="7.2"/><line x1="9" y1="11.5" x2="9" y2="15.5"/></svg></span>`;
+}
+function billboardSymbolSVG(){
+  return `<span class="sb-symbol"><svg viewBox="0 0 24 24" fill="none" stroke="#e65100" stroke-width="2" stroke-linejoin="round"><rect x="3" y="4" width="18" height="11" rx="1.5" fill="#fff8e1"/><line x1="8" y1="15" x2="8" y2="21"/><line x1="16" y1="15" x2="16" y2="21"/></svg></span>`;
+}
+document.getElementById('p4FridgeHdr').innerHTML = fridgeSymbolSVG();
+
+if('serviceWorker' in navigator && location.protocol !== 'file:'){
+  navigator.serviceWorker.register('sw.js').then(()=>{ pwaStatusText.textContent='অফলাইন প্রস্তুত'; }).catch(()=>{ pwaStatusText.textContent='অফলাইন চালু হয়নি'; });
+}
+
+async function triggerInstallPWA(){
+  const p=window.deferredInstallPrompt;
+  if(p){ window.deferredInstallPrompt=null; p.prompt(); await p.userChoice; return; }
+  const ua=navigator.userAgent;
+  if(!window.isSecureContext || !location.protocol.startsWith('http')) return alert('ফোনের ফাইল থেকে খুললে ব্রাউজার অ্যাপ ইনস্টল করতে দেয় না।\n\n১) index.html ও sw.js একটি https হোস্টিং-এ (যেমন GitHub Pages বা Netlify) আপলোড করুন।\n২) সেই লিংক Chrome-এ খুলে Install চাপুন।');
+  if(/FBAN|FBAV|Instagram|Line\/|; wv\)/.test(ua)) return alert('এই লিংকটি Chrome (iPhone হলে Safari) ব্রাউজারে খুলুন, তারপর Install চাপুন।');
+  if(/iPhone|iPad|iPod/.test(ua)) return alert('iPhone: Safari-র Share বাটন চাপুন → "Add to Home Screen" → Add।');
+  alert('Chrome মেনু (⋮) → "Install app" বা "Add to Home screen" চাপুন।\nআগে ইনস্টল করা থাকলে হোম স্ক্রিনে আইকনটি দেখুন।');
+}
+window.addEventListener('appinstalled', ()=>{ installPwaBtn.style.display='none'; });
+if(matchMedia('(display-mode: standalone)').matches || navigator.standalone) document.getElementById('installPwaBtn').style.display='none';
+
+const ROUTES = [
+  {id:'sat', day:'শনিবার', name:'Bilashpur', bn:'বিলাসপুর'},
+  {id:'sun', day:'রবিবার', name:'Chattar Bazar', bn:'চত্বর বাজার'},
+  {id:'mon', day:'সোমবার', name:'Chayabithi', bn:'ছায়াবীথি'},
+  {id:'tue', day:'মঙ্গলবার', name:'Sadar Hospital', bn:'সদর হাসপাতাল'},
+  {id:'wed', day:'বুধবার', name:'DUET Gate', bn:'ডুয়েট গেইট'},
+  {id:'thu', day:'বৃহস্পতিবার', name:'Lokhipura', bn:'লক্ষীপুরা'}
+];
+
+const INITIAL_DATA = {
+  compName:"PRAN Beverage Ltd. (PBL)", compAddr:"105 Pragati Sarani, Middle Badda, Dhaka-1212",
+  srName:"Md. Raju", srCall:"01703-793414", srId:"506307",
+  distName:"S.A Enterprise", distAddr:"Sardi Road. Joydebpur. Gazipur Sadar.",
+  orderDate:"17-Dec-2026", delivDate:"19-Dec-2026", monthName:"",
+  monthlyTarget:0, workingDaysTotal:28,
+  totalOutletQty:null, totalWholesaleQty:null, totalVcQty:null, totalSuperShopQty:0,
+  activeRouteId:"sat", selectedOutletId:"sat-1", selectedDay:1,
+  friStatus:{"2":"closed","9":"closed","16":"closed","23":"closed","30":"closed"},
+  memoPhotos:{leftBottle:"",banner:"",rightBottle:"",qr:""},
+  outlets:[
+    {id:"sat-1",routeId:"sat",name:"করিম স্টোর",addr:"পুলিশ লাইন",code:"",mobile:"01518755412",vc:false,sb:false,ws:false,ordered:false,delivered:false,items:[]},
+    ...ROUTES.flatMap((r,ri)=>Array.from({length:9},(_,i)=>({
+      id:`${r.id}-${i+2}`,routeId:r.id,name:`${r.bn} স্টোর ${i+2}`,addr:`${r.bn} মোড়`,
+      code:`OUT-${(ri+1)*100+i+2}`,mobile:`01700000${ri}${i+2}`,
+      vc:i%3===1,sb:i%2===0,ws:i===8,ordered:false,delivered:false,items:[]
+    })))
+  ],
+  currentOrder:[],
+  products:[
+    {id:1,name:"Drinko-250ml",pcs:24,price:600},{id:2,name:"Power-200ml",pcs:24,price:415},{id:3,name:"Power-250ml",pcs:24,price:485},
+    {id:4,name:"Lacchi-80ml",pcs:96,price:800},{id:5,name:"Lacchi-200ml",pcs:24,price:402},{id:6,name:"Litchi-125ml",pcs:24,price:185},
+    {id:7,name:"Orange-125ml",pcs:24,price:185},{id:8,name:"Juice-200ml",pcs:24,price:370},{id:9,name:"Juice-250ml",pcs:24,price:440},
+    {id:10,name:"Max Cola-250ml",pcs:24,price:385},{id:11,name:"Max Cola-500ml",pcs:24,price:785},{id:12,name:"Max Cola-1L",pcs:12,price:595},
+    {id:13,name:"Max Cola-2L",pcs:6,price:555},{id:14,name:"Water-250ml",pcs:24,price:145},{id:15,name:"Water-500ml",pcs:24,price:216},
+    {id:16,name:"Water-1L",pcs:12,price:185},{id:17,name:"Water-2L",pcs:6,price:155},{id:18,name:"Surjo-200gm",pcs:150,price:3750},
+    {id:19,name:"Surjo-500gm",pcs:60,price:3900},{id:20,name:"Surjo-1Kg",pcs:30,price:3600},{id:21,name:"Surjo-2Kg_(N-Cp)",pcs:15,price:3600},
+    {id:22,name:"Surjo-2Kg_(Cp)",pcs:15,price:4500},{id:23,name:"Activo Soap-(10)",pcs:216,price:1530},{id:24,name:"Junior Biscuit-(10)",pcs:24,price:192},
+    {id:25,name:"PRAN Lolipop-(5)",pcs:100,price:345},{id:26,name:"Mama Wafer-(5)",pcs:72,price:278},{id:27,name:"Chocobin-(5)",pcs:24,price:96}
+  ],
+  targets:{}, halfOrder:{}, openingStock:{}, chalanStock:{}, returnStock:{}, salesCtn:{}, damageStock:{}, wsTk:{}, cmTk:{}, cleanV10:true
+};
+
+function defaultState(){ return JSON.parse(JSON.stringify(INITIAL_DATA)); }
+let state = JSON.parse(localStorage.getItem('rute_chart_pwa_v6') || 'null') || defaultState();
+let charts = {};
+/* ---------- দোকানের সিরিয়াল ---------- */
+const LK_NAMES='আনিক ফ্যামিলি সোপ|তাহমিদ এন্টারপ্রাইজ|ফাহিম স্টোর|আসমানি ট্রেডার্স|জিয়া এন্টারপ্রাইজ|মুরাদ স্টোর|রিসালাত স্টোর|মারুফ স্টোর|শাকিব স্টোর|দিনাজপুর টেলিকম|সিয়াম স্টোর|বিসমিল্লাহ স্টোর|সজিব স্টোর|ইয়াসিন স্টোর|গাজীপুর ভার্সিটিজ স্টোর|মা জেনারেল স্টোর|শিফা কনফেকশনারি|জনতা হোটেল|সাথী স্টোর|নিউ নাঈম বিরিয়ানি হাউস|শাহিন কনফেকশনারি|আলমগীর টি অ্যান্ড কনফেকশনারি|মুসলিম কনফেকশনারি|বিএমটিএফ সুইট অ্যান্ড বেকারি|রিফাত টি স্টল|প্রসূন জেনারেল স্টোর|স্টার ভার্সিটিজ স্টোর|মেসার্স বিসমিল্লাহ এন্টারপ্রাইজ|রুনা কনফেকশনারি|আলিফ স্টোর|মোস্তফা স্টোর|মান্নান স্টোর|নিউ ইত্যাদি স্টোর|এসএম জেনারেল স্টোর|মা জেনারেল স্টোর|রাফি জেনারেল স্টোর|তিজারা জেনারেল স্টোর|আরিফ জেনারেল স্টোর|সুমাইয়া স্টোর|মা বাবার দোয়া স্টোর|প্রজয় গ্রোসারি স্টোর|সিহাব অ্যান্ড জাহিদ স্টোর|মোল্লা স্টোর|সালেহা স্টোর|হাজী স্টোর|তাহসিন স্টোর|মা বাবার দোয়া কনফেকশনারি|এসএস (Ss)|আব্দুল মালেক স্টোর|বন্দু মহল এন্টারপ্রাইজ (খান)|ভাই ভাই জেনারেল স্টোর|মা বাবার দোয়া স্টোর|লাকি জেনারেল স্টোর|চাঁদপুর ট্রেডার্স|রুবেল ভার্সিটিজ স্টোর|ভাই বোন স্টোর|মা বাবার দোয়া স্টোর|মিজান স্টোর|হ্যাপি জেনারেল স্টোর|নুসরাত স্টোর|আলমগীর স্টোর|সুজন টি স্টল|চাঁদপুর স্টোর|আলিফ ভার্সিটিজ স্টোর|মামা ভাগ্না স্টোর|সৌরভ স্টোর-২|বিসমিল্লাহ স্টোর|মা বাবার দোয়া স্টোর|আহমদউল্লাহ স্টোর|মেসার্স লাভলু ট্রেডার্স|শহিদুল স্টোর|বিসমিল্লাহ স্টোর অ্যান্ড চটপটি হাউস|মনির স্টোর|আখতার স্টোর|আরাফাত স্টোর|শামীম এন্টারপ্রাইজ|সাত্তা জেনারেল স্টোর|নয়ন স্টোর|বিসমিল্লাহ স্টোর|রোশনি কনফেকশনারি|মাসুদ স্টোর|জাহিদ স্টোর|মাদার কনফেকশনারি|জুস সুইটনেস (হোলসেল)|দুলাল সুইট হাউস|মানচুরা স্টোর|টাঙ্গাইল কনফেকশনারি অ্যান্ড মানচুরা|মুসলিম স্টোর|আরিফ কনফেকশনারি|মাদার্স প্রেয়ার টি স্টল|পায়েল টেলিকম|মাদার অ্যান্ড ফাদার্স প্রেয়ার স্টোর|মিজান স্টোর|রাশেদ স্টোর|রয়েল কনফেকশনারি|লুনা ফুড স্যুপ|আল-আমিন কফি হাউস|মাদার অ্যান্ড ফাদার্স প্রেয়ার স্টোর|সিয়াম স্টোর|দেলোয়ার স্টোর|শাওন এন্টারপ্রাইজ|শাওন এন্টারপ্রাইজ|ইটিসি স্টোর|কাপাসিয়া টেলিকম|তূর্ণা এন্টারপ্রাইজ|সজিব এন্টারপ্রাইজ|বিসমিল্লাহ জেনারেল স্টোর|মাদার জেনারেল স্টোর|মাজেদা ট্রেডার্স|টি (T)|সো (So)|গুড (Good)|সোড (Sod)|মিম স্টোর|সোহেল এন্টারপ্রাইজ|সামিস ডিপার্টমেন্ট স্টোর|জামান এন্টারপ্রাইজ|লোকনাথ টি স্টল|আশরাফুল টি স্টল|আনোয়ার স্টোর|আশরাফুল স্টোর|বিসমিল্লাহ স্টোর|আল্লাহস গিফট স্টোর|নডেড (Nodded)|মিলি স্টোর|জান্নাতুল স্টোর|শান্তা স্টোর'.split('|');
+const bnNum=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const enNum=t=>String(t).replace(/[০-৯]/g,d=>'০১২৩৪৫৬৭৮৯'.indexOf(d));
+function routeList(st,rid){ return st.outlets.filter(o=>o.routeId===rid).sort((a,b)=>(a.sl||1e9)-(b.sl||1e9)); }
+function orderOutlets(st){ const all=[]; ROUTES.forEach(r=>routeList(st,r.id).forEach((o,i)=>{o.sl=i+1; all.push(o);})); st.outlets=all.concat(st.outlets.filter(o=>!all.includes(o))); }
+function placeAt(o,pos){ const l=routeList(state,o.routeId).filter(x=>x!==o); l.splice(Math.max(0,Math.min(l.length,pos-1)),0,o); l.forEach((x,i)=>x.sl=i+1); orderOutlets(state); }
+/* "(৩) নাম" বা "3. নাম" লিখলে সিরিয়াল আলাদা করে নেয় */
+function splitSerial(t){ const m=String(t).match(/^\s*(?:\(\s*([0-9০-৯]+)\s*\)|([0-9০-৯]+)\s*[.।)])\s*(.+)$/); return m?{sl:+enNum(m[1]||m[2]),name:m[3].trim()}:{sl:0,name:String(t).trim()}; }
+function seedLokhipura(st){
+  if(!st.lkSeed1){
+    const used=id=>Object.values(st.days||{}).some(d=>d.outlets&&d.outlets[id]);
+    st.outlets=st.outlets.filter(o=>!(o.routeId==='thu'&&/^লক্ষীপুরা স্টোর \d+$/.test(o.name)&&!used(o.id)&&!(o.items||[]).length));
+    st.outlets.forEach(o=>{ if(o.routeId==='thu') o.sl=1000+(o.sl||0); });
+    LK_NAMES.forEach((name,i)=>st.outlets.push({id:'thu-lk'+(i+1),routeId:'thu',sl:i+1,name,addr:'লক্ষীপুরা',code:'',mobile:'',vc:false,sb:false,ws:name.includes('হোলসেল'),ordered:false,delivered:false,items:[]}));
+    st.lkSeed1=true;
+    if(st.activeRouteId==='thu') st.selectedOutletId='thu-lk1';
+  }
+  orderOutlets(st);
+}
+seedLokhipura(state);
+
+/* পুরনো ভার্সনের নমুনা সংখ্যা একবার মুছে ফেলা হয়; আগের অবস্থা আলাদা করে রাখা থাকে */
+function cleanSeed(st){
+  if(st.cleanV10) return;
+  try{ localStorage.setItem('rute_chart_pwa_v6_before_clean', JSON.stringify(st)); }catch(e){}
+  const seed={targets:10,halfOrder:3,salesCtn:5,returnStock:2,chalanStock:15,openingStock:10};
+  const seeded=(m,v)=>Object.values(m||{}).filter(x=>x===v).length>=14;
+  const strip=rec=>{ if(!rec) return; Object.entries(seed).forEach(([name,v])=>{ const m=rec[name]; if(!seeded(m,v)) return;
+      if(name==='targets') delete rec.tkTarget;
+      Object.keys(m).forEach(id=>{ if(name==='salesCtn'){ m[id]=Math.max(0,+(m[id]-v).toFixed(6)); } else if(m[id]===v) delete m[id]; }); }); };
+  strip(st); Object.values(st.days||{}).forEach(strip);
+  if(seeded(st.baseOpening,10)) Object.keys(st.baseOpening).forEach(id=>{ if(st.baseOpening[id]===10) delete st.baseOpening[id]; });
+  Object.values(st.months||{}).forEach(m=>{ if(m.target===100000 && !m.prodTgt) m.target=0; });
+  if(st.monthlyTarget===100000 && !Object.values(st.months||{}).some(m=>m.prodTgt)) st.monthlyTarget=0;
+  [['totalOutletQty',100,null],['totalWholesaleQty',5,null],['totalVcQty',4,null],['totalSuperShopQty',3,0]].forEach(([k,old,nv])=>{ if(st[k]===old) st[k]=nv; });
+  st.cleanV10=true;
+}
+cleanSeed(state);
+
+const DAY_MAPS=['targets','halfOrder','salesCtn','returnStock','chalanStock','damageStock','wsTk','cmTk'];
+const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const BN_DAYS=['রবিবার','সোমবার','মঙ্গলবার','বুধবার','বৃহস্পতিবার','শুক্রবার','শনিবার'];
+const ROUTE_BY_DAY=['sun','mon','tue','wed','thu',null,'sat'];
+const copy=x=>JSON.parse(JSON.stringify(x));
+function keyOf(d){ return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
+function dateOf(k){ const [y,m,d]=k.split('-').map(Number); return new Date(y,m-1,d); }
+function todayKey(){ return keyOf(new Date()); }
+function fmtDate(k){ const d=dateOf(k); return `${String(d.getDate()).padStart(2,'0')}-${MONTHS[d.getMonth()].slice(0,3)}-${d.getFullYear()}`; }
+function nextDelivery(k){ const d=dateOf(k); do{ d.setDate(d.getDate()+1); }while(d.getDay()===5); return fmtDate(keyOf(d)); }
+
+/* চলতি তারিখের ডেটা state.days-এ জমা রাখে */
+function captureDay(){
+  if(!state.activeDate) return;
+  if(!state.days[state.activeDate] && loadedSig===signature()) return;
+  state.months[state.activeDate.slice(0,7)]={...state.months[state.activeDate.slice(0,7)],target:state.monthlyTarget,workDays:state.workingDaysTotal};
+  const day=state.days[state.activeDate]||(state.days[state.activeDate]={});
+  DAY_MAPS.forEach(m=>day[m]=copy(state[m]||{}));
+  day.outlets={};
+  state.outlets.forEach(o=>{ if(o.ordered||o.delivered||(o.items||[]).length||(o.sold||[]).length) day.outlets[o.id]={discount:o.discount||0,sold:copy(o.sold||[]),items:copy(o.items||[]),ordered:o.ordered,delivered:o.delivered}; });
+  day.currentOrder=copy(state.currentOrder);
+  day.delivDate=state.delivDate;
+  day.selectedOutletId=state.selectedOutletId;
+  day.discount=Number(document.getElementById('memoDiscount').value)||0;
+}
+let loadedSig='';
+function signature(){ return JSON.stringify([DAY_MAPS.map(m=>state[m]),state.outlets.map(o=>[o.items,o.sold||[],o.ordered,o.delivered]),state.currentOrder,state.delivDate,state.monthlyTarget,state.workingDaysTotal,document.getElementById('memoDiscount').value]); }
+function ensureDay(k){ if(!state.days[k]){ loadedSig=''; captureDay(); } return state.days[k]; }
+function monthSetting(m){
+  return state.months[m] || {target:0,workDays:state.workingDaysTotal||28};
+}
+/* আগের রেকর্ডের ক্লোজিং স্টক = পরের দিনের ওপেনিং স্টক */
+function openingFor(k){
+  let stock={...state.baseOpening};
+  Object.keys(state.days).sort().forEach(d=>{
+    if(d>=k) return;
+    const r=state.days[d];
+    stock={...stock,...(r.openingFix||{})};
+    state.products.forEach(p=>stock[p.id]=(stock[p.id]||0)-(r.salesCtn?.[p.id]||0)+(r.returnStock?.[p.id]||0)+(r.chalanStock?.[p.id]||0));
+  });
+  return {...stock,...(state.days[k]?.openingFix||{})};
+}
+function loadDay(k){
+  const day=state.days[k];
+  const prevKey=Object.keys(state.days).filter(d=>d<k).sort().pop();
+  DAY_MAPS.forEach(m=>state[m]=day?copy(day[m]||{}):{});
+  state.openingStock=openingFor(k);
+  state.outlets.forEach(o=>{ const r=day?.outlets?.[o.id]; o.items=r?copy(r.items):[]; o.discount=r?.discount||0; o.sold=r?copy(r.sold||[]):[]; o.ordered=!!r?.ordered; o.delivered=!!r?.delivered; });
+  state.currentOrder=day?copy(day.currentOrder||[]):[];
+  if(!day?.manualTgt){ const g=autoTgt(k); if(g) state.targets=g; }
+  const d=dateOf(k);
+  state.activeDate=k; state.selectedDay=d.getDate();
+  state.monthName=`${MONTHS[d.getMonth()]}-${d.getFullYear()}`;
+  state.orderDate=fmtDate(k); state.delivDate=day?.delivDate||nextDelivery(k);
+  const ms=monthSetting(k.slice(0,7)); state.monthlyTarget=ms.target; state.workingDaysTotal=ms.workDays;
+  const route=ROUTE_BY_DAY[d.getDay()];
+  if(route){ state.activeRouteId=route; const first=state.outlets.find(o=>o.routeId===route); if(first) state.selectedOutletId=first.id; }
+  if(day?.selectedOutletId) state.selectedOutletId=day.selectedOutletId;
+  const sel=state.outlets.find(o=>o.id===state.selectedOutletId);
+  if(sel?.items.length) state.currentOrder=copy(sel.items);
+  document.getElementById('memoDiscount').value=sel?.discount||day?.discount||0;
+  loadedSig=signature();
+}
+function initDays(){
+  state.friStatus=state.friStatus||{};
+  if(state.days){
+    if(!state.months){ state.months={}; Object.keys(state.days).forEach(k=>state.months[k.slice(0,7)]={target:state.monthlyTarget,workDays:state.workingDaysTotal}); }
+    return;
+  }
+  state.months={};
+  // পুরনো ডেটা আজকের তারিখে রাখা হলো
+  state.days={}; state.baseOpening={...state.openingStock};
+  state.activeDate=todayKey();
+  state.delivDate=nextDelivery(state.activeDate);
+  captureDay(); loadDay(state.activeDate);
+}
+function setDate(k){
+  if(!k) return renderAll();
+  captureDay(); loadDay(k); persist(); renderAll();
+}
+function shiftDate(n){ const d=dateOf(state.activeDate); d.setDate(d.getDate()+n); setDate(keyOf(d)); }
+function persist(){
+  try{ localStorage.setItem('rute_chart_pwa_v6', JSON.stringify(state)); sessionStorage.setItem('rute_open','1'); }
+  catch(e){ alert('ফোনে জায়গা নেই, তথ্য সেভ হয়নি! মেমোর বড় ছবিগুলো রিসেট করুন এবং 💾 ব্যাকআপ নিন।'); }
+}
+function saveState(){ captureDay(); persist(); }
+/* id:[একক, আগের ১ কার্টুনে কত একক, দাম, প্যাক] */
+const UNITS={4:['Dzn',8,100,'8 Dzn = 1 Ctn'],18:['Pcs',150,25,'150 Pcs = 1 Bag'],19:['Pcs',60,65,'60 Pcs = 1 Bag'],20:['Pcs',30,120,'30 Pcs = 1 Bag'],21:['Pcs',15,240,'15 Pcs = 1 Bag'],22:['Pcs',15,300,'15 Pcs = 1 Bag'],23:['Pcs',216,7,'216 Pcs = 1 Ctn'],25:['Jar',1,345,'6 Jar = 1 Ctn'],26:['Poly',3,93,'24 = 1 Poly']};
+function migUnits(st){
+  st.products.forEach(p=>{
+    const c=UNITS[p.id]; if(!c||p.u) return;
+    const [u,f,price,pack]=c, id=p.id, size=p.pcs||1, per=id===25?6:f;
+    const mul=m=>{ if(m&&m[id]) m[id]=+(m[id]*f).toFixed(4); };
+    const items=l=>(l||[]).forEach(it=>{ if(it.id===id){ it.ctnQty=+(((it.ctnQty||0)+(it.pcsQty||0)/size)*f).toFixed(4); it.pcsQty=0; } });
+    const maps=o=>['targets','halfOrder','salesCtn','returnStock','chalanStock','damageStock','openingStock','openingFix','baseOpening','prodTgt'].forEach(k=>mul(o&&o[k]));
+    maps(st); items(st.currentOrder);
+    (st.outlets||[]).forEach(o=>{ items(o.items); items(o.sold); });
+    Object.values(st.months||{}).forEach(maps);
+    Object.values(st.days||{}).forEach(d=>{ maps(d); items(d.currentOrder); Object.values(d.outlets||{}).forEach(o=>{ items(o.items); items(o.sold); });
+      const x=d.fs&&d.fs[id]; if(x){ x.c=+((x.c+x.p/size)*f).toFixed(4); x.p=0; } });
+    Object.assign(p,{u,per,pack,pcs:1,price,name:`${p.name} (${u})`});
+  });
+}
+const toCtn=(id,q)=>q/(state.products.find(p=>p.id===+id)?.per||1);
+initDays();
+if(!state.pcsReady){
+  Object.values(state.days).forEach(d=>{ if(Object.values(d.salesCtn||{}).some(Boolean)) return; d.salesCtn=d.salesCtn||{};
+    Object.values(d.outlets||{}).forEach(o=>(o.items||[]).forEach(it=>d.salesCtn[it.id]=(d.salesCtn[it.id]||0)+it.ctnQty)); });
+  state.pcsReady=true;
+}
+if(!state.tgtManual){
+  try{ localStorage.setItem('rute_chart_pwa_v6_before_tgt', JSON.stringify(state)); }catch(e){}
+  Object.values(state.days).forEach(d=>{ if(d.manualTgt||!d.targets) return;
+    const tk=state.products.reduce((t,p)=>t+(d.targets[p.id]||0)*p.price,0); if(Math.abs((d.tkTarget??tk)-tk)<1) delete d.tkTarget; d.targets={}; });
+  state.tgtManual=true;
+}
+if(state.products.some(p=>UNITS[p.id]&&!p.u)){ try{ localStorage.setItem('rute_chart_pwa_v6_before_unit', JSON.stringify(state)); }catch(e){} migUnits(state); }
+loadDay(sessionStorage.getItem('rute_open') ? state.activeDate : todayKey()); persist();
+navigator.storage?.persist?.();
+function achClass(pct){ return pct>=100?'ach-100':(pct>=80?'ach-80':'ach-low'); }
+function resetAllData(){
+  if(prompt('সব তথ্য মুছে যাবে! আগে ব্যাকআপ ফাইল নামবে। মুছতে DELETE লিখুন:')==='DELETE'){ exportBackup(); localStorage.removeItem('rute_chart_pwa_v6'); state=defaultState(); initDays(); saveState(); renderAll(); }
+}
+
+function switchPage(n, btn){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page'+n).classList.add('active');
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+  sessionStorage.setItem('rute_page',n);
+  if(n===7) fillProfileInputs();
+  renderAll();
+}
+function goSettingsTab(tab){ switchPage(7, navBtn(7)); switchSettingsTab(tab); }
+function switchSettingsTab(tab){
+  const isP = tab==='profile';
+  document.getElementById('tabProfileBtn').classList.toggle('active', isP);
+  document.getElementById('tabProductsBtn').classList.toggle('active', !isP);
+  document.getElementById('settingsProfilePane').style.display = isP?'block':'none';
+  document.getElementById('settingsProductsPane').style.display = isP?'none':'block';
+  renderSettingsProducts();
+}
+
+function fillProfileInputs(){
+  cfgCompName.value=state.compName; cfgCompAddr.value=state.compAddr;
+  cfgDistName.value=state.distName; cfgDistAddr.value=state.distAddr;
+  cfgSrName.value=state.srName; cfgSrCall.value=state.srCall; cfgSrId.value=state.srId;
+  cfgOrderDate.value=state.orderDate; cfgDelivDate.value=state.delivDate;
+  cfgMonthName.value=state.monthName; cfgMonthlyTarget.value=state.monthlyTarget;
+  cfgWorkingDays.value=state.workingDaysTotal;
+}
+function saveProfileSettings(){
+  state.compName=cfgCompName.value.trim()||state.compName;
+  state.compAddr=cfgCompAddr.value.trim()||state.compAddr;
+  state.distName=cfgDistName.value.trim()||state.distName;
+  state.distAddr=cfgDistAddr.value.trim()||state.distAddr;
+  state.srName=cfgSrName.value.trim()||state.srName;
+  state.srCall=cfgSrCall.value.trim()||state.srCall;
+  state.srId=cfgSrId.value.trim()||state.srId;
+  state.orderDate=cfgOrderDate.value.trim()||state.orderDate;
+  state.delivDate=cfgDelivDate.value.trim()||state.delivDate;
+  state.monthName=cfgMonthName.value.trim()||state.monthName;
+  state.monthlyTarget=Number(cfgMonthlyTarget.value)||0;
+  state.workingDaysTotal=Number(cfgWorkingDays.value)||28;
+  state.months[state.activeDate.slice(0,7)]={...state.months[state.activeDate.slice(0,7)],target:state.monthlyTarget,workDays:state.workingDaysTotal};
+  saveState(); renderAll(); alert('Profile সেভ হয়েছে!');
+}
+
+function editTextField(key){ const v=prompt('নতুন মান লিখুন:',state[key]||''); if(v!==null && v.trim()!==''){state[key]=v.trim(); saveState(); renderAll();} }
+function editNumberField(key){ const x=prompt('নতুন সংখ্যা লিখুন:',state[key]||0); const v=Number(x); if(x!==null && !isNaN(v)){state[key]=v; saveState(); renderAll();} }
+function editMapVal(mapName,id){ const x=prompt(`নতুন ${state.products.find(p=>p.id===id)?.u||'Ctn'} সংখ্যা লিখুন:`,state[mapName][id]||0); const v=Number(x); if(x!==null && !isNaN(v)){state[mapName][id]=v; if(mapName==='targets') ensureDay(state.activeDate).manualTgt=true; if(mapName==='openingStock'){ const day=ensureDay(state.activeDate); day.openingFix={...day.openingFix,[id]:v}; } saveState(); renderAll();} }
+
+function addNewProductPrompt(){
+  const name=prompt('নতুন পণ্যের নাম:'); if(!name) return;
+  const pcs=Number(prompt('প্রতি কার্টুনে পিস:',24))||1;
+  const price=Number(prompt('১ কার্টুনের দাম (TK):',500))||0;
+  const id=Date.now();
+  state.products.push({id,name,pcs,price});
+  ['damageStock','targets','halfOrder','openingStock','chalanStock','returnStock','salesCtn'].forEach(k=>state[k][id]=0);
+  saveState(); renderAll();
+}
+function editProductField(id,field){
+  const p=state.products.find(x=>x.id===id); if(!p) return;
+  const v=prompt(`নতুন ${field}:`,p[field]); if(v===null||v==='') return;
+  p[field]=field==='name'?v:(Number(v)||0); saveState(); renderAll();
+}
+function deleteProduct(id){
+  if(!confirm('পণ্যটি মুছে ফেলবেন?')) return;
+  state.products=state.products.filter(x=>x.id!==id);
+  state.currentOrder=state.currentOrder.filter(x=>x.id!==id);
+  saveState(); renderAll();
+}
+function renderSettingsProducts(){
+  document.getElementById('settingsProdBody').innerHTML = state.products.map((p,i)=>`
+    <tr>
+      <td>${i+1}</td>
+      <td class="left editable" onclick="editProductField(${p.id},'name')">${p.name}</td>
+      ${p.u?`<td>${p.pack}</td>`:`<td class="editable" onclick="editProductField(${p.id},'pcs')">${p.pcs}</td>`}
+      <td class="editable" onclick="editProductField(${p.id},'price')">${p.price}</td>
+      <td>${(p.price/(p.pcs||1)).toFixed(2)}</td>
+      <td><button class="btn btn-primary btn-sm" onclick="deleteProduct(${p.id})">✖</button></td>
+    </tr>`).join('');
+}
+
+function renderRouteTabs(){
+  document.getElementById('routeTabs').innerHTML = ROUTES.map(r=>{
+    const cnt = state.outlets.filter(o=>o.routeId===r.id).length;
+    return `<button class="route-tab ${r.id===state.activeRouteId?'active':''}" onclick="selectRoute('${r.id}')">${r.day}: ${r.bn} (${cnt})</button>`;
+  }).join('');
+}
+function selectRoute(id){
+  state.activeRouteId=id;
+  const first=state.outlets.find(o=>o.routeId===id);
+  if(first){ state.selectedOutletId=first.id; state.currentOrder=JSON.parse(JSON.stringify(first.items||[])); memoDiscount.value=first.discount||0; }
+  saveState(); renderAll();
+}
+
+function renderOutlets(){
+  const q=(document.getElementById('outletSearch').value||'').toLowerCase();
+  const f=document.getElementById('outletFilter').value;
+  const list=state.outlets.filter(o=>o.routeId===state.activeRouteId).filter(o=>{
+    if(!(o.name.toLowerCase().includes(q)||o.mobile.includes(q))) return false;
+    if(f==='pending') return !o.ordered;
+    if(f==='done') return o.ordered;
+    if(f==='vc') return o.vc;
+    if(f==='ws') return o.ws;
+    return true;
+  });
+  document.getElementById('outletGrid').innerHTML = list.map(o=>{
+    const sel=o.id===state.selectedOutletId?'selected':'';
+    const cls=o.ordered?'outlet-done':'outlet-pending';
+    return `<div class="outlet-item ${sel}" onclick="selectOutlet('${o.id}')">
+      <div class="outlet-name">
+        <span class="${cls}">(${bnNum(o.sl)}) ${o.name}</span>
+        <span>
+          <button class="btn btn-dark btn-sm" onclick="event.stopPropagation();editOutlet('${o.id}')">✏️</button>
+          <button class="btn btn-primary btn-sm" onclick="event.stopPropagation();deleteOutlet('${o.id}')">✖</button>
+        </span>
+      </div>
+      <div class="outlet-meta">${o.addr} • ${o.mobile}</div>
+      <div>
+        ${o.ws?`<span class="badge badge-ws"><b>(Wh/s)</b></span>`:''}
+        <span class="badge ${o.ordered?'badge-ok':'badge-no'}">${o.ordered?'Ok ND ✅':'No ND ❌'}</span>
+        ${o.vc?`<span class="badge badge-vc">${fridgeSymbolSVG()} ${o.delivered?'Active ✅':'Inactive ❌'}</span>`:''}
+        ${o.sb?`<span class="badge badge-sb">${billboardSymbolSVG()} Signboard</span>`:''}
+      </div>
+    </div>`;
+  }).join('');
+}
+function selectOutlet(id){
+  state.selectedOutletId=id;
+  const o=state.outlets.find(x=>x.id===id);
+  if(o) state.currentOrder=JSON.parse(JSON.stringify(o.items||[]));
+  memoDiscount.value=o?.discount||0; btPanel.style.display='none';
+  saveState(); renderAll(); printableMemo.scrollIntoView({behavior:'smooth'});
+}
+function addOutletPrompt(){
+  const raw=prompt('দোকানের নাম (সিরিয়ালসহ লিখতে পারেন, যেমন: (২) কামাল স্টোর):'); if(!raw) return;
+  const p=splitSerial(raw), name=p.name, total=routeList(state,state.activeRouteId).length;
+  const pos=p.sl||+enNum(prompt('সিরিয়াল নাম্বার:',total+1)||'')||total+1;
+  const addr=prompt('ঠিকানা:','শিববাড়ি')||'';
+  const code=prompt('Outlet ID No:','')||'';
+  const mobile=prompt('মোবাইল নাম্বার:','017')||'';
+  const vc=confirm('ফ্রিজ (VC Cooler) আছে?');
+  const sb=confirm('সাইনবোর্ড আছে?');
+  const ws=confirm('Wholesale (Wh/s) দোকান?');
+  const newO={id:`${state.activeRouteId}-${Date.now()}`,routeId:state.activeRouteId,name,addr,code,mobile,vc,sb,ws,ordered:false,delivered:false,items:[]};
+  state.outlets.push(newO); placeAt(newO,pos); state.selectedOutletId=newO.id; saveState(); renderAll();
+}
+function editOutlet(id){
+  const o=state.outlets.find(x=>x.id===id); if(!o) return;
+  const sl=+enNum(prompt('সিরিয়াল নাম্বার:',o.sl)||'');
+  const raw=prompt('দোকানের নাম:',o.name), p=raw?splitSerial(raw):null; if(p) o.name=p.name;
+  const pos=p&&p.sl||sl; if(pos) placeAt(o,pos);
+  const addr=prompt('ঠিকানা:',o.addr); if(addr!==null) o.addr=addr;
+  const code=prompt('Outlet ID No:',o.code||''); if(code!==null) o.code=code;
+  const mobile=prompt('মোবাইল:',o.mobile); if(mobile!==null) o.mobile=mobile;
+  o.vc=confirm('ফ্রিজ (VC Cooler) আছে?'); o.sb=confirm('সাইনবোর্ড আছে?'); o.ws=confirm('Wholesale (Wh/s) দোকান?');
+  saveState(); renderAll();
+}
+function deleteOutlet(id){ if(!confirm('দোকানটি মুছে ফেলবেন?')) return; state.outlets=state.outlets.filter(x=>x.id!==id); orderOutlets(state); saveState(); renderAll(); }
+
+function renderProductGrid(){
+  const q=(prodSearch.value||'').toLowerCase();
+  prodGrid.innerHTML=state.products.filter(p=>p.name.toLowerCase().includes(q)).map(p=>`<div class="prod-cell">
+    <button class="prod-btn" onclick="addProductToOrder(${p.id})"><strong>${p.name}</strong><small>${p.u?`${p.pack} • প্রতি ${p.u} ${p.price} TK`:`১ কার্টুন = ${p.pcs} পিস • ${p.price} TK`}</small></button>
+    ${p.u?'':`<button class="pcs-btn" onclick="addPieces(${p.id})">🧃 পিস দিন (প্রতি ${n2(p.price/(p.pcs||1))} TK)</button>`}</div>`).join('');
+}
+
+const n2=x=>Math.round((x+Number.EPSILON)*100)/100;
+function ctnOf(it,p){ return (it.ctnQty||0)+(it.pcsQty||0)/(p.pcs||1); }
+function moneyOf(it,p){ return n2(ctnOf(it,p)*p.price); }
+function qtyText(it){ const u=state.products.find(p=>p.id===it.id)?.u; if(u) return `${n2(it.ctnQty||0)} ${u}`; return [it.ctnQty?`${it.ctnQty} Ctn`:'',it.pcsQty?`${it.pcsQty} Pcs`:''].filter(Boolean).join(' ')||'0'; }
+function orderLine(id){ let it=state.currentOrder.find(x=>x.id===id); if(!it){ it={id,ctnQty:0,pcsQty:0}; state.currentOrder.push(it); } return it; }
+function normalize(it){ const p=state.products.find(x=>x.id===it.id), size=p?.pcs||1; const total=Math.round(it.ctnQty||0)*size+(it.pcsQty||0); it.ctnQty=Math.floor(total/size); it.pcsQty=total%size; }
+function commitOrder(){
+  const o=state.outlets.find(x=>x.id===state.selectedOutletId); if(!o) return;
+  const items=copy(state.currentOrder.filter(x=>x.ctnQty>0||x.pcsQty>0));
+  const shift=(list,sign)=>(list||[]).forEach(it=>{ const p=state.products.find(x=>x.id===it.id); if(p) state.salesCtn[p.id]=Math.max(0,+((state.salesCtn[p.id]||0)+sign*ctnOf(it,p)).toFixed(6)); });
+  shift(o.items,-1); shift(items,1);
+  o.items=items; o.ordered=items.length>0; o.discount=Number(memoDiscount.value)||0;
+}
+function refreshOrder(){ commitOrder(); saveState(); renderAll(); }
+function addProductToOrder(id){ orderLine(id).ctnQty+=1; refreshOrder(); }
+function addPieces(id){
+  const p=state.products.find(x=>x.id===id), x=prompt(`${p.name}: কত পিস? (১ কার্টুন = ${p.pcs} পিস)`,1); const v=Math.floor(Number(x));
+  if(x===null || !(v>0)) return;
+  const it=orderLine(id); it.pcsQty=(it.pcsQty||0)+v; normalize(it); refreshOrder();
+}
+
+function updateOrderQty(id,val,field='ctnQty'){ const it=state.currentOrder.find(x=>x.id===id); if(it){ it[field]=Math.max(0,Math.floor(Number(val)||0)); normalize(it); } refreshOrder(); }
+
+function removeOrderItem(id){ state.currentOrder=state.currentOrder.filter(x=>x.id!==id); renderOrderEntry(); refreshOrder(); }
+function clearCurrentOrder(){ if(state.currentOrder.length && !confirm('এই দোকানের অর্ডার মুছে ফেলবেন?')) return; state.currentOrder=[]; renderOrderEntry(); refreshOrder(); }
+
+function renderOrderEntry(){
+  const o=state.outlets.find(x=>x.id===state.selectedOutletId);
+  activeOutletBadge.textContent=o?`${o.name}${o.code?' ('+o.code+')':''}`:'দোকান সিলেক্ট করুন';
+  orderEntryBody.innerHTML=state.currentOrder.map((it,i)=>{
+    const p=state.products.find(x=>x.id===it.id); if(!p) return '';
+    const box=(f,v)=>`<input type="number" min="0" value="${v||0}" style="width:52px;" onchange="updateOrderQty(${p.id},this.value,'${f}')">`;
+    return `<tr><td>${i+1}</td><td class="left">${p.name}</td><td>${p.pack||p.pcs}</td><td>${box('ctnQty',it.ctnQty)} ${p.u||''}</td><td>${p.u?'—':'🧃 '+box('pcsQty',it.pcsQty)}</td><td>${n2(p.price/(p.pcs||1))}</td><td><b>${moneyOf(it,p)}</b></td><td><button class="btn btn-primary btn-sm" onclick="removeOrderItem(${p.id})">✖</button></td></tr>`;
+  }).join('')||'<tr><td colspan="8">পণ্য সিলেক্ট করে অর্ডার যোগ করুন</td></tr>';
+  const head=orderEntryBody.closest('table').querySelector('thead tr');
+  head.innerHTML='<th>SL</th><th class="left">পণ্য</th><th>পিস/Ctn</th><th>Ctn</th><th>Pcs</th><th>পিস রেট</th><th>TK</th><th></th>';
+}
+
+function saveOrderToOutlet(){
+  const o=state.outlets.find(x=>x.id===state.selectedOutletId); if(!o) return alert('দোকান সিলেক্ট করুন।');
+  commitOrder(); saveState(); renderAll(); alert(`${o.name} এর মেমো সেভ হয়েছে!`);
+}
+
+function renderMemo(){
+  const o=state.outlets.find(x=>x.id===state.selectedOutletId)||{};
+  mCompName.textContent=state.compName; mCompAddr.textContent=state.compAddr;
+  mSrName.textContent=state.srName; mSrCall.textContent=state.srCall;
+  mOutletName.textContent=o.name||''; mOutletAddr.textContent=o.addr||'';
+  mOutletId.textContent=o.code||''; mOutletMob.textContent=o.mobile||'';
+  mOrderDate.textContent=state.orderDate; mDistName.textContent=state.distName;
+  mDistAddr.textContent=state.distAddr; mSrId.textContent=state.srId; mDelivDate.textContent=state.delivDate;
+  renderMemoPhotos();
+
+  let total=0;
+  memoItemsBody.innerHTML = state.currentOrder.filter(x=>x.ctnQty>0||x.pcsQty>0).map((it,i)=>{
+    const p=state.products.find(x=>x.id===it.id); if(!p) return '';
+    const rate=+(p.price/(p.pcs||1)).toFixed(1), price=moneyOf(it,p); total=n2(total+price);
+    return `<tr><td>${i+1}</td><td style="text-align:left;">${p.name}</td><td>${qtyText(it)}</td><td>${rate}</td><td>${price}</td></tr>`;
+  }).join('') || `<tr><td colspan="5">কোনো পণ্য নেই</td></tr>`;
+  const disc=Number(memoDiscount.value)||0;
+  mTotalBill.textContent=total; mDiscount.textContent=disc; mNetBill.textContent=Math.max(0,total-disc);
+}
+
+function getMemoPlainText(){ return printableMemo.innerText; }
+function shareToBluetoothPrint(){ const t=getMemoPlainText(); if(navigator.share) navigator.share({title:'PRAN Thermal Memo',text:t}).catch(()=>copyMemoText()); else {copyMemoText(); alert('মেমো কপি হয়েছে।');} }
+function copyMemoText(){ navigator.clipboard?.writeText(getMemoPlainText()); alert('Copied!'); }
+function downloadMemoTxt(){ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([getMemoPlainText()],{type:'text/plain;charset=utf-8'})); a.download='PRAN_Memo.txt'; a.click(); }
+function downloadMemoPDF(){
+  if(typeof html2pdf!=='undefined'){
+    html2pdf().from(printableMemo).set({margin:3,filename:'PRAN_Memo.pdf',image:{type:'png'},html2canvas:{scale:4,useCORS:true,backgroundColor:'#ffffff'}}).save().catch(()=>window.print());
+  } else {
+    window.print();
+  }
+}
+
+function renderCalendarP2(){
+  let h='';
+  const cur=dateOf(state.activeDate), y=cur.getFullYear(), m=cur.getMonth();
+  for(let d=1;d<=new Date(y,m+1,0).getDate();d++){
+    const k=keyOf(new Date(y,m,d)), isFri=new Date(y,m,d).getDay()===5;
+    const cls=wkCls(k)+' '+(isFri?(state.friStatus[k]==='open'?'fri-open':'fri-closed'):'');
+    h+=`<div class="cal-cell ${cls} ${d===state.selectedDay?'active-day':''}" onclick="clickDay('${k}',${isFri})">${d}${isFri?'(শুক্র)':''}</div>`;
+  }
+  calGridP2.innerHTML=h;
+  const r=ROUTES.find(x=>x.id===state.activeRouteId);
+  p2MonthLbl.textContent=state.monthName; p2SrName.textContent=state.srName;
+  p2DateDisplay.textContent=fmtDate(state.activeDate);
+  p2RouteDisplay.textContent=r?r.name:'Bilashpur';
+  p2OutQty.textContent=state.totalOutletQty??state.outlets.length; p2WsQty.textContent=state.totalWholesaleQty??state.outlets.filter(o=>o.ws).length;
+  p2VcQty.textContent=state.totalVcQty??state.outlets.filter(o=>o.vc).length; p2SsQty.textContent=state.totalSuperShopQty;
+}
+function clickDay(k,isFri){ if(isFri) state.friStatus[k]=state.friStatus[k]==='open'?'closed':'open'; setDate(k); }
+
+function renderPage2Table(){
+  const labels=[],halfArr=[],shortArr=[];
+  catTgtBody.innerHTML = state.products.map((p,i)=>{
+    const tgt=state.targets[p.id]||0, half=state.halfOrder[p.id]||0, full=state.salesCtn[p.id]||0;
+    const hShort=Math.max(0,tgt-half), hAch=tgt?Math.round((half/tgt)*100):0, fShort=Math.max(0,tgt-full);
+    labels.push(p.name); halfArr.push(half); shortArr.push(n2(fShort));
+    return `<tr><td>${i+1}</td><td class="left">${p.name}</td>
+      <td class="editable" onclick="editMapVal('halfOrder',${p.id})">${half}</td><td>${n2(hShort)}</td><td class="${tgt?achClass(hAch):''}">${hAch}%</td>
+      <td>${n2(fShort)}</td><td>${n2(tgt+fShort)}</td></tr>`;
+  }).join('');
+  drawChart('catChart','bar',labels,[{label:'Till Now Order Ctn',data:halfArr,backgroundColor:'#1565c0'},{label:'Total Shortfall Ctn',data:shortArr,backgroundColor:'#ea580c'}]);
+}
+
+function valueOf(map){ return n2(state.products.reduce((t,p)=>t+(map?.[p.id]||0)*p.price,0)); }
+function itemsValue(items){ return (items||[]).reduce((t,it)=>{ const p=state.products.find(x=>x.id===it.id); return t+(p?moneyOf(it,p):0); },0); }
+const hasVal=m=>Object.keys(m||{}).length>0;
+function dayTotals(k){
+  const r=state.days[k]||{}, rows=Object.entries(r.outlets||{});
+  const order=valueOf(r.salesCtn);
+  const wsFix=r.wsFix;
+  const whole=rows.reduce((t,[id,o])=>t+(state.outlets.find(x=>x.id===id)?.ws?itemsValue(o.items):0),0);
+  const ret=valueOf(r.returnStock), dmg=valueOf(r.damageStock), sales=Math.max(0,n2(valueOf(r.salesCtn)-ret-dmg));
+  const com=hasVal(r.cmTk)?sumMap(r.cmTk):(r.commission||0);
+  return {order,whole:hasVal(r.wsTk)?sumMap(r.wsTk):(wsFix??whole),ret,dmg,sales,com,only:Math.max(0,sales-com)};
+}
+function editDay(k,field,label){
+  if(k!==state.activeDate) setDate(k);
+  const day=ensureDay(k);
+  const x=prompt(`${fmtDate(k)} — ${label}:`,day[field]??''); if(x===null) return;
+  if(x.trim()==='') delete day[field]; else if(!isNaN(Number(x))) day[field]=Number(x); else return alert('শুধু সংখ্যা লিখুন।');
+  persist(); renderAll();
+}
+function renderPage3(){
+  captureDay();
+  p3SrName.textContent=state.srName; p3MTarget.textContent=state.monthlyTarget; p3Month.textContent=state.monthName;
+  const month=state.activeDate.slice(0,7);
+  const keys=Object.keys(state.days).filter(k=>{
+    if(!k.startsWith(month)) return false;
+    const t=dayTotals(k), r=state.days[k];
+    return k===state.activeDate || t.order || t.sales || t.ret || r.tkTarget!==undefined;
+  }).sort();
+  const baseDaily=Math.round(state.monthlyTarget/(state.workingDaysTotal||28));
+  let carry=0, totalOrd=0, totalSales=0, worked=0, rows='', dL=[], dO=[], dS=[];
+  keys.forEach(k=>{
+    const t=dayTotals(k), tgt=state.days[k].manualTgt?(state.days[k].tkTarget??baseDaily):(autoTgt(k)?valueOf(autoTgt(k)):(state.days[k].tkTarget??baseDaily)), rdt=tgt+carry;
+    const ach=rdt?Math.round((t.sales/rdt)*100):0, short=Math.max(0,rdt-t.sales);
+    totalOrd+=t.order; totalSales+=t.sales; if(t.order||t.sales) worked++;
+    dL.push(Number(k.slice(8))); dO.push(t.order); dS.push(t.sales);
+    rows+=`<tr class="${wkCls(k)}"${k===state.activeDate?' style="outline:2px solid #1565c0;"':''}><td class="editable" onclick="setDate('${k}')">${fmtDate(k)}</td><td class="editable" onclick="editDay('${k}','tkTarget','দিনের টার্গেট (TK)')">${tgt}</td><td>${t.order}</td><td>${t.ret}</td><td>${t.sales}</td><td>${t.whole}</td><td class="editable" onclick="editDay('${k}','commission','কমিশন (TK)')">${t.com}</td><td>${t.only}</td><td class="${achClass(ach)}">${ach}%</td><td>${short}</td><td>${rdt}</td><td>${Math.max(0,state.workingDaysTotal-worked)}</td></tr>`;
+    if(t.order||t.sales) carry=short;
+  });
+  dailyReportBody.innerHTML=rows;
+  kpiMonthlyTgt.textContent=state.monthlyTarget.toLocaleString(); kpiWorkingDay.textContent=Math.max(0,state.workingDaysTotal-worked);
+  kpiTotalOrder.textContent=totalOrd.toLocaleString(); kpiTotalSales.textContent=totalSales.toLocaleString();
+  drawChart('dailyChart','line',dL,[{label:'Order',data:dO,borderColor:'#1565c0',fill:false},{label:'Sales',data:dS,borderColor:'#15803d',fill:false}]);
+
+  orderReportDate.textContent=fmtDate(state.activeDate);
+  const done=state.outlets.filter(o=>(o.items||[]).length);
+  orderReportBody.innerHTML=done.map((o,i)=>`<tr><td>${i+1}</td><td class="left">${o.name}</td><td class="left">${o.items.map(it=>`${state.products.find(p=>p.id===it.id)?.name||'?'} — ${qtyText(it)}`).join('<br>')}</td><td>${itemsValue(o.items)}</td></tr>`).join('')
+    + (done.length?`<tr><th colspan="3">মোট</th><th>${done.reduce((t,o)=>t+itemsValue(o.items),0)}</th></tr>`:'<tr><td colspan="4">এই তারিখে কোনো অর্ডার সেভ হয়নি</td></tr>');
+
+  const weeks=[['1st Week',25,1,7],['2nd Week',35,8,14],['3rd Week',25,15,21],['4th Week',15,22,31]];
+  const wAch=[];
+  weeklyTablesContainer.innerHTML = weeks.map(([w,pct,from,to])=>{
+    const wTgt=Math.round(state.monthlyTarget*pct/100), inWeek=keys.filter(k=>+k.slice(8)>=from && +k.slice(8)<=to);
+    const total=inWeek.reduce((t,k)=>t+dayTotals(k).sales,0);
+    wAch.push(wTgt?Math.round(total/wTgt*100):0);
+    const body=ROUTES.map(r=>{
+      const ds=inWeek.filter(k=>ROUTE_BY_DAY[dateOf(k).getDay()]===r.id);
+      const o=ds.reduce((t,k)=>t+dayTotals(k).order,0), sl=ds.reduce((t,k)=>t+dayTotals(k).sales,0), tg=weekRouteTk(month,from,to,r.id) ?? Math.round(wTgt/6), a=tg?Math.round(sl/tg*100):0;
+      const dk=monthKeys(month).find(k=>+k.slice(8)>=from&&+k.slice(8)<=to&&routeOf(k)===r.id);
+      return `<tr class="${dk?wkCls(dk):''}"><td>${r.day}</td><td>${r.name}</td><td>${tg}</td><td>${o}</td><td>${sl}</td><td class="${achClass(a)}">${a}%</td></tr>`;
+    }).join('');
+    return `<div style="margin-bottom:8px;"><b class="wkhead ${weekCls(month,from)}">🎯 ${w} Target-${pct}% (${wTgt} TK)</b><div class="table-wrap"><table><thead><tr><th>Day</th><th>Route</th><th>Target</th><th>Order</th><th>Sales</th><th>Achiv%</th></tr></thead><tbody>${body}</tbody></table></div></div>`;
+  }).join('');
+  drawChart('weeklyChart','bar',weeks.map(w=>w[0]),[{label:'Achievement %',data:wAch,backgroundColor:'#1e3a8a'}]);
+}
+
+function renderMonthBar(){
+  const y=state.activeDate.slice(0,4), m=+state.activeDate.slice(5,7);
+  monthBar.innerHTML=MONTHS.map((n,i)=>`<button class="${i+1===m?'active':''}" onclick="openMonth(${i+1})">${n.slice(0,3)}</button>`).join('')
+    +`<button class="year" onclick="switchPage(8,navBtn(8))">${y} Summary</button>`;
+  const b=monthBar.querySelector('.active'); monthBar.scrollLeft=b.offsetLeft-monthBar.clientWidth/2;
+}
+function openMonth(m){
+  const pre=`${state.activeDate.slice(0,4)}-${String(m).padStart(2,'0')}`;
+  const last=Object.keys(state.days).filter(k=>k.startsWith(pre)).sort().pop();
+  const k=todayKey().startsWith(pre)?todayKey():(last||pre+'-01');
+  if(document.getElementById('page8').classList.contains('active')) switchPage(3,navBtn(3));
+  setDate(k);
+}
+function monthTotals(pre){
+  const keys=Object.keys(state.days).filter(k=>k.startsWith(pre));
+  const t={order:0,ret:0,sales:0,worked:0,prod:{}};
+  keys.forEach(k=>{
+    const d=dayTotals(k), r=state.days[k];
+    t.order+=d.order; t.ret+=d.ret; t.sales+=d.sales; if(d.order||d.sales) t.worked++;
+    state.products.forEach(p=>{
+      const x=t.prod[p.id]||(t.prod[p.id]={tgt:0,sales:0,ret:0});
+      x.tgt+=r.targets?.[p.id]||0; x.sales+=r.salesCtn?.[p.id]||0; x.ret+=r.returnStock?.[p.id]||0; x.dmg=(x.dmg||0)+(r.damageStock?.[p.id]||0);
+    });
+  });
+  t.target=(keys.length||state.months[pre])?monthSetting(pre).target:0;
+  return t;
+}
+function renderMonthProducts(){
+  const pre=state.activeDate.slice(0,7), t=monthTotals(pre), goal=state.months[pre]?.prodTgt||{};
+  monthProdTitle.textContent=`${state.monthName} — পণ্য রিপোর্ট`;
+  monthProdBody.innerHTML=state.products.map(p=>{ const x=t.prod[p.id]||{sales:0,ret:0}, g=goal[p.id]||0, net=n2(Math.max(0,x.sales-x.ret-(x.dmg||0))), a=g?Math.round(net/g*100):0;
+    return `<tr><td class="left">${p.name}</td><td>${g}</td><td>${n2(x.sales)}</td><td>${n2(x.ret)}</td><td>${net}</td><td class="${g?achClass(a):''}">${a}%</td><td>${n2(net*p.price)}</td></tr>`; }).join('');
+}
+
+function yearRows(){
+  const y=state.activeDate.slice(0,4);
+  return MONTHS.map((n,i)=>({name:n,...monthTotals(`${y}-${String(i+1).padStart(2,'0')}`)}));
+}
+function renderYear(){
+  captureDay();
+  const rows=yearRows(), sum=f=>rows.reduce((t,r)=>t+r[f],0), pct=(a,b)=>b?Math.round(a/b*100):0;
+  const y=state.activeDate.slice(0,4), tgt=sum('target'), sales=sum('sales');
+  yearTitle.textContent=`Yearly Summary ${y}`;
+  yearKpi.innerHTML=[['মোট Target',tgt],['মোট Order',sum('order')],['মোট Sales',sales],['Achievement',pct(sales,tgt)+'%']]
+    .map(([l,v])=>`<div class="kpi"><div class="val">${v.toLocaleString()}</div><div class="lbl">${l}</div></div>`).join('');
+  yearBody.innerHTML=rows.map((r,i)=>`<tr><td class="left editable" onclick="openMonth(${i+1})">${r.name}</td><td>${r.target}</td><td>${r.order}</td><td>${r.ret}</td><td>${r.sales}</td><td class="${r.target?achClass(pct(r.sales,r.target)):''}">${pct(r.sales,r.target)}%</td><td>${r.worked}</td></tr>`).join('')
+    +`<tr><th class="left">মোট</th><th>${tgt}</th><th>${sum('order')}</th><th>${sum('ret')}</th><th>${sales}</th><th>${pct(sales,tgt)}%</th><th>${sum('worked')}</th></tr>`;
+  const L=rows.map(r=>r.name.slice(0,3));
+  drawChart('yearBar','bar',L,[{label:'Target',data:rows.map(r=>r.target),backgroundColor:'#1565c0'},{label:'Order',data:rows.map(r=>r.order),backgroundColor:'#ea580c'},{label:'Sales',data:rows.map(r=>r.sales),backgroundColor:'#15803d'}]);
+  drawChart('yearLine','line',L,[{label:'Achievement %',data:rows.map(r=>pct(r.sales,r.target)),borderColor:'#c62828'}]);
+  drawChart('yearPie','pie',L,rows.map(r=>r.sales),L.map((_,i)=>`hsl(${i*30},65%,48%)`));
+  drawChart('yearProd','bar',state.products.map(p=>p.name),[{label:'Sales Ctn',data:state.products.map(p=>n2(rows.reduce((t,r)=>t+(r.prod[p.id]?.sales||0),0))),backgroundColor:'#14532d'}]);
+}
+function downloadYearCsv(){
+  const csv='Month,Target,Order,Return,Sales,Working Days\n'+yearRows().map(r=>[r.name,r.target,r.order,r.ret,r.sales,r.worked].join(',')).join('\n');
+  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv'})); a.download=`Yearly_${state.activeDate.slice(0,4)}.csv`; a.click();
+}
+
+function renderEntryForms(){
+  const pre=state.activeDate.slice(0,7), goal=state.months[pre]?.prodTgt||{};
+  monthTgtTitle.textContent=`📌 ${state.monthName} মাসের টার্গেট সাবমিট`;
+  monthTgtBody.innerHTML=state.products.map(p=>`<tr><td class="left">${p.name}</td><td>${p.pack||p.pcs}</td><td><input type="number" min="0" step="any" id="mt_${p.id}" value="${goal[p.id]||''}" style="width:90px;"></td></tr>`).join('');
+}
+function submitMonthTarget(){
+  const goal={}; state.products.forEach(p=>{ const v=Number(document.getElementById('mt_'+p.id).value); if(v>0) goal[p.id]=v; });
+  const m=state.activeDate.slice(0,7), total=valueOf(goal);
+  if(total) state.monthlyTarget=total;
+  state.months[m]={...state.months[m],prodTgt:goal,target:state.monthlyTarget,workDays:state.workingDaysTotal};
+  applyAutoMonth(m); persist(); renderAll(); alert(`${state.monthName} মাসের টার্গেট সেভ হয়েছে: ${state.monthlyTarget} TK`);
+}
+function itemsCtn(items){ return (items||[]).reduce((t,it)=>{ const p=state.products.find(x=>x.id===it.id); return t+(p?toCtn(p.id,ctnOf(it,p)):0); },0); }
+function renderWholesale(){
+  captureDay();
+  const pre=state.activeDate.slice(0,7), shops=state.outlets.filter(o=>o.ws), sum=[0,0,0,0];
+  wsMonthTitle.textContent=`🏬 ${state.monthName} — Wh/S অর্ডার ও বিক্রি`;
+  wsMonthBody.innerHTML=shops.map(o=>{
+    const v=[0,0,0,0];
+    Object.keys(state.days).filter(k=>k.startsWith(pre)).forEach(k=>{ const r=state.days[k].outlets?.[o.id]; if(!r) return;
+      v[0]+=itemsCtn(r.items); v[1]+=itemsValue(r.items); v[2]+=itemsCtn(r.sold); v[3]+=itemsValue(r.sold); });
+    v.forEach((x,i)=>sum[i]+=x);
+    return `<tr><td class="left">${o.name}</td>${v.map(x=>`<td>${n2(x)}</td>`).join('')}</tr>`;
+  }).join('')+`<tr><th class="left">মোট</th>${sum.map(x=>`<th>${n2(x)}</th>`).join('')}</tr>`;
+  wsDayTitle.textContent=`${fmtDate(state.activeDate)} — বিক্রি সাবমিট`;
+  const list=shops.filter(o=>(o.items||[]).length||(o.sold||[]).length);
+  wsDayList.innerHTML=list.map(o=>{
+    const ids=[...new Set([...(o.items||[]),...(o.sold||[])].map(x=>x.id))];
+    const rows=ids.map(id=>{ const p=state.products.find(x=>x.id===id); if(!p) return '';
+      const ord=(o.items||[]).find(x=>x.id===id)||{}, sold=(o.sold||[]).find(x=>x.id===id)||{};
+      const box=(f)=>`<input type="number" min="0" id="ws_${f}_${o.id}_${id}" value="${sold[f]||0}" style="width:52px;">`;
+      return `<tr><td class="left">${p.name}<br><small>১ Ctn = ${p.pcs} পিস</small></td><td>${qtyText(ord)}</td><td>${box('ctnQty')}</td><td>${box('pcsQty')}</td></tr>`; }).join('');
+    return `<b>${o.name}</b><div class="table-wrap"><table><thead><tr><th class="left">পণ্য</th><th>অর্ডার</th><th>বিক্রি Ctn</th><th>বিক্রি Pcs</th></tr></thead><tbody>${rows}</tbody></table></div>
+      <div class="btn-row" style="margin-bottom:10px;"><button class="btn btn-blue" onclick="sellAll('${o.id}')">পুরো অর্ডার বিক্রি</button><button class="btn btn-green" onclick="saveSold('${o.id}')">✅ বিক্রি সেভ</button></div>`;
+  }).join('')||'এই তারিখে কোনো Wh/S অর্ডার নেই। Route পেজে Wh/S দোকান বেছে অর্ডার সেভ করুন।';
+}
+function sellAll(id){ const o=state.outlets.find(x=>x.id===id); o.sold=copy(o.items); saveState(); renderAll(); }
+function saveSold(id){
+  const o=state.outlets.find(x=>x.id===id);
+  const ids=[...new Set([...(o.items||[]),...(o.sold||[])].map(x=>x.id))];
+  o.sold=ids.map(pid=>{ const get=f=>Math.max(0,Math.floor(Number(document.getElementById(`ws_${f}_${id}_${pid}`)?.value)||0)); const it={id:pid,ctnQty:get('ctnQty'),pcsQty:get('pcsQty')}; normalize(it); return it; }).filter(x=>x.ctnQty||x.pcsQty);
+  saveState(); renderAll(); alert('বিক্রি সেভ হয়েছে!');
+}
+
+let fsMode='day';
+function fsSetMode(m){ fsMode=m; renderFull(); extraCharts(); }
+function fsDay(){ const d=ensureDay(state.activeDate); return d.fs||(d.fs={}); }
+function fsAdd(id,n){ const fs=fsDay(), x=fs[id]||(fs[id]={c:0,p:0}); x.c=Math.max(0,x.c+n); if(!x.c&&!x.p) delete fs[id]; fsMode='day'; persist(); renderFull(); extraCharts(); }
+function fsPcs(id,val){ const fs=fsDay(), p=state.products.find(x=>x.id===id), x=fs[id]||(fs[id]={c:0,p:0}); const v=Math.max(0,Math.floor(Number(val)||0)); x.c+=Math.floor(v/p.pcs); x.p=v%p.pcs; if(!x.c&&!x.p) delete fs[id]; persist(); renderFull(); extraCharts(); }
+function fsClear(){ if(!confirm(`${fmtDate(state.activeDate)} এর Summary তালিকা খালি করবেন?`)) return; delete ensureDay(state.activeDate).fs; persist(); renderFull(); extraCharts(); }
+function fsKeys(){ const pre=state.activeDate.slice(0,7); return fsMode==='day'?[state.activeDate]:Object.keys(state.days).filter(k=>k.startsWith(pre)).sort(); }
+function fsData(){
+  const keys=fsKeys();
+  const rows=state.products.map(p=>{
+    const pieces=keys.reduce((t,k)=>{ const x=state.days[k]?.fs?.[p.id]; return t+(x?x.c*p.pcs+x.p:0); },0);
+    return {p,pieces,c:Math.floor(pieces/p.pcs),pc:pieces%p.pcs,tk:n2(pieces*p.price/p.pcs)};
+  }).filter(r=>r.pieces);
+  const total=n2(rows.reduce((t,r)=>t+r.tk,0)), ws=n2(keys.reduce((t,k)=>t+dayTotals(k).whole,0)), com=n2(keys.reduce((t,k)=>t+(state.days[k]?dayTotals(k).com:0),0));
+  return {rows,total,ws,com,final:n2(total-(ws+com))};
+}
+function renderShopOrder(){
+  const shops={}, prods={};
+  fsKeys().forEach(k=>Object.entries(state.days[k]?.outlets||{}).forEach(([id,r])=>(r.items||[]).forEach(it=>{
+    const p=state.products.find(x=>x.id===it.id), o=state.outlets.find(x=>x.id===id); if(!p||!o||!ctnOf(it,p)) return;
+    shops[o.name]=(shops[o.name]||0)+moneyOf(it,p); prods[p.id]=(prods[p.id]||0)+ctnOf(it,p); })));
+  const block=(title,rows,color)=>{ const max=Math.max(...rows.map(r=>r[1]),1);
+    return `<div style="font-weight:800;font-size:13px;margin:8px 0 4px;">${title}</div>`+rows.map(([n,v,t])=>`<div style="display:grid;grid-template-columns:42% 1fr 72px;gap:6px;align-items:center;font-size:11.5px;font-weight:700;padding:2px 0;"><span>${n}</span><span style="height:11px;border-radius:3px;background:${color};width:${Math.max(2,v/max*100)}%;"></span><span style="text-align:right;">${t}</span></div>`).join(''); };
+  const s=Object.entries(shops).map(([n,v])=>[n,v,`${n2(v)} TK`]);
+  const pr=state.products.filter(p=>prods[p.id]).map(p=>{ const q=prods[p.id]; return [p.name,q,p.u?`${n2(q)} ${p.u}`:`${Math.floor(q+1e-6)} Ctn${Math.round((q%1)*p.pcs)%p.pcs?` ${Math.round((q%1)*p.pcs)} Pcs`:''}`]; });
+  soPeriod.textContent=fsMode==='day'?fmtDate(state.activeDate):state.monthName;
+  soBox.innerHTML=s.length?block(`দোকানভিত্তিক অর্ডার (${s.length}টি, মোট ${n2(s.reduce((t,r)=>t+r[1],0))} TK)`,s,'#1565c0')+block('পণ্যভিত্তিক অর্ডার',pr,'#15803d'):'এই সময়ে কোনো দোকানের অর্ডার নেই।';
+}
+function renderFull(){
+  captureDay();
+  const day=fsMode==='day', d=fsData();
+  renderShopOrder();
+  fsDayBtn.className='btn '+(day?'btn-primary':'btn-dark'); fsMonthBtn.className='btn '+(day?'btn-dark':'btn-primary');
+  fsPeriod.textContent=day?fmtDate(state.activeDate):state.monthName;
+  fsPick.innerHTML=state.products.map(p=>{ const x=state.days[state.activeDate]?.fs?.[p.id]; return `<button class="${x?'on':''}" onclick="fsAdd(${p.id},1)">${p.name}${x?.c?` (${x.c})`:''}</button>`; }).join('');
+  fsBody.innerHTML=d.rows.map((r,i)=>`<tr><td>${i+1}</td><td class="left">${r.p.name}</td><td>${day?`<button class="btn btn-orange btn-sm" data-html2canvas-ignore onclick="fsAdd(${r.p.id},-1)">−</button> `:''}<b>${r.c}</b></td><td>${r.tk}</td><td>${r.p.u?'—':day?`<input type="number" min="0" value="${r.pc}" style="width:52px;" onchange="fsPcs(${r.p.id},this.value)">`:r.pc}</td></tr>`).join('')||'<tr><td colspan="5">উপরের পণ্যে চাপ দিন, প্রতি চাপে ১ কার্টুন যোগ হবে</td></tr>';
+  const line=(label,v,field)=>`<div class="fs-line"><span>${label}</span><span${day&&field?` class="editable" onclick="editDay('${state.activeDate}','${field}','${label}')"`:''}>${v.toLocaleString()} TK</span></div>`;
+  fsTotals.innerHTML=line('Total Summary Value',d.total)+line('Total Wholesale',d.ws,hasVal(state.wsTk)?null:'wsFix')+line('Total Commission',d.com,hasVal(state.cmTk)?null:'commission')
+    +`<div class="fs-line final"><span>Total Final Summary Value</span><span>${d.final.toLocaleString()} TK</span></div>`;
+}
+
+/* ---------- PDF / Excel / CSV ---------- */
+function exportSections(scope){
+  captureDay();
+  const d=fsData(), period=fsMode==='day'?fmtDate(state.activeDate):state.monthName;
+  const summary={name:'Full Summary',rows:[['পণ্য','কার্টুন','পিস','TK'],...d.rows.map(r=>[r.p.name,r.c,r.pc,r.tk]),['Total Summary Value','','',d.total],['Total Wholesale','','',d.ws],['Total Commission','','',d.com],['Total Final Summary Value','','',d.final],['সময়',period,'','']]};
+  if(scope==='report') return [summary];
+  const keys=Object.keys(state.days).filter(k=>scope==='all'||k.startsWith(state.activeDate.slice(0,7))).sort();
+  const prod=id=>state.products.find(p=>p.id===id);
+  const daily=[['তারিখ','Order TK','Return TK','Sales TK','Wholesale TK','Commission TK']], entry=[['তারিখ','পণ্য','Target Ctn','Order Ctn','Return Ctn','Damage Pcs','Sales Ctn']],
+    orders=[['তারিখ','দোকান','Wh/S','পণ্য','অর্ডার Ctn','অর্ডার Pcs','অর্ডার TK','বিক্রি Ctn','বিক্রি Pcs','বিক্রি TK']], full=[['তারিখ','পণ্য','কার্টুন','পিস','TK']], month=[['মাস','পণ্য','Target Ctn']];
+  keys.forEach(k=>{
+    const r=state.days[k], t=dayTotals(k), date=fmtDate(k);
+    daily.push([date,t.order,t.ret,t.sales,t.whole,t.com]);
+    state.products.forEach(p=>{
+      const g=r.targets?.[p.id]||0, o=r.salesCtn?.[p.id]||0, x=r.returnStock?.[p.id]||0;
+      const dm=r.damageStock?.[p.id]||0;
+      if(g||o||x||dm) entry.push([date,p.name,n2(g),n2(o),n2(x),Math.round(dm*p.pcs),n2(Math.max(0,o-x-dm))]);
+      const f=r.fs?.[p.id]; if(f) full.push([date,p.name,f.c,f.p,n2((f.c+f.p/p.pcs)*p.price)]);
+    });
+    Object.entries(r.outlets||{}).forEach(([oid,v])=>{
+      const o=state.outlets.find(z=>z.id===oid);
+      new Set([...(v.items||[]),...(v.sold||[])].map(z=>z.id)).forEach(id=>{
+        const p=prod(id); if(!p) return;
+        const a=(v.items||[]).find(z=>z.id===id), b=(v.sold||[]).find(z=>z.id===id);
+        orders.push([date,o?o.name:oid,o?.ws?'হ্যাঁ':'',p.name,a?.ctnQty||0,a?.pcsQty||0,a?moneyOf(a,p):0,b?.ctnQty||0,b?.pcsQty||0,b?moneyOf(b,p):0]);
+      });
+    });
+  });
+  Object.keys(state.months).sort().forEach(m=>{ if(scope!=='all'&&m!==state.activeDate.slice(0,7)) return;
+    Object.entries(state.months[m].prodTgt||{}).forEach(([id,v])=>{ const p=prod(+id); if(p) month.push([m,p.name,v]); }); });
+  const list=[summary,{name:'Daily',rows:daily},{name:'Daily Entry',rows:entry},{name:'Outlet Orders',rows:orders},{name:'Full Summary By Date',rows:full},{name:'Monthly Target',rows:month}];
+  if(scope==='all') list.push(
+    {name:'Yearly',rows:[['মাস','Target','Order','Return','Sales','কাজের দিন'],...yearRows().map(r=>[r.name,r.target,r.order,r.ret,r.sales,r.worked])]},
+    {name:'Outlets',rows:[['রুট','দোকান','ঠিকানা','Outlet ID','মোবাইল','VC','Sign','Wh/S'],...state.outlets.map(o=>[ROUTES.find(r=>r.id===o.routeId)?.bn||'',o.name,o.addr,o.code,o.mobile,o.vc?'Yes':'',o.sb?'Yes':'',o.ws?'Yes':''])]},
+    {name:'Products',rows:[['পণ্য','পিস/Ctn','Ctn দাম','বর্তমান স্টক Ctn'],...state.products.map(p=>[p.name,p.pcs,p.price,n2((state.openingStock[p.id]||0)-(state.salesCtn[p.id]||0)+(state.returnStock[p.id]||0)+(state.chalanStock[p.id]||0))])]});
+  return list;
+}
+function toCsv(sections){
+  const cell=v=>{ let t=String(v??''); if(typeof v!=='number' && /^[=+\-@]/.test(t)) t="'"+t; return /[",\n]/.test(t)?`"${t.replace(/"/g,'""')}"`:t; };
+  return new Blob(['\ufeff'+sections.map(x=>[x.name,...x.rows.map(r=>r.map(cell).join(','))].join('\r\n')).join('\r\n\r\n')],{type:'text/csv'});
+}
+function zipStore(files){
+  const enc=new TextEncoder(), table=Array.from({length:256},(_,n)=>{ for(let k=0;k<8;k++) n=n&1?0xedb88320^(n>>>1):n>>>1; return n>>>0; });
+  const crc=b=>{ let c=0xffffffff; for(const x of b) c=table[(c^x)&255]^(c>>>8); return (c^0xffffffff)>>>0; };
+  const u16=n=>[n&255,n>>8&255], u32=n=>[...u16(n&65535),...u16(n>>>16)];
+  const parts=[], central=[]; let off=0;
+  files.forEach(([name,text])=>{
+    const nm=enc.encode(name), data=enc.encode(text), head=[...u16(20),...u16(0),...u16(0),...u16(0),...u16(33),...u32(crc(data)),...u32(data.length),...u32(data.length),...u16(nm.length),...u16(0)];
+    parts.push(new Uint8Array([...u32(0x04034b50),...head]),nm,data);
+    central.push(new Uint8Array([...u32(0x02014b50),...u16(20),...head,...u16(0),...u16(0),...u16(0),...u32(0),...u32(off)]),nm);
+    off+=30+nm.length+data.length;
+  });
+  const size=central.reduce((t,x)=>t+x.length,0);
+  return [...parts,...central,new Uint8Array([...u32(0x06054b50),...u32(0),...u16(files.length),...u16(files.length),...u32(size),...u32(off),...u16(0)])];
+}
+function toXlsx(sections){
+  const esc=v=>String(v??'').replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g,'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  const X='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>', R='http://schemas.openxmlformats.org/officeDocument/2006/relationships', M='application/vnd.openxmlformats-officedocument.spreadsheetml';
+  const files=[['[Content_Types].xml',`${X}<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="${M}.sheet.main+xml"/>${sections.map((_,i)=>`<Override PartName="/xl/worksheets/sheet${i+1}.xml" ContentType="${M}.worksheet+xml"/>`).join('')}</Types>`],
+    ['_rels/.rels',`${X}<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="${R}/officeDocument" Target="xl/workbook.xml"/></Relationships>`],
+    ['xl/workbook.xml',`${X}<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="${R}"><sheets>${sections.map((x,i)=>`<sheet name="${esc(x.name)}" sheetId="${i+1}" r:id="rId${i+1}"/>`).join('')}</sheets></workbook>`],
+    ['xl/_rels/workbook.xml.rels',`${X}<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${sections.map((_,i)=>`<Relationship Id="rId${i+1}" Type="${R}/worksheet" Target="worksheets/sheet${i+1}.xml"/>`).join('')}</Relationships>`]];
+  sections.forEach((x,i)=>files.push([`xl/worksheets/sheet${i+1}.xml`,`${X}<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><cols><col min="1" max="12" width="18" customWidth="1"/></cols><sheetData>${x.rows.map(r=>`<row>${r.map(v=>typeof v==='number'?`<c><v>${v}</v></c>`:`<c t="inlineStr"><is><t>${esc(v)}</t></is></c>`).join('')}</row>`).join('')}</sheetData></worksheet>`]));
+  return new Blob(zipStore(files),{type:M+'.sheet'});
+}
+/* ক্যানভাসে আঁকা হয়, তাই বাংলা লেখা ঠিক থাকে এবং ইন্টারনেট লাগে না */
+function toPdf(sections){
+  const W=1240,H=1754,M=50,RH=34, pages=[]; let c,g,y;
+  const newPage=()=>{ if(c) pages.push(atob(c.toDataURL('image/jpeg',0.85).split(',')[1])); c=document.createElement('canvas'); c.width=W; c.height=H; g=c.getContext('2d'); g.fillStyle='#fff'; g.fillRect(0,0,W,H); g.textBaseline='middle'; y=M; };
+  newPage();
+  sections.forEach(x=>{
+    const n=x.rows[0].length, first=x.name==='Full Summary'?2.5:1.4, unit=(W-2*M)/(n-1+first), widths=x.rows[0].map((_,i)=>unit*(i?1:first));
+    const row=(r,head)=>{ let left=M; r.forEach((v,i)=>{ g.strokeStyle='#999'; if(head){ g.fillStyle='#e2e8f0'; g.fillRect(left,y,widths[i],RH); } g.strokeRect(left,y,widths[i],RH); g.fillStyle='#000'; g.font=`${head?'bold ':''}${n>7?15:19}px sans-serif`; g.fillText(String(v??''),left+5,y+RH/2,widths[i]-10); left+=widths[i]; }); y+=RH; };
+    if(y>H-M-RH*4) newPage();
+    g.fillStyle='#c62828'; g.font='bold 28px sans-serif'; g.fillText(`${x.name} — ${state.srName}`,M,y+20); y+=50;
+    row(x.rows[0],true);
+    x.rows.slice(1).forEach(r=>{ if(y>H-M-RH){ newPage(); row(x.rows[0],true); } row(r); });
+    y+=30;
+  });
+  pages.push(atob(c.toDataURL('image/jpeg',0.85).split(',')[1]));
+  return pdfFromJpegs(pages,W,H,595,842);
+}
+function pdfFromJpegs(pages,W,H,PW,PH){
+  let out='%PDF-1.4\n'; const offs=[];
+  const obj=(id,body)=>{ offs[id]=out.length; out+=`${id} 0 obj\n${body}\nendobj\n`; };
+  obj(1,'<</Type/Catalog/Pages 2 0 R>>');
+  obj(2,`<</Type/Pages/Count ${pages.length}/Kids[${pages.map((_,i)=>`${3+i*3} 0 R`).join(' ')}]>>`);
+  pages.forEach((img,i)=>{ const id=3+i*3, draw=`q ${PW} 0 0 ${PH} 0 0 cm /I Do Q`;
+    obj(id,`<</Type/Page/Parent 2 0 R/MediaBox[0 0 ${PW} ${PH}]/Resources<</XObject<</I ${id+2} 0 R>>>>/Contents ${id+1} 0 R>>`);
+    obj(id+1,`<</Length ${draw.length}>>stream\n${draw}\nendstream`);
+    obj(id+2,`<</Type/XObject/Subtype/Image/Width ${W}/Height ${H}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${img.length}>>stream\n${img}\nendstream`);
+  });
+  const xref=out.length;
+  out+=`xref\n0 ${offs.length}\n0000000000 65535 f \n${offs.slice(1).map(o=>String(o).padStart(10,'0')+' 00000 n \n').join('')}trailer\n<</Size ${offs.length}/Root 1 0 R>>\nstartxref\n${xref}\n%%EOF`;
+  return new Blob([Uint8Array.from(out,ch=>ch.charCodeAt(0))],{type:'application/pdf'});
+}
+let exFile=null;
+function makeFile(type){
+  const scope=exScope.value, blob={pdf:toPdf,xlsx:toXlsx,csv:toCsv}[type](exportSections(scope));
+  const tag=scope==='all'?'All':scope==='month'||fsMode==='month'?state.activeDate.slice(0,7):state.activeDate;
+  exFile=new File([blob],`RuteChart_${tag}.${type}`,{type:blob.type});
+  exResult.innerHTML=`<div style="font-size:12px;font-weight:800;margin-top:8px;">${exFile.name} তৈরি হয়েছে</div><div class="btn-row"><button class="btn btn-green" onclick="shareFile()">📤 শেয়ার</button><button class="btn btn-dark" onclick="saveFile()">⬇️ ডাউনলোড</button></div>`;
+}
+function saveFile(){ const a=document.createElement('a'); a.href=URL.createObjectURL(exFile); a.download=exFile.name; document.body.appendChild(a); a.click(); a.remove(); }
+function shareFile(){
+  const fallback=()=>{ saveFile(); alert('এই ফোনে সরাসরি শেয়ার করা যাচ্ছে না। ফাইলটি ডাউনলোড হলো — Downloads থেকে WhatsApp বা Gmail-এ পাঠান।'); };
+  if(!navigator.canShare?.({files:[exFile]})) return fallback();
+  navigator.share({files:[exFile],title:exFile.name}).catch(e=>{ if(e.name!=='AbortError') fallback(); });
+}
+
+const WS_CATS=[['কোল্ড ড্রিংকস',/drinko|power|cola/i],['জুস',/juice|litchi|orange/i],['লাচ্ছি',/lacchi/i],['পানি',/water/i],['সূর্য',/surjo/i],['বিস্কুট ও কনফেকশনারি',/biscuit|lolipop|wafer|choco/i]];
+const catOf=name=>WS_CATS.find(c=>c[1].test(name))?.[0]||'অন্যান্য';
+let wlMode='day';
+function wlSet(m){ wlMode=m; wlResult.innerHTML=''; renderWsList(); extraCharts(); }
+function wlKeys(){
+  const k=state.activeDate, d=dateOf(k); d.setDate(d.getDate()-(d.getDay()+1)%7); // শনিবার থেকে সপ্তাহ
+  const from=keyOf(d); d.setDate(d.getDate()+6); const to=keyOf(d);
+  const inRange={day:x=>x===k, week:x=>x>=from&&x<=to, month:x=>x.startsWith(k.slice(0,7)), year:x=>x.startsWith(k.slice(0,4))}[wlMode];
+  const label={day:fmtDate(k), week:`${fmtDate(from)} থেকে ${fmtDate(to)}`, month:state.monthName, year:k.slice(0,4)}[wlMode];
+  return {keys:Object.keys(state.days).filter(inRange),label};
+}
+function wlData(){
+  const {keys,label}=wlKeys(), shops=state.outlets.filter(o=>o.ws), pick=wlShop.value;
+  const collect=list=>{ const m={}; list.forEach(o=>keys.forEach(k=>(state.days[k].outlets?.[o.id]?.sold||[]).forEach(it=>{ const p=state.products.find(x=>x.id===it.id); if(p) m[p.id]=(m[p.id]||0)+(it.ctnQty||0)*p.pcs+(it.pcsQty||0); })));
+    return state.products.filter(p=>m[p.id]).map(p=>({name:p.name,cat:catOf(p.name),c:Math.floor(m[p.id]/p.pcs),p:m[p.id]%p.pcs,tk:n2(m[p.id]*p.price/p.pcs)})); };
+  const sum=r=>[r.reduce((t,x)=>t+x.c,0),r.reduce((t,x)=>t+x.p,0),n2(r.reduce((t,x)=>t+x.tk,0))];
+  const items=collect(shops.filter(o=>!pick||o.id===pick));
+  const cats=[...WS_CATS.map(c=>c[0]),'অন্যান্য'].map(name=>({name,items:items.filter(x=>x.cat===name)})).filter(c=>c.items.length).map(c=>({...c,sum:sum(c.items)}));
+  return {label,shops,cats,total:sum(items),byShop:shops.map(o=>({name:o.name,sum:sum(collect([o]))}))};
+}
+function renderWsList(){
+  captureDay();
+  const pick=wlShop.value;
+  wlShop.innerHTML='<option value="">সব Wh/S দোকান</option>'+state.outlets.filter(o=>o.ws).map(o=>`<option value="${o.id}">${o.name}</option>`).join('');
+  wlShop.value=pick; if(wlShop.selectedIndex<0) wlShop.value='';
+  wlModes.innerHTML=[['day','ডেইলি'],['week','সাপ্তাহিক'],['month','মাসিক'],['year','বাৎসরিক']].map(([m,t])=>`<button class="btn ${m===wlMode?'btn-primary':'btn-dark'}" onclick="wlSet('${m}')">${t}</button>`).join('');
+  const d=wlData(), cells=a=>a.map(x=>`<th>${x}</th>`).join('');
+  wlPeriod.textContent=d.label;
+  wlBody.innerHTML=d.cats.map(c=>`<tr><th class="left">${c.name}</th>${cells(c.sum)}</tr>`+c.items.map(x=>`<tr><td class="left">${x.name}</td><td>${x.c}</td><td>${x.p}</td><td>${x.tk}</td></tr>`).join('')).join('')
+    +(d.cats.length?`<tr><th class="left merged-hdr-green">মোট বিক্রি</th>${d.total.map(x=>`<th class="merged-hdr-green">${x}</th>`).join('')}</tr>`:'<tr><td colspan="4">এই সময়ে কোনো বিক্রি সেভ হয়নি। নিচে অর্ডারের পাশে "বিক্রি সেভ" দিন।</td></tr>');
+  wlShops.innerHTML=d.byShop.map(x=>`<tr><td class="left">${x.name}</td>${x.sum.map(v=>`<td>${v}</td>`).join('')}</tr>`).join('');
+}
+function wsExport(type){
+  const d=wlData(), shop=wlShop.value?wlShop.selectedOptions[0].text:'সব Wh/S দোকান';
+  const rows=[['ক্যাটাগরি','পণ্য','কার্টুন','পিস','TK'],...d.cats.flatMap(c=>[...c.items.map(x=>[c.name,x.name,x.c,x.p,x.tk]),[c.name,'উপমোট',...c.sum]]),['মোট বিক্রি',shop,...d.total],['সময়',d.label,'','','']];
+  const list=[{name:'WhS Sales',rows},{name:'WhS Shops',rows:[['দোকান','কার্টুন','পিস','TK'],...d.byShop.map(x=>[x.name,...x.sum])]}];
+  const blob={pdf:toPdf,xlsx:toXlsx,csv:toCsv}[type](list);
+  exFile=new File([blob],`WhS_Sales_${wlMode}_${state.activeDate}.${type}`,{type:blob.type});
+  wlResult.innerHTML=`<div style="font-size:12px;font-weight:800;margin-top:8px;">${exFile.name} তৈরি হয়েছে</div><div class="btn-row"><button class="btn btn-green" onclick="shareFile()">📤 শেয়ার</button><button class="btn btn-dark" onclick="saveFile()">⬇️ ডাউনলোড</button></div>`;
+}
+
+/* ---------- থার্মাল প্রিন্ট: পুরো মেমো ছবি হিসেবে ---------- */
+async function printMemoSystem(){
+  printImg.src=(await buildMemoCanvas(1152)).toDataURL('image/png');
+  await printImg.decode(); window.print();
+}
+let memoCanvas=null;
+async function buildMemoCanvas(W){
+  renderMemo();
+  await Promise.all(['imgLeftBottle','imgBanner','imgRightBottle','imgQrCode'].map(id=>document.getElementById(id).decode().catch(()=>{})));
+  await document.fonts.ready;
+  const k=W/384, c=document.createElement('canvas'); c.width=W; c.height=Math.round(5000*k);
+  const g=c.getContext('2d',{willReadFrequently:true}); g.fillStyle='#fff'; g.fillRect(0,0,c.width,c.height); g.scale(k,k); g.fillStyle='#000'; g.textBaseline='top';
+  const font=(size,bold=true)=>g.font=`${bold?'900 ':''}${size}px 'Noto Sans Bengali',Arial,sans-serif`;
+  const wrap=(text,w)=>{ const out=[]; let line=''; String(text).trim().split(/\s+/).forEach(word=>{
+      const t=line?line+' '+word:word; if(g.measureText(t).width<=w){ line=t; return; }
+      if(line) out.push(line); line='';
+      for(const ch of Array.from(new Intl.Segmenter().segment(word),x=>x.segment)){ if(line && g.measureText(line+ch).width>w){ out.push(line); line=ch; } else line+=ch; }
+    }); if(line) out.push(line); return out; };
+  const text=(t,x,y,w,size,align='left',bold=true)=>{ font(size,bold); g.textAlign=align; const h=Math.round(size*1.45);
+    const lines=wrap(t,w); g.lineWidth=.35; g.strokeStyle='#000'; lines.forEach((l,i)=>{ const at=align==='center'?x+w/2:align==='right'?x+w:x; g.fillText(l,at,y+i*h); g.strokeText(l,at,y+i*h); }); return y+lines.length*h; };
+  const rule=(y,dash)=>{ g.setLineDash(dash?[6,4]:[]); g.lineWidth=1.5; g.beginPath(); g.moveTo(0,y); g.lineTo(384,y); g.stroke(); g.setLineDash([]); };
+  const photo=(key,id,x,y,w,h,dither=true)=>{
+    const img=document.getElementById(id); if(!state.memoPhotos?.[key]||!img.complete||!img.naturalWidth) return false;
+    const r=Math.min(w/img.naturalWidth,h/img.naturalHeight), dw=img.naturalWidth*r, dh=img.naturalHeight*r, dx=x+(w-dw)/2, dy=y+(h-dh)/2;
+    g.drawImage(img,dx,dy,dw,dh);
+    const px=Math.round(dx*k), py=Math.round(dy*k), pw=Math.max(1,Math.round(dw*k)), ph=Math.max(1,Math.round(dh*k));
+    const d=g.getImageData(px,py,pw,ph), a=d.data, lum=new Float32Array(pw*ph);
+    for(let i=0;i<lum.length;i++) lum[i]=a[i*4]*.299+a[i*4+1]*.587+a[i*4+2]*.114;
+    for(let i=0;i<lum.length;i++){ const v=lum[i]<128?0:255, e=dither?(lum[i]-v)/16:0, X=i%pw;
+      if(X+1<pw) lum[i+1]+=e*7; if(i+pw<lum.length){ if(X) lum[i+pw-1]+=e*3; lum[i+pw]+=e*5; if(X+1<pw) lum[i+pw+1]+=e; }
+      a[i*4]=a[i*4+1]=a[i*4+2]=v; }
+    g.putImageData(d,px,py); return true;
+  };
+  // header
+  photo('leftBottle','imgLeftBottle',0,4,68,116); photo('rightBottle','imgRightBottle',316,4,68,116);
+  let y=4; if(photo('banner','imgBanner',72,y,240,46)) y+=50;
+  y=text('INVOICE',72,y,240,26,'center'); y=text(mCompName.textContent,72,y,240,20,'center'); y=text(mCompAddr.textContent,72,y,240,16,'center');
+  y=text(`SR: ${mSrName.textContent} | Call: ${mSrCall.textContent}`,72,y,240,17,'center');
+  y=Math.max(y,122)+4; rule(y,true); y+=6;
+  // two columns
+  const col=(sel,x,w,top)=>[...printableMemo.querySelectorAll(sel+' .memo-line')].reduce((yy,el)=>text(el.textContent,x,yy,w,18)+3,top);
+  if(W<=384){ // 58mm: বড় লেখার জন্য এক কলাম
+    y=col('.memo-col-left',0,384,y); rule(y+2,true); y=col('.memo-col-right',0,384,y+8);
+  } else {
+    const end=Math.max(col('.memo-col-left',0,183,y),col('.memo-col-right',201,183,y)); g.fillRect(190,y,3,end-y); y=end;
+  }
+  y+=2; rule(y,true); y+=8;
+  // items
+  const xs=[0,30,172,238,305,384];
+  const row=cells=>{ const top=y; let bottom=y; cells.forEach((v,i)=>bottom=Math.max(bottom,text(v,xs[i]+3,top+3,xs[i+1]-xs[i]-6,17,i===1?'left':'center')));
+    bottom+=3; g.lineWidth=1; xs.slice(0,-1).forEach((x,i)=>g.strokeRect(x+.5,top,xs[i+1]-x-1,bottom-top)); y=bottom; };
+  row(['SL','Product','Qty','Rate','TK']);
+  memoItemsBody.querySelectorAll('tr').forEach(tr=>{ const cells=[...tr.cells].map(td=>td.textContent);
+    if(cells.length===5) return row(cells); y=text(cells[0],0,y+4,384,17,'center')+4; });
+  y+=6; y=text(`মোট বিল: ${mTotalBill.textContent} TK`,0,y,384,19,'right'); y=text(`ডিসকাউন্ট-: ${mDiscount.textContent} TK`,0,y,384,19,'right');
+  rule(y+2); y=text(`মোট পরিশোধ বিল: ${mNetBill.textContent} TK`,0,y+6,384,23,'right')+8;
+  if(photo('qr','imgQrCode',112,y,160,160,false)) y+=168;
+  // signatures and notes
+  y+=44; g.fillRect(0,y,140,1.5); g.fillRect(224,y,160,1.5); text('Signature',0,y+4,140,16,'center'); y=text('Customers Signature',204,y+4,180,16,'center')+8;
+  rule(y,true); y+=6;
+  printableMemo.querySelectorAll(':scope > .memo-center > div').forEach(el=>y=text(el.textContent,0,y,384,16,'center')+2);
+  const out=document.createElement('canvas'); out.width=W; out.height=Math.ceil((y+12)*k);
+  const o=out.getContext('2d',{willReadFrequently:true}); o.drawImage(c,0,0);
+  const d=o.getImageData(0,0,out.width,out.height), a=d.data;
+  for(let i=0;i<a.length;i+=4){ const v=a[i]*.299+a[i+1]*.587+a[i+2]*.114<180?0:255; a[i]=a[i+1]=a[i+2]=v; }
+  o.putImageData(d,0,0); return out;
+}
+async function openMemoPrint(){
+  btPanel.style.display='block'; btStatus.textContent='';
+  memoCanvas=await buildMemoCanvas(+btWidth.value); btPreview.src=memoCanvas.toDataURL('image/png');
+}
+function escposBytes(canvas){
+  const w=canvas.width, h=canvas.height, a=canvas.getContext('2d').getImageData(0,0,w,h).data, bw=Math.ceil(w/8), out=[27,64];
+  for(let top=0;top<h;top+=128){ const rows=Math.min(128,h-top); out.push(29,118,48,0,bw&255,bw>>8,rows&255,rows>>8);
+    for(let y=top;y<top+rows;y++) for(let x=0;x<bw;x++){ let b=0; for(let n=0;n<8;n++){ const px=x*8+n; if(px<w && a[(y*w+px)*4]<128) b|=128>>n; } out.push(b); } }
+  out.push(10,10,10,10); return new Uint8Array(out);
+}
+const BT_SERVICES=['000018f0-0000-1000-8000-00805f9b34fb','0000ff00-0000-1000-8000-00805f9b34fb','0000ffe0-0000-1000-8000-00805f9b34fb','49535343-fe7d-4ae5-8fa9-9fafd205e455','e7810a71-73ae-499d-8c15-faa9aef0c3f2'];
+let btDevice=null, btBusy=false;
+// Classic Bluetooth (SPP) প্রিন্টার আগে, না থাকলে BLE
+let serialPort=null;
+function saveBtWidth(){ try{ localStorage.setItem('btWidth',btWidth.value); }catch(e){} }
+try{ const w=localStorage.getItem('btWidth'); if(w) btWidth.value=w; }catch(e){}
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+async function printMemoDirect(){
+  btPanel.style.display='block';
+  if(!navigator.serial) return printMemoBLE();
+  if(btBusy) return; btBusy=true;
+  let opened=false;
+  try{
+    if(!serialPort){ const saved=await navigator.serial.getPorts(); serialPort=saved.length===1?saved[0]:await navigator.serial.requestPort(); }
+    await openMemoPrint();
+    btStatus.textContent='প্রিন্টারে যুক্ত হচ্ছে...';
+    await serialPort.open({baudRate:9600}); opened=true;
+    const writer=serialPort.writable.getWriter();
+    try{
+      const data=escposBytes(memoCanvas);
+      for(let i=0;i<data.length;i+=512){
+        await writer.write(data.slice(i,i+512)); await wait(15);
+        btStatus.textContent=`প্রিন্ট হচ্ছে ${Math.min(100,Math.round((i+512)/data.length*100))}%`;
+      }
+      await writer.close();
+    } finally { writer.releaseLock(); }
+    await wait(1000);
+    btStatus.textContent='প্রিন্টারে পাঠানো হয়েছে।';
+  }catch(e){
+    serialPort=null;
+    btStatus.textContent=e.name==='NotFoundError'
+      ? 'প্রিন্টার বাছাই হয়নি। ফোনের Bluetooth সেটিংসে আগে প্রিন্টার Pair করুন। তালিকায় না এলে "BLE প্রিন্টার" চাপুন।'
+      : 'যুক্ত করা গেল না। প্রিন্টার চালু আছে কিনা দেখে আবার চাপুন। ('+e.message+')';
+  }finally{
+    if(opened){ try{ await serialPort?.close(); }catch(e){} }
+    btBusy=false;
+  }
+}
+async function changePrinter(){
+  try{ for(const p of (await navigator.serial?.getPorts())||[]) await p.forget?.(); }catch(e){}
+  serialPort=null; btDevice=null; btStatus.textContent='এবার "সরাসরি প্রিন্ট" চেপে নতুন প্রিন্টার বাছুন।';
+}
+async function printMemoBLE(){
+  btPanel.style.display='block';
+  if(!navigator.bluetooth) return btStatus.textContent='এই ব্রাউজারে সরাসরি Bluetooth নেই। Chrome-এ https লিংক থেকে খুলুন, অথবা "RawBT দিয়ে প্রিন্ট" ব্যবহার করুন।';
+  if(btBusy) return; btBusy=true;
+  try{
+    if(!btDevice) btDevice=await navigator.bluetooth.requestDevice({acceptAllDevices:true,optionalServices:BT_SERVICES});
+    await openMemoPrint();
+    btStatus.textContent='প্রিন্টারে যুক্ত হচ্ছে...';
+    const server=btDevice.gatt.connected?btDevice.gatt:await btDevice.gatt.connect();
+    let ch=null;
+    for(const service of await server.getPrimaryServices()){ ch=(await service.getCharacteristics()).find(x=>x.properties.write||x.properties.writeWithoutResponse); if(ch) break; }
+    if(!ch) throw new Error('no writable characteristic');
+    const data=escposBytes(memoCanvas);
+    let size=100;
+    for(let i=0;i<data.length;){
+      const part=data.slice(i,i+size);
+      try{
+        if(ch.properties.write) await ch.writeValueWithResponse(part);
+        else { await ch.writeValueWithoutResponse(part); await wait(25); }
+      }catch(e){ if(size===20) throw e; size=20; continue; }
+      i+=part.length;
+      btStatus.textContent=`প্রিন্ট হচ্ছে ${Math.min(100,Math.round(i/data.length*100))}%`;
+    }
+    btStatus.textContent='প্রিন্টারে পাঠানো হয়েছে।';
+  }catch(e){ btDevice=null; btStatus.textContent='সরাসরি যুক্ত করা গেল না। "RawBT দিয়ে প্রিন্ট" চেষ্টা করুন।'; }
+  finally{ btBusy=false; }
+}
+async function printMemoRawBT(){ await openMemoPrint(); btStatus.textContent='RawBT না খুললে Play Store থেকে ইনস্টল করুন।'; location.href='rawbt:'+memoCanvas.toDataURL('image/png'); }
+async function shareMemoImage(){
+  await openMemoPrint();
+  const bin=atob(memoCanvas.toDataURL('image/png').split(',')[1]);
+  exFile=new File([Uint8Array.from(bin,x=>x.charCodeAt(0))],'PRAN_Memo.png',{type:'image/png'}); shareFile();
+}
+
+function pageSections(){
+  const page=document.querySelector('.page.active'), used={}, list=[];
+  const clean=t=>String(t).replace(/\s+/g,' ').trim();
+  const add=(title,rows)=>{ if(!rows.length) return;
+    let name=clean(title).replace(/[\[\]:*?\/\\]/g,' ').slice(0,27).trim()||'Page'; used[name]=(used[name]||0)+1; if(used[name]>1) name+=` ${used[name]}`;
+    const n=Math.max(...rows.map(r=>r.length)); list.push({name,rows:rows.map(r=>[...r,...Array(n-r.length).fill('')])}); };
+  const value=cell=>{ const inputs=[...cell.querySelectorAll('input,select')]; const c=cell.cloneNode(true); c.querySelectorAll('button,input,select').forEach(x=>x.remove());
+    const t=clean(inputs.length?inputs.map(x=>x.value).join(' '):c.innerText||c.textContent); return /^-?\d+(\.\d+)?$/.test(t)&&!/^0\d/.test(t)?Number(t):t; };
+  page.querySelectorAll('.card, details').forEach(card=>{
+    if(card.closest('.tsub:not(.on)')) return;
+    const title=card.querySelector('.card-title span, summary')?.textContent||card.querySelector('.card-title')?.textContent||'তথ্য';
+    const kpis=[...card.querySelectorAll('.kpi, .fs-line')].map(k=>k.classList.contains('kpi')?[clean(k.querySelector('.lbl').textContent),clean(k.querySelector('.val').textContent)]:[...k.children].map(x=>clean(x.textContent)));
+    if(kpis.length) add(title+' মোট',kpis);
+    card.querySelectorAll('table').forEach(t=>{ if(t.closest('#printableMemo')) return; add(title,[...t.rows].map(r=>[...r.cells].flatMap(c=>[value(c),...Array(c.colSpan-1).fill('')]))); });
+  });
+  if(page.id==='page1'){
+    add('মেমো',[...printableMemo.querySelectorAll('.memo-line')].map(x=>[clean(x.textContent)]));
+    add('মেমোর পণ্য',[...printableMemo.querySelector('.memo-table').rows].map(r=>[...r.cells].map(value)));
+    add('মেমো বিল',[['মোট বিল',Number(mTotalBill.textContent)||0],['ডিসকাউন্ট',Number(mDiscount.textContent)||0],['মোট পরিশোধ বিল',Number(mNetBill.textContent)||0]]);
+    add('দোকানের তালিকা',[['দোকান','ঠিকানা','মোবাইল','অর্ডার'],...state.outlets.filter(o=>o.routeId===state.activeRouteId).map(o=>[o.name,o.addr,o.mobile,o.ordered?'হয়েছে':'বাকি'])]);
+  }
+  return list;
+}
+async function memoPdf(){ const c=await buildMemoCanvas(1536); return pdfFromJpegs([atob(c.toDataURL('image/jpeg',0.98).split(',')[1])],c.width,c.height,226,Math.round(226*c.height/c.width)); }
+async function sharePage(type){
+  renderAll();
+  const id=document.querySelector('.page.active').id;
+  let blob;
+  if(id==='page1'&&type==='pdf') blob=await memoPdf();
+  else { let list=pageSections(); if(!list.length||id==='page7') list=exportSections('all'); blob={pdf:toPdf,xlsx:toXlsx,csv:toCsv}[type](list); }
+  const shop=state.outlets.find(o=>o.id===state.selectedOutletId)?.name||'';
+  const tag=id==='page1'?`Memo_${shop.replace(/[\\/:*?"<>|\s]+/g,'_')}`:id;
+  exFile=new File([blob],`${tag}_${state.activeDate}.${type}`,{type:blob.type});
+  pageResult.innerHTML=`<div style="font-size:12px;font-weight:800;">${exFile.name} তৈরি হয়েছে</div><div class="btn-row" style="justify-content:center;"><button class="btn btn-green" onclick="shareFile()">📤 শেয়ার</button><button class="btn btn-dark" onclick="saveFile()">⬇️ ডাউনলোড</button></div>`;
+}
+
+function weekInfo(w){
+  const keys=monthKeys(state.activeDate.slice(0,7)).filter(k=>weekNo(k)===w), flags={}, visited={};
+  keys.forEach(k=>{
+    const rec={};
+    if(k===state.activeDate) state.outlets.forEach(o=>{ if(o.ordered||o.delivered) rec[o.id]=o; });
+    else Object.assign(rec,state.days[k]?.outlets||{});
+    state.outlets.forEach(o=>{ const r=rec[o.id]; if(!r||!(r.ordered||r.delivered)) return;
+      const f=flags[o.id]||(flags[o.id]={nd:false,vc:false}); f.nd=f.nd||r.ordered; f.vc=f.vc||r.delivered; visited[o.routeId]=true; });
+  });
+  return {flags,visited};
+}
+function renderWeekND(){
+  if(!wkSel.options.length){
+    wkSel.innerHTML=[0,1,2,3].map(i=>`<option value="${i}">সপ্তাহ ${bnNum(i+1)} (${['১-৭','৮-১৪','১৫-২১','২২-শেষ'][i]})</option>`).join('');
+    wkSel.value=weekNo(state.activeDate);
+    wkRoute.innerHTML=ROUTES.map(r=>`<option value="${r.id}">${r.day}: ${r.bn}</option>`).join('');
+    wkRoute.value=state.activeRouteId;
+  }
+  const {flags,visited}=weekInfo(+wkSel.value), pc=(a,b)=>b?Math.round(a/b*100):0;
+  const count=list=>{ const vc=list.filter(o=>o.vc); return {t:list.length,ok:list.filter(o=>flags[o.id]?.nd).length,v:vc.length,act:vc.filter(o=>flags[o.id]?.vc).length}; };
+  const cell=(a,b)=>`<td>${a} (${pc(a,b)}%)</td>`;
+  const row=(label,c)=>`<tr><td class="left fz">${label}</td><td>${c.t}</td>${cell(c.ok,c.t)}${cell(c.t-c.ok,c.t)}<td>${c.v}</td>${cell(c.act,c.v)}${cell(c.v-c.act,c.v)}</tr>`;
+  const all=count(state.outlets);
+  wkKpi.innerHTML=[['Ok ND ✅',all.ok,all.t],['No ND ❌',all.t-all.ok,all.t],['VC Active ✅',all.act,all.v],['VC Inactive ❌',all.v-all.act,all.v]]
+    .map(([l,a,b])=>`<div class="kpi"><div class="val">${a} (${pc(a,b)}%)</div><div class="lbl">${l}</div></div>`).join('');
+  wkTable.innerHTML='<thead><tr><th class="left fz">রুট</th><th>দোকান</th><th>Ok ND</th><th>No ND</th><th>VC দোকান</th><th>VC Active</th><th>VC Inactive</th></tr></thead><tbody>'
+    +ROUTES.map(r=>row(r.bn+(visited[r.id]?'':' <small>(এন্ট্রি নেই)</small>'),count(routeList(state,r.id)))).join('')+row('<b>মোট</b>',all)+'</tbody>';
+  wkList.innerHTML='<thead><tr><th>SL</th><th class="left fz">দোকান</th><th>ND</th><th>VC Cooler</th></tr></thead><tbody>'
+    +routeList(state,wkRoute.value).map(o=>`<tr><td>${bnNum(o.sl)}</td><td class="left fz">${o.name}</td><td>${flags[o.id]?.nd?'Ok ND ✅':'No ND ❌'}</td><td>${o.vc?(flags[o.id]?.vc?'Active ✅':'Inactive ❌'):'-'}</td></tr>`).join('')+'</tbody>';
+  vcRoute.innerHTML='<thead><tr><th class="left fz">রুট</th><th>সংখ্যা</th><th class="left">দোকানের নাম</th></tr></thead><tbody>'
+    +ROUTES.map(r=>{ const l=routeList(state,r.id).filter(o=>o.vc); return `<tr><td class="left fz">${r.bn}</td><td>${l.length}</td><td class="left">${l.map(o=>`(${bnNum(o.sl)}) ${o.name}`).join('<br>')||'-'}</td></tr>`; }).join('')+'</tbody>';
+}
+function renderPage4(){
+  renderWeekND();
+  const tot=state.outlets.length, ok=state.outlets.filter(o=>o.ordered).length;
+  const vc=state.outlets.filter(o=>o.vc), vcAct=vc.filter(o=>o.delivered).length;
+  const ndPct=tot?Math.round((ok/tot)*100):0, vcPct=vc.length?Math.round((vcAct/vc.length)*100):0;
+  ndKpiGrid.innerHTML=`
+    <div class="kpi"><div class="val">${tot}</div><div class="lbl">Total Outlets</div></div>
+    <div class="kpi"><div class="val ${achClass(ndPct)}">${ok} (${ndPct}%)</div><div class="lbl">Ok ND ✅</div></div>
+    <div class="kpi"><div class="val">${tot-ok}</div><div class="lbl">No ND ❌</div></div>
+    <div class="kpi"><div class="val">${vc.length}</div><div class="lbl">Total VC</div></div>
+    <div class="kpi"><div class="val ${achClass(vcPct)}">${vcAct} (${vcPct}%)</div><div class="lbl">VC Active ✅</div></div>
+    <div class="kpi"><div class="val">${vc.length-vcAct}</div><div class="lbl">VC Inactive ❌</div></div>`;
+  drawChart('ndChart','bar',['Ok ND','No ND','VC Active','VC Inactive'],[ok,tot-ok,vcAct,vc.length-vcAct],['#15803d','#dc2626','#0284c7','#ea580c']);
+  ndTableBody.innerHTML = state.outlets.map(o=>{
+    const r=ROUTES.find(x=>x.id===o.routeId);
+    return `<tr><td>${r?r.bn:''}</td><td class="left">${o.name}${o.ws?' <b>(Wh/s)</b>':''}</td><td>${o.ordered?'Ok ND ✅':'No ND ❌'}</td><td>${o.vc?`${fridgeSymbolSVG()} ${o.delivered?'Active ✅':'Inactive ❌'}`:'-'}</td><td>${o.vc?`<button class="btn btn-green btn-sm" onclick="toggleDelivery('${o.id}')">Sales Update</button>`:'-'}</td></tr>`;
+  }).join('');
+}
+function toggleDelivery(id){ const o=state.outlets.find(x=>x.id===id); if(o){o.delivered=!o.delivered; saveState(); renderAll();} }
+
+function renderPage5(){
+  const labels=[],vals=[];
+  p5Body.innerHTML = state.products.map(p=>{
+    const tC=state.targets[p.id]||0, oC=state.salesCtn[p.id]||0, rC=state.returnStock[p.id]||0, sC=Math.max(0,oC-rC);
+    const rP=oC?((rC/oC)*100).toFixed(1):0, oP=tC?Math.round((oC/tC)*100):0, sP=oC?Math.round((sC/oC)*100):0;
+    labels.push(p.name.split('-')[0]); vals.push(sC*p.price);
+    return `<tr><td class="left">${p.name}</td><td>${tC}</td><td>${tC*p.price}</td><td>${n2(oC)}</td><td>${n2(oC*p.price)}</td><td>${n2(sC)}</td><td>${n2(sC*p.price)}</td><td>${rC}</td><td>${rC*p.price}</td><td>${rP}%</td><td>${n2(Math.max(0,tC-oC))}</td><td>${n2(Math.max(0,oC-sC))}</td><td class="${achClass(oP)}">${oP}%</td><td class="${achClass(sP)}">${sP}%</td></tr>`;
+  }).join('');
+  drawChart('p5PieChart','bar',state.products.map(p=>p.name),vals);
+}
+
+function renderPage6(){
+  const labels=[],vals=[];
+  const totalUpd=state.products.reduce((s,p)=>s+Math.max(0,(state.openingStock[p.id]||0)-(state.salesCtn[p.id]||0)+(state.returnStock[p.id]||0)+(state.chalanStock[p.id]||0)),0);
+  stockBody.innerHTML = state.products.map((p,i)=>{
+    const op=state.openingStock[p.id]||0, del=state.salesCtn[p.id]||0, ret=state.returnStock[p.id]||0, ch=state.chalanStock[p.id]||0;
+    const run=op-del+ret, upd=run+ch, pct=totalUpd?((Math.max(0,upd)/totalUpd)*100).toFixed(1):0;
+    labels.push(p.name.split('-')[0]); vals.push(Math.max(0,upd));
+    return `<tr><td>${i+1}</td><td class="left editable" onclick="editProductField(${p.id},'name')">${p.name}</td>
+      ${p.u?`<td>${p.pack}</td>`:`<td class="editable" onclick="editProductField(${p.id},'pcs')">${p.pcs}</td>`}
+      <td class="editable" onclick="editProductField(${p.id},'price')">${p.price}</td>
+      <td class="editable" onclick="editMapVal('openingStock',${p.id})">${op}</td>
+      <td class="editable" onclick="editMapVal('salesCtn',${p.id})">${n2(del)}</td>
+      <td class="editable" onclick="editMapVal('returnStock',${p.id})">${ret}</td>
+      <td class="editable" onclick="editMapVal('chalanStock',${p.id})">${ch}</td>
+      <td><b>${n2(run)}</b></td><td><b>${n2(upd)}</b></td><td>${pct}%</td>
+      <td><button class="btn btn-primary btn-sm" onclick="deleteProduct(${p.id})">✖</button></td></tr>`;
+  }).join('');
+  drawChart('stockPieChart','bar',state.products.map(p=>p.name),vals);
+}
+
+const COLORS=['#1565c0','#15803d','#ea580c','#c62828','#7c3aed','#0891b2','#be185d','#475569','#a16207','#4d7c0f','#1e3a8a','#9f1239'];
+const short=v=>Math.abs(v)>=100000?n2(v/100000)+'L':Math.abs(v)>=10000?n2(v/1000)+'k':String(n2(v));
+/* প্রতিটি চার্টে ভলিউম ও % লেখা */
+const valueLabels={id:'valueLabels',afterDatasetsDraw(chart){
+  const g=chart.ctx, type=chart.config.type, horiz=chart.options.indexAxis==='y';
+  chart.data.datasets.forEach((ds,i)=>{
+    if(!chart.isDatasetVisible(i)) return;
+    const total=ds.data.reduce((t,v)=>t+Math.abs(+v||0),0);
+    chart.getDatasetMeta(i).data.forEach((el,j)=>{
+      const v=+ds.data[j]||0; if(!v) return;
+      const share=total?Math.round(Math.abs(v)/total*100):0;
+      const text=ds.isPct?`${v>0&&ds.signed?'+':''}${n2(v)}%`:`${short(v)} (${share}%)`;
+      g.save(); g.font='bold 9px sans-serif'; g.fillStyle='#0f172a'; g.textAlign='center'; g.textBaseline='middle';
+      if(type==='pie'){ if(share>=4){ const p=el.tooltipPosition(); g.strokeStyle='#fff'; g.lineWidth=3; g.strokeText(share+'%',p.x,p.y); g.fillText(share+'%',p.x,p.y); } }
+      else if(horiz){ const w=g.measureText(text).width, right=chart.chartArea.right; g.textAlign='left';
+        let x=Math.max(el.x,el.base)+3; if(x+w>right){ x=right-w-2; g.fillStyle='#fff'; g.strokeStyle='#000'; g.lineWidth=2; g.strokeText(text,x,el.y); } g.fillText(text,x,el.y); }
+      else if(chart.options.fitAll){ // খাড়া লেখা: বারের উপরে ভলিউম (%)
+        g.font=`bold ${Math.max(7,Math.min(10,(el.width||8)+2))}px sans-serif`; g.textAlign='left';
+        const w=g.measureText(text).width, y=Math.max(el.y-3,w+2);
+        g.translate(el.x,y); g.rotate(-Math.PI/2); g.strokeStyle='#fff'; g.lineWidth=2; g.strokeText(text,0,0); g.fillText(text,0,0); }
+      else if(ds.isPct) g.fillText(text,el.x,Math.max(8,el.y-8));
+      else { const top=Math.max(18,el.y-8); g.fillText(short(v),el.x,top-10); g.fillStyle='#c62828'; g.fillText(share+'%',el.x,top); }
+      g.restore();
+    });
+  });
+}};
+function drawChart(id,type,labels,dataOrSets,colors){
+  const ctx=document.getElementById(id); if(!ctx||typeof Chart==='undefined') return;
+  if(charts[id]){ charts[id].destroy(); delete charts[id]; }
+  let sets=(dataOrSets.length && typeof dataOrSets[0]==='object')?dataOrSets:[{label:'Value',data:dataOrSets,backgroundColor:colors||COLORS}];
+  const keep=labels.map((_,i)=>i).filter(i=>sets.some(d=>+d.data[i]));
+  const box=ctx.closest('.chart-box');
+  if(ctx.parentElement===box){ const inner=document.createElement('div'); inner.style.cssText='position:relative;height:100%;min-width:100%'; box.appendChild(inner); inner.appendChild(ctx); }
+  let note=box.nextElementSibling; if(!note||!note.classList.contains('nochart')){ note=document.createElement('p'); note.className='nochart'; note.textContent='চার্টের জন্য এখনো কোনো তথ্য নেই'; box.after(note); }
+  box.style.display=keep.length?'':'none'; note.style.display=keep.length?'none':'';
+  if(!keep.length) return;
+  const pick=a=>Array.isArray(a)?keep.map(i=>a[i]):a;
+  sets=sets.map(d=>({...d,data:pick(d.data),backgroundColor:type==='pie'?keep.map(i=>COLORS[i%COLORS.length]):pick(d.backgroundColor),isPct:d.isPct||/%/.test(d.label),borderColor:d.borderColor}));
+  labels=keep.map(i=>labels[i]);
+  const many=type==='bar' && labels.length*sets.length>6;
+  ctx.parentElement.style.width='100%';
+  box.style.overflowX='';
+  box.style.height=many?'clamp(400px,68vh,560px)':'260px';
+  if(many) sets=sets.map(d=>({...d,categoryPercentage:.92,barPercentage:1}));
+  charts[id]=new Chart(ctx,{type,data:{labels,datasets:sets},plugins:[valueLabels],options:{fitAll:many,responsive:true,maintainAspectRatio:false,layout:{padding:{top:many?8:26,right:many?0:6}},plugins:{legend:{align:'center'}},...(type==='pie'?{}:{scales:{y:{grace:many?'30%':'15%',...(many?{ticks:{font:{size:8},padding:0}}:{})},x:{ticks:many?{autoSkip:false,maxRotation:90,minRotation:90,padding:0,font:{size:9,weight:'bold'}}:{}}}})}});
+}
+/* যে রিপোর্টে আগে চার্ট ছিল না, তার নিচে চার্ট বসানো */
+function chartBelow(anchorId,id,labels,sets,type='bar'){
+  if(!document.getElementById(id)){
+    const a=document.getElementById(anchorId), box=document.createElement('div'); box.className='chart-box'; box.innerHTML=`<canvas id="${id}"></canvas>`;
+    (a.closest('.table-wrap, .chart-box')||a).after(box);
+  }
+  drawChart(id,type,labels,sets);
+}
+function tableChart(tableOrBodyId,id,cols){
+  const el=document.getElementById(tableOrBodyId);
+  const rows=[...el.querySelectorAll('tr')].filter(r=>r.querySelector('td') && r.cells.length>Math.max(...cols.map(c=>c[0])) && !/মোট/.test(r.cells[0].textContent));
+  const num=c=>parseFloat((c.querySelector('input')?.value??c.textContent).replace(/[^0-9.\-]/g,''))||0;
+  chartBelow(tableOrBodyId,id,rows.map(r=>(isNaN(+r.cells[0].textContent)?r.cells[0]:r.cells[1]).textContent.trim()),cols.map(([i,label],n)=>({label,data:rows.map(r=>num(r.cells[i])),backgroundColor:COLORS[n]})));
+}
+function extraCharts(){
+  tableChart('monthProdBody','cMonthProd',[[1,'TGT Ctn'],[4,'Sales Ctn']]);
+  const done=state.outlets.filter(o=>(o.items||[]).length);
+  chartBelow('orderReportBody','cOrder',done.map(o=>o.name),[{label:'অর্ডার TK',data:done.map(o=>itemsValue(o.items)),backgroundColor:COLORS[0]}]);
+  const w=wlData();
+  chartBelow('wlBody','cWlCat',w.cats.map(c=>c.name),[{label:'TK',data:w.cats.map(c=>c.sum[2])}],'pie');
+  tableChart('wlShops','cWlShop',[[3,'বিক্রি TK']]);
+  tableChart('wsMonthBody','cWsMonth',[[2,'অর্ডার TK'],[4,'বিক্রি TK']]);
+  const f=fsData().rows;
+  chartBelow('fsBody','cFs',f.map(r=>r.p.name),[{label:'TK',data:f.map(r=>r.tk),backgroundColor:COLORS[1]}]);
+  tableChart('chTable','cChallan',[[1,'অর্ডার Ctn'],[6,'সেলস Ctn']]);
+  tableChart('rdTable','cRd',[[1,'রিটার্ন Ctn'],[2,'ড্যামেজ পিস']]);
+}
+
+/* ---------- Growth vs Degrowth ---------- */
+function periodSum(keys){
+  let tk=0, ctn=0, has=false;
+  keys.forEach(k=>{ const r=state.days[k]; if(!r) return; const t=dayTotals(k);
+    const c=Math.max(0,sumMap(r.salesCtn)-sumMap(r.returnStock)-sumMap(r.damageStock));
+    tk+=t.sales; ctn+=c; if(t.order||t.sales||t.ret||t.dmg) has=true; });
+  return {tk:n2(tk),ctn:n2(ctn),has};
+}
+function growthPct(cur,prev){ return cur.has&&prev.has&&prev.tk ? n2((cur.tk-prev.tk)/prev.tk*100) : null; }
+function renderGrowthTable(id,list){
+  const pctCell=p=>p===null?'—':`<span class="${p<0?'down':'up'}">${p>0?'+':''}${p}%</span>`;
+  document.getElementById(id).innerHTML=headRow(['সময়','Sales TK','আগের Sales TK','পার্থক্য TK','Growth %','Ctn','Ctn %','ফলাফল'])+(list.map(x=>{
+    const p=growthPct(x.cur,x.prev), both=x.cur.has&&x.prev.has;
+    const cp=both&&x.prev.ctn?n2((x.cur.ctn-x.prev.ctn)/x.prev.ctn*100):null;
+    const res=p===null?'—':p>0?'<span class="up">▲ Growth</span>':p<0?'<span class="down">▼ Degrowth</span>':'সমান';
+    return bodyRow([x.label,x.cur.has?x.cur.tk:'—',x.prev.has?x.prev.tk:'—',both?n2(x.cur.tk-x.prev.tk):'—',pctCell(p),x.cur.has?x.cur.ctn:'—',pctCell(cp),res],x.cls||'');
+  }).join('')||'<tr><td colspan="8">এখনো কোনো বিক্রির তথ্য নেই</td></tr>');
+  chartBelow(id,id+'Vol',list.map(x=>x.label),[{label:'আগের Sales TK',data:list.map(x=>x.prev.tk),backgroundColor:'#94a3b8'},{label:'Sales TK',data:list.map(x=>x.cur.tk),backgroundColor:'#1565c0'}]);
+  const g=list.map(x=>growthPct(x.cur,x.prev));
+  chartBelow(id+'Vol',id+'Pct',list.map(x=>x.label),[{label:'Growth / Degrowth %',signed:true,data:g.map(v=>v??0),backgroundColor:g.map(v=>v<0?'#dc2626':'#15803d')}]);
+}
+function renderGrowth(){
+  const m=state.activeDate.slice(0,7), y=+m.slice(0,4);
+  const ym=(yy,mm)=>{ const d=new Date(yy,mm-1,1); return keyOf(d).slice(0,7); };
+  const withData=Object.keys(state.days).sort().filter(k=>periodSum([k]).has);
+  renderGrowthTable('gDay',withData.filter(k=>k.startsWith(m)).map(k=>({label:fmtDate(k),cls:wkCls(k),cur:periodSum([k]),prev:periodSum(withData.filter(d=>d<k).slice(-1))})));
+  const week=(mm,w)=>periodSum(monthKeys(mm).filter(k=>weekNo(k)===w));
+  const prevM=ym(y,+m.slice(5)-1);
+  renderGrowthTable('gWeek',[0,1,2,3].map(w=>({label:`Week ${w+1}`,cls:weekCls(m,w*7+1),cur:week(m,w),prev:w?week(m,w-1):week(prevM,3)})));
+  renderGrowthTable('gMonth',MONTHS.map((n,i)=>({label:`${n.slice(0,3)}-${y}`,cur:periodSum(monthKeys(ym(y,i+1))),prev:periodSum(monthKeys(ym(y,i)))})));
+}
+/* সপ্তাহের রং: ১-৭, ৮-১৪, ১৫-২১, ২২-শেষ; চলে যাওয়া তারিখ/সপ্তাহে হলুদ লেখা */
+function wkCls(k){ return `wk${weekNo(k)+1}${k<todayKey()?' past':''}`; }
+function weekCls(m,from){ const ks=monthKeys(m).filter(k=>weekNo(k)===weekNo(`${m}-${String(from).padStart(2,'0')}`)); return `wk${weekNo(ks[0])+1}${ks[ks.length-1]<todayKey()?' past':''}`; }
+/* ---------- TGT ট্যাবের ৪টি সাব-ট্যাব ---------- */
+let tTab=+sessionStorage.getItem('rute_ttab')||1, tMode='day';
+const T_FIELDS=['tg','tgT','o','oT','r','rT','dp','d','dT','s','sT','wT','cT','n','nT'];
+const T_MAP={tg:'targets',o:'salesCtn',r:'returnStock',dp:'damageStock',wT:'wsTk',cT:'cmTk'};
+const T_PAGES={
+  1:{cols:[['tg','Carton Target',1],['price','Carton Value (1 Ctn)'],['tgT','Daily Target (TK)']],group:[['tg','Target Ctn'],['tgT','Target TK']],chart:[['tgT','Target TK']]},
+  2:{cols:[['o','Carton Order',1],['price','Carton Value (1 Ctn)'],['oT','Daily Order (TK)']],group:[['o','Order Ctn'],['oT','Order TK']],chart:[['oT','Order TK']]},
+  3:{cols:[['o','Order Ctn'],['oT','Order TK'],['r','Daily Return Ctn',1],['rT','Return TK'],['dp','Daily Damage Pcs',1],['dT','Damage TK'],['wT','Wholesale',1],['cT','Commission',1],['s','Daily Sales Ctn'],['sT','Daily Sales TK'],['n','Total Sales Ctn'],['nT','Total Sales TK']],
+     group:[['r','Return Ctn'],['rT','Return TK'],['dp','Damage Pcs'],['dT','Damage TK'],['wT','Wholesale'],['cT','Commission'],['s','Sales Ctn'],['sT','Sales TK'],['n','Total Ctn'],['nT','Total Sales TK']],
+     chart:[['sT','Daily Sales TK'],['nT','Total Sales TK']]}
+};
+function tRow(rec,p){
+  const v=m=>Number(rec?.[m]?.[p.id])||0, x={tg:v('targets'),o:v('salesCtn'),r:v('returnStock'),d:v('damageStock'),wT:v('wsTk'),cT:v('cmTk')};
+  x.dp=Math.round(x.d*p.pcs); x.s=Math.max(0,x.o-x.r-x.d); x.n=x.s;
+  ['tg','o','r','d','s'].forEach(f=>x[f+'T']=x[f]*p.price);
+  x.nT=x.sT-x.wT-x.cT;
+  return x;
+}
+const tZero=()=>Object.fromEntries(T_FIELDS.map(f=>[f,0]));
+function tAdd(a,b){ T_FIELDS.forEach(f=>a[f]+=b[f]); return a; }
+const tProd=(keys,p)=>keys.reduce((t,k)=>tAdd(t,tRow(state.days[k],p)),tZero());
+const tCtn=(x,p)=>{ const y={...x}; ['tg','o','r','d','s','n'].forEach(f=>y[f]=toCtn(p.id,x[f])); return y; };
+const tAll=keys=>state.products.reduce((t,p)=>tAdd(t,tCtn(tProd(keys,p),p)),tZero());
+const tHas=k=>{ const x=tAll([k]); return !!(x.tg||x.o||x.r||x.d||x.wT||x.cT); };
+const tPct=(a,b)=>b?Math.round(a/b*100):0;
+function tKeys(){
+  const d=state.activeDate, m=d.slice(0,7);
+  if(tMode==='day') return [d];
+  if(tMode==='week') return monthKeys(m).filter(k=>weekNo(k)===weekNo(d));
+  if(tMode==='month') return monthKeys(m);
+  return Object.keys(state.days).filter(k=>k.startsWith(d.slice(0,4))).sort();
+}
+function tGroups(){
+  const d=state.activeDate, m=d.slice(0,7), y=d.slice(0,4), now=todayKey();
+  if(tMode==='day') return monthKeys(m).filter(k=>k===d||tHas(k)).map(k=>({label:fmtDate(k),keys:[k],cls:wkCls(k)}));
+  if(tMode==='week') return [0,1,2,3].map(w=>({label:`Week ${w+1}`,keys:monthKeys(m).filter(k=>weekNo(k)===w),cls:weekCls(m,w*7+1)}));
+  if(tMode==='month') return MONTHS.map((n,i)=>{ const pre=`${y}-${String(i+1).padStart(2,'0')}`; return {label:`${n.slice(0,3)}-${y}`,keys:monthKeys(pre),cls:pre<now.slice(0,7)?'gone':''}; });
+  return [...new Set([y,...Object.keys(state.days).map(k=>k.slice(0,4))])].sort().map(yy=>({label:yy,keys:Object.keys(state.days).filter(k=>k.startsWith(yy)),cls:yy<now.slice(0,4)?'gone':''}));
+}
+function tgtEntry(el){
+  const map=el.dataset.map, id=+el.dataset.id, p=state.products.find(x=>x.id===id);
+  state[map]=state[map]||{};
+  if(el.value.trim()==='') delete state[map][id];
+  else { const v=Math.max(0,Number(el.value)||0); state[map][id]=map==='damageStock'?Math.floor(v)/(p.pcs||1):v; }
+  const day=ensureDay(state.activeDate);
+  if(map==='targets'){ day.manualTgt=true; const tk=valueOf(state.targets); if(tk) day.tkTarget=tk; else delete day.tkTarget; }
+  saveState(); tgtFill(tTab);
+}
+function tgtBuild(n){
+  const cfg=T_PAGES[n], day=state.days[state.activeDate];
+  document.getElementById('tt'+n).innerHTML=headRow(['Catagory Name',...cfg.cols.map(c=>c[1])])+state.products.map(p=>`<tr data-p="${p.id}"><td class="left fz">${p.name}</td>${cfg.cols.map(([f,,input])=>{
+    if(!(input&&tMode==='day')) return `<td data-f="${f}"></td>`;
+    let v=day?.[T_MAP[f]]?.[p.id]; if(f==='dp'&&v!==undefined) v=Math.round(v*p.pcs);
+    return `<td><input type="number" inputmode="${f==='dp'?'numeric':'decimal'}" min="0" step="${f==='dp'?1:'any'}" data-map="${T_MAP[f]}" data-id="${p.id}" data-f="${f}" value="${v??''}" style="width:${f==='wT'||f==='cT'?78:60}px" oninput="tgtEntry(this)"></td>`;
+  }).join('')}</tr>`).join('')+`<tr><th class="left fz">মোট</th>${cfg.cols.map(c=>`<th data-f="${c[0]}"></th>`).join('')}</tr>`;
+}
+function tgtFill(n){
+  const cfg=T_PAGES[n], el=document.getElementById('tt'+n), keys=tKeys(), total=tZero(), data=[];
+  state.products.forEach(p=>{
+    const x=tProd(keys,p); tAdd(total,tCtn(x,p)); data.push({p,x});
+    el.querySelectorAll(`tr[data-p="${p.id}"] td[data-f]`).forEach(c=>c.textContent=c.dataset.f==='price'?p.price:n2(x[c.dataset.f]));
+  });
+  el.querySelectorAll('th[data-f]').forEach(c=>c.textContent=c.dataset.f==='price'?'—':n2(total[c.dataset.f]));
+  const kpi=n===1?[['Target Ctn',total.tg],['Daily Target TK',total.tgT]]:n===2?[['Order Ctn',total.o],['Order TK',total.oT]]:[['Daily Sales Ctn',total.s],['Daily Sales TK',total.sT],['Wholesale + Commission',total.wT+total.cT],['Total Sales TK',total.nT]];
+  document.getElementById('tk'+n).innerHTML=kpi.map(([l,v])=>`<div class="kpi"><div class="val">${n2(v).toLocaleString()}</div><div class="lbl">${l}</div></div>`).join('');
+  drawChart('tc'+n,'bar',data.map(z=>z.p.name),cfg.chart.map(([f,label],i)=>({label,data:data.map(z=>n2(z.x[f])),backgroundColor:COLORS[i]})));
+  const g=tGroups().map(z=>({...z,x:tAll(z.keys)}));
+  document.getElementById('tg'+n).innerHTML=headRow(['সময়',...cfg.group.map(c=>c[1])])+g.map(z=>bodyRow([z.label,...cfg.group.map(([f])=>n2(z.x[f]))],z.cls)).join('');
+  drawChart('tcg'+n,'bar',g.map(z=>z.label),cfg.chart.map(([f,label],i)=>({label,data:g.map(z=>n2(z.x[f])),backgroundColor:COLORS[i]})));
+}
+function tgtAch(){
+  const keys=tKeys();
+  [['a1','tg','o','Target','Order'],['a2','o','s','Order','Sales']].forEach(([id,a,b,A,B])=>{
+    const data=state.products.map(p=>({label:p.name,x:tProd(keys,p)})), total=tAll(keys), g=tGroups().map(z=>({...z,x:tAll(z.keys)}));
+    const line=(label,x,cls)=>`<tr class="${cls||''}"><td class="left">${label}</td><td>${n2(x[a])}</td><td>${n2(x[a+'T'])}</td><td>${n2(x[b])}</td><td>${n2(x[b+'T'])}</td><td>${n2(Math.max(0,x[a+'T']-x[b+'T']))}</td>${x[a+'T']?`<td class="${achClass(tPct(x[b+'T'],x[a+'T']))}">${tPct(x[b+'T'],x[a+'T'])}%</td>`:'<td>—</td>'}</tr>`;
+    const head=first=>headRow([first,`${A} Ctn`,`${A} TK`,`${B} Ctn`,`${B} TK`,'Short TK','Achievement %']);
+    const chart=(cid,list)=>{
+      drawChart(cid+'v','bar',list.map(z=>z.label),[{label:A+' TK',data:list.map(z=>n2(z.x[a+'T'])),backgroundColor:'#94a3b8'},{label:B+' TK',data:list.map(z=>n2(z.x[b+'T'])),backgroundColor:'#1565c0'}]);
+      drawChart(cid+'p','bar',list.map(z=>z.label),[{label:`${B} / ${A} %`,data:list.map(z=>tPct(z.x[b+'T'],z.x[a+'T'])),backgroundColor:'#15803d'}]);
+    };
+    document.getElementById(id).innerHTML=head('Catagory Name')+data.map(z=>line(z.label,z.x)).join('')+line('<b>মোট</b>',total);
+    chart(id,data);
+    document.getElementById(id+'g').innerHTML=head('সময়')+g.map(z=>line(z.label,z.x,z.cls)).join('');
+    chart(id+'g',g);
+  });
+}
+function renderTgt(){
+  captureDay();
+  const d=state.activeDate, name=`${MONTHS[+d.slice(5,7)-1]}-${d.slice(0,4)}`;
+  tgtPeriod.textContent={day:fmtDate(d),week:`${name} • Week ${weekNo(d)+1}`,month:name,year:d.slice(0,4)}[tMode];
+  document.querySelectorAll('#tgtTabs button').forEach(b=>b.classList.toggle('on',+b.dataset.t===tTab));
+  document.querySelectorAll('#tgtMode button').forEach(b=>b.className='btn '+(b.dataset.m===tMode?'btn-primary':'btn-dark'));
+  document.querySelectorAll('.tsub').forEach(e=>e.classList.toggle('on',e.id==='tsub'+tTab));
+  if(tTab<4){ tgtBuild(tTab); tgtFill(tTab); } else tgtAch();
+}
+function tgtTab(n){ tTab=n; sessionStorage.setItem('rute_ttab',n); renderAll(); }
+function tgtSetMode(m){ tMode=m; renderAll(); }
+function tgtSubmit(){ saveState(); renderAll(); alert(`${fmtDate(state.activeDate)} এর হিসাব সেভ হয়েছে!`); }
+function navBtn(n){ return document.querySelector(`.nav-btn[data-page="${n}"]`); }
+
+function exportBackup(){ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'})); a.download='Rute_Chart_Backup.json'; a.click(); }
+function importBackup(e){ const f=e.target.files[0]; if(!f) return; const r=new FileReader(); r.onload=()=>{state=JSON.parse(r.result); cleanSeed(state); migUnits(state); initDays(); if(!state.memoPhotos) state.memoPhotos={leftBottle:'',banner:'',rightBottle:'',qr:''}; saveState(); renderAll(); alert('Backup imported!');}; r.readAsText(f); }
+
+function renderAll(){
+  workDate.value=state.activeDate; workDayName.textContent=BN_DAYS[dateOf(state.activeDate).getDay()];
+  topSubtitle.textContent=`${state.compName} • SR: ${state.srName} • ${state.distName}`;
+  renderRouteTabs(); renderOutlets(); renderProductGrid(); renderOrderEntry();
+  renderMemo(); renderCalendarP2(); renderPage2Table(); renderPage3();
+  renderPage4(); renderPage5(); renderPage6(); renderSettingsProducts();
+  renderMonthBar(); renderMonthProducts(); renderYear(); renderEntryForms(); renderWholesale(); renderWsList(); renderFull(); renderRD(); renderChallan(); renderGrowth(); renderTgt(); extraCharts();
+  document.querySelectorAll('.mLbl').forEach(e=>e.textContent=state.monthName);
+}
+
+/* ---------- অটো টার্গেট, চালান সামারি, রিটার্ন/ড্যামেজ, ফ্রিজ ---------- */
+function weeksDef(){ return [[25,1,7],[35,8,14],[25,15,21],[15,22,31]]; }
+function weekNo(k){ return Math.min(3,Math.floor((+k.slice(8)-1)/7)); }
+function monthKeys(m){ const [y,mo]=m.split('-').map(Number), n=new Date(y,mo,0).getDate(); return Array.from({length:n},(_,i)=>`${m}-${String(i+1).padStart(2,'0')}`); }
+function routeOf(k){ return ROUTE_BY_DAY[dateOf(k).getDay()]; }
+function routeWt(k){ const r=routeOf(k); return r?state.outlets.filter(o=>o.routeId===r).length:0; }
+/* দিনের ভাগ = সপ্তাহের % × (রুটের দোকান ÷ সপ্তাহের সব কর্মদিনের দোকান) */
+function dayShare(k){ const [pct,a,b]=weeksDef()[weekNo(k)]; const total=monthKeys(k.slice(0,7)).filter(x=>+x.slice(8)>=a&&+x.slice(8)<=b).reduce((t,x)=>t+routeWt(x),0); return total?pct/100*routeWt(k)/total:0; }
+function autoTgt(k){ return null; } // দৈনিক টার্গেট হাতে বসে
+function dayTgt(k){ const r=state.days[k]; return (r?.manualTgt?r.targets:autoTgt(k)||r?.targets)||{}; }
+function applyAutoMonth(m){ Object.keys(state.days).filter(k=>k.startsWith(m)&&!state.days[k].manualTgt).forEach(k=>{ const g=autoTgt(k); if(g){ state.days[k].targets=g; state.days[k].tkTarget=valueOf(g); } });
+  if(state.activeDate.startsWith(m)&&!state.days[state.activeDate]?.manualTgt){ const g=autoTgt(state.activeDate); if(g) state.targets=g; } }
+function weekRouteTk(m,a,b,rid){ const ks=monthKeys(m).filter(k=>+k.slice(8)>=a&&+k.slice(8)<=b&&routeOf(k)===rid); if(!state.months[m]?.prodTgt) return null; return n2(ks.reduce((t,k)=>t+valueOf(dayTgt(k)),0)); }
+const sumMap=m=>n2(Object.values(m||{}).reduce((a,b)=>a+(+b||0),0));
+const headRow=h=>`<tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>`;
+const bodyRow=(c,cls='')=>`<tr class="${cls}">${c.map(x=>`<td>${x}</td>`).join('')}</tr>`;
+function periodKeys(mode,all){
+  const d=state.activeDate, m=d.slice(0,7);
+  if(mode==='day') return [d];
+  if(mode==='week'){ const ks=monthKeys(m).filter(k=>weekNo(k)===weekNo(d)); return all?ks:ks.filter(k=>state.days[k]); }
+  return Object.keys(state.days).filter(k=>k.startsWith(mode==='month'?m:d.slice(0,4))).sort();
+}
+function renderChallan(redraw){
+  const mode=chPeriod.value, keys=periodKeys(mode), T=[0,0,0,0,0,0,0];
+  chLabel.textContent=mode==='day'?fmtDate(state.activeDate):mode==='week'?`${state.monthName} W${weekNo(state.activeDate)+1}`:mode==='month'?state.monthName:state.activeDate.slice(0,4);
+  const rows=state.products.map(p=>{
+    let o=0,w=0,r=0,dm=0;
+    keys.forEach(k=>{ const x=state.days[k]; if(!x) return; o+=x.salesCtn?.[p.id]||0; r+=x.returnStock?.[p.id]||0; dm+=x.damageStock?.[p.id]||0;
+      Object.entries(x.outlets||{}).forEach(([id,v])=>{ if(state.outlets.find(z=>z.id===id)?.ws) w+=itemsCtn((v.items||[]).filter(i=>i.id===p.id)); }); });
+    const sale=Math.max(0,o-r-dm), v=[o,w,Math.max(0,o-w),r,dm,sale,sale*p.price];
+    const show=v.map((n,i)=>i===4?Math.round(n*p.pcs):n); show.forEach((n,i)=>T[i]+=(i===4||i===6)?n:toCtn(p.id,n));
+    return bodyRow([p.name,...show.map(n2)]);
+  });
+  const com=keys.reduce((t,k)=>t+(state.days[k]?dayTotals(k).com:0),0);
+  chKpi.innerHTML=[['অর্ডার কার্টুন',T[0]],['Wh/S কার্টুন',T[1]],['রিটার্ন কার্টুন',T[3]],['ড্যামেজ পিস',T[4]],['সেলস কার্টুন',T[5]],['সেলস TK',T[6]],['মোট Commission TK',com]].map(([l,v])=>`<div class="kpi"><div class="val">${n2(v)}</div><div class="lbl">${l}</div></div>`).join('');
+  chTable.innerHTML=headRow(['পণ্য','অর্ডার Ctn','Wh/S Ctn','রিটেইল Ctn','রিটার্ন Ctn','ড্যামেজ পিস','সেলস Ctn','সেলস TK'])+rows.join('')+bodyRow(['<b>মোট</b>',...T.map(n=>`<b>${n2(n)}</b>`)]);
+}
+function renderRD(){
+  const mode=rdMode.value, g={};
+  Object.keys(state.days).sort().forEach(k=>{
+    const x=state.days[k], ct_=m=>Object.entries(m||{}).reduce((t,[id,q])=>t+toCtn(id,+q||0),0), rc=ct_(x.returnStock), dc=ct_(x.damageStock); if(!rc&&!dc) return;
+    const key=mode==='day'?fmtDate(k):mode==='week'?`${MONTHS[+k.slice(5,7)-1].slice(0,3)}-${k.slice(0,4)} W${weekNo(k)+1}`:mode==='month'?`${MONTHS[+k.slice(5,7)-1]} ${k.slice(0,4)}`:k.slice(0,4);
+    const a=g[key]||(g[key]=[0,0,0,0,0]); a[0]+=rc; a[4]+=dc; a[1]+=state.products.reduce((t,p)=>t+Math.round((x.damageStock?.[p.id]||0)*p.pcs),0); a[2]+=valueOf(x.returnStock); a[3]+=valueOf(x.damageStock);
+  });
+  let cc=0,ct=0;
+  rdTable.innerHTML=headRow(['সময়','রিটার্ন Ctn','ড্যামেজ পিস','রিটার্ন TK','ড্যামেজ TK','পূর্বসহ মোট Ctn','পূর্বসহ মোট TK'])+(Object.entries(g).map(([k,a])=>{ cc+=a[0]+a[4]; ct+=a[2]+a[3]; return bodyRow([k,...a.map(n2),n2(cc),n2(ct)]); }).join('')||'<tr><td colspan="7">এখনো কোনো রিটার্ন বা ড্যামেজ নেই। দৈনিক এন্ট্রিতে লিখে সাবমিট করুন।</td></tr>');
+}
+/* সব তালিকায় পণ্য/দোকানের নামের কলাম ও হেডিং ফ্রিজ */
+function freezeTables(){
+  document.querySelectorAll('.table-wrap table').forEach(t=>{
+    const body=[...t.rows].find(r=>r.querySelector('td')&&[...r.cells].every(c=>c.colSpan===1)); if(!body) return;
+    let col=[...body.cells].findIndex(c=>c.classList.contains('left'));
+    const head=[...t.rows[0].cells].findIndex(c=>/পণ্য|Product|দোকান/.test(c.textContent));
+    if(col<0) col=Math.max(0,head);
+    [...t.rows].forEach(r=>{ const c=r.cells[col]; if(c&&c.colSpan===1) c.classList.add('fz'); });
+  });
+}
+let fzWait=0;
+new MutationObserver(()=>{ cancelAnimationFrame(fzWait); fzWait=requestAnimationFrame(freezeTables); }).observe(document.body,{childList:true,subtree:true});
+(function initAuthGate(){
+  const users = getUsers();
+  const hasAnyUser = Object.keys(users).length > 0;
+  let session = null;
+  try{ session = JSON.parse(localStorage.getItem(AUTH_SESSION_KEY) || 'null'); }catch{}
+
+  if(session && session.autoLogin && users[session.email]){
+    document.getElementById('authGmail').value = session.email;
+    enterApp(session.email);
+    return;
+  }
+  document.getElementById('appShell').style.display='none';
+  document.getElementById('authGate').style.display='flex';
+  if(!hasAnyUser){
+    switchAuthTab('signup');
+    document.getElementById('authMsg').textContent = 'নতুন ইউজার: প্রথমে New Account Create করুন।';
+    document.getElementById('authMsg').className = 'auth-msg ok';
+  } else {
+    switchAuthTab('login');
+    if(session && session.email) document.getElementById('authGmail').value = session.email;
+  }
+})();
+
+</script></body></html>
+<img id="printImg" alt="">
+</body></html>
